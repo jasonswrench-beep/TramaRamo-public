@@ -1,0 +1,69 @@
+{
+  "date_utc": "2026-11-23T00:12:19.103586+00:00",
+  "storyline_executable": "C:\\Program Files\\Articulate\\360\\Storyline 64-bit\\Storyline.exe",
+  "storyline_version": "3.130.39111.0",
+  "fixture_core_sha256": "3E6CDC702567380E3EED071458F6A563A3C800186B6F950929B4C281056C1A0E",
+  "source_sha256": "4B146A248D7A05F33DAFF0C2BE6E61DFA035183B95CF0624182E6FC4DF9EC611",
+  "generated_sha256": "D711E49D35392C50DEB19804461490A1C0E3084C587F3B8DA7A8A5380583C603",
+  "native_saved_sha256": "71E1BD24CD9BF80285A81B70E008624A00CA6263C29E5D5B1B6869973070EA28",
+  "native_open_verified": true,
+  "native_slide_text_rectangle_visible": true,
+  "native_save_and_ui_reopen_verified": true,
+  "independent_package_inventory_equal": true,
+  "source_unchanged": true,
+  "scenes": [
+    {
+      "id": "bcccc314-95f3-4f4b-b9de-b387987da013",
+      "name": "Native acceptance reference",
+      "slides": [
+        {
+          "id": "b65a4563-2b97-4be7-b299-1ca72aaf87b2",
+          "name": "",
+          "texts": [],
+          "objects": []
+        },
+        {
+          "id": "364aaa7a-9077-4e84-b05e-84e5ff660faa",
+          "name": "Created in StoryCanvas",
+          "texts": [
+            "StoryCanvas native acceptance check",
+            "Created rectangle"
+          ],
+          "objects": [
+            "textBox",
+            "rect"
+          ]
+        },
+        {
+          "id": "a8b675a3-b608-4611-ab0b-1349ac55025d",
+          "name": "Created in StoryCanvas copy",
+          "texts": [
+            "StoryCanvas native acceptance check",
+            "Created rectangle"
+          ],
+          "objects": [
+            "textBox",
+            "rect"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "24db06d0-4437-4515-8abc-7d144459c56c",
+      "name": "New StoryCanvas scene",
+      "slides": [
+        {
+          "id": "ff382048-7637-4b8d-8d19-67a24362eaf6",
+          "name": "Scene opener",
+          "texts": [
+            "This scene and text were created independently."
+          ],
+          "objects": [
+            "textBox"
+          ]
+        }
+      ]
+    }
+  ],
+  "scope": "New blank slide, text and rectangle, slide duplicate, new scene and text, scene duplicate then guarded deletion. Native 360 open, visual inspection, Save As, close, reopen. Not a playback/publishing or whole-corpus certification."
+}

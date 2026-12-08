@@ -1,0 +1,202 @@
+--- a/SOURCE_CHECKPOINT.json
++++ b/SOURCE_CHECKPOINT.json
+@@ -2,7 +2,7 @@
+   "product": "StoryCanvas",
+   "version": "0.24.0",
+   "checkpoint_kind": "isolated-source-untested",
+-  "completed_increment": "Repaired the confirmed Windows handoff defects and added a serial 34-suite validation runner with external UTF-8 logs, optional continued failure collection and exact checker/Core hashes; NewProject failures now retain bounded read-only project/error-banner context. All changed C#/PowerShell still requires Windows validation.",
++  "completed_increment": "First plain notes can now be authored on the blank template's existing self-closing note element through lexical expansion and the existing explicit editor dialog. Core and WPF cases cover exact expansion, no-op/clear/Undo/Redo and save/reopen; current changes remain uncompiled.",
+   "next_incomplete_work": "Compile this repaired source serially on a Windows scratch copy with shared compilation disabled; first rerun PackageHistory, both InitialState suites, Groups, Layer UI and NewProject UI, then all 34 suites with exact hashes/logs. Rebaseline the previous 38 failures before adding features; do not derive a passing aggregate or reuse old reports.",
+   "tested_baseline": {
+     "version": "0.24.0",
+--- a/docs/DEVELOPMENT_STATUS.md
++++ b/docs/DEVELOPMENT_STATUS.md
+@@ -3,6 +3,12 @@
+ BUILD_STATE: idle
+ ACTIVE_BUILD_UNTIL_UTC: none
+ 
++Owner `offline-empty-notes-authoring-20261125T1346Z` released at `2026-11-25T13:51:15Z` after saving checkpoint 263 (SHA-256 `D3D98408C4A0CA11C7A3E57E5A3C44540A0B027B67C2EC539371C68E72B1EA5C`) and immediately continuing with named Apply/polite validation automation plus qualified-prefix/foreign-note cases. No new Windows result is claimed. The first next action is to reconcile this delta after checkpoint-262 Windows repair results, compile serially, and run PackageHistory/NewProject UI before any native comparison. Preserve newer Windows fixes in overlapping files.
++
++Active owner `offline-empty-notes-authoring-20261125T1346Z` verified checkpoint 262 SHA-256 `B08619532095143A3B07C64E4C374A23498F6EBD975D34049864228D8D478324` and its released prior lease, then restored a separate source copy. Work enables the current blank-slide template's one self-closing plain note through lexical expansion. This copy is isolated from the Windows repair validation and its outputs.
++
++Completed source increment: `CanEditSlideNotes` now admits the same unique direct attribute-free plain note in self-closing form; first content uses `LexicalXml.AppendChild` with escaped text. Existing explicit note edits keep the previous path. Empty-to-empty is a no-op preserving Redo, clearing retains explicit tags, and Undo restores exact original self-closing bytes. Core cases cover three empty spellings, escaping, Save Copy/reopen and exact history; WPF source adds actual first notes on a new course. Existing missing/duplicate/rich/foreign/input guards remain. The generated delta is relative to 262; reconcile later Windows repairs without overwriting them. Book PDF 67/printed 49 was read. C#/WPF/native tests remain deferred.
++
+ Continuation owner `offline-windows-defect-repair-20261125T1323Z` released its lease at `2026-11-25T13:38:24Z` after two saved increments, a browser retry and a final patch/preservation audit. New repair source remains uncompiled. First next step: use the fresh scratch focused Windows invocation in `windows-defect-repair-20261125.md`, then all 34 suites with external logs. Refresh the current artifact version before any further replacement. Do not discard the layer fixture at SHA-256 `905AB6614DEE2212F703CF49D720D1EF0D6434D54C08A7EC46CEA165C26BBFE2`.
+ 
+ Active owner `offline-windows-defect-repair-20261125T1323Z` restored exact guarded version 259 (SHA-256 `A6C6DB61A598CBB39D23E43FCF9ABD5CA4FFE7A73E799D727EE767083201B940`) to a separate source directory after verifying ZIP integrity and the released prior lease. Scope is the confirmed Windows defect queue supplied in the November 25 handoff. No Windows builds or outputs overlap this isolated source-only work.
+--- a/docs/build-lease.json
++++ b/docs/build-lease.json
+@@ -1,9 +1,9 @@
+ {
+-  "owner": "offline-windows-defect-repair-20261125T1323Z",
++  "owner": "offline-empty-notes-authoring-20261125T1346Z",
+   "state": "released",
+-  "started_utc": "2026-11-25T13:23:44Z",
+-  "until_utc": "2026-11-25T14:23:44Z",
+-  "released_utc": "2026-11-25T13:38:24Z",
+-  "scope": "Repair the confirmed Windows handoff failures in a separate source copy of exact version 259; no Windows build or writes to C:\\Dev are possible here. Preserve tested binaries/reports and source originals. Retain the known layer-fixture correction; start with unique state-fixture paths and null-parent XML reference scans.",
+-  "result": "Released after defect-repair checkpoint 260 and serial-runner/diagnostic checkpoint 261 were saved, followed immediately by browser retry/diagnostic hardening and final full-tree patch verification. 18 player and 106 SCORM Node assertions pass; no C#/PowerShell or browser validation is credited. Final source and next Windows instructions are preserved in the guarded log-bearing save."
++  "started_utc": "2026-11-25T13:46:37Z",
++  "until_utc": "2026-11-25T14:36:37Z",
++  "released_utc": "2026-11-25T13:51:15Z",
++  "scope": "Separate source-only continuation of exact checkpoint 262: enable mapped self-closing plain notes through the existing lexical expansion and editor route. Do not overlap Windows build outputs or modify reports, originals or the source copy undergoing Windows validation.",
++  "result": "Released after guarded checkpoint 263 preserved empty-notes authoring, then work immediately continued with accessible dialog validation and qualified-prefix/foreign-namespace coverage. Source delta remains isolated from checkpoint-262 Windows repair testing. Final preservation/patch save follows."
+ }
+--- a/docs/build-run-log.md
++++ b/docs/build-run-log.md
+@@ -1,4 +1,15 @@
+ # StoryCanvas build run log
++
++## 2026-11-25 empty-notes continuation
++
++- Start: 8:46:37 AM EST (`2026-11-25T13:46:37Z`); end: 8:51:15 AM EST (`2026-11-25T13:51:15Z`); elapsed 00:04:38 through lease release, final save verification follows.
++- Lease: `offline-empty-notes-authoring-20261125T1346Z`, isolated checkpoint-262 copy; no Windows build outputs touched.
++- Checklist: first plain notes on new slides advanced `[~]` using the existing direct self-closing note and lexical append path. Core/WPF tests authored for first entry, escaping, save/reopen, no-op/clear/Undo/Redo and unchanged guards.
++- Checkpoint: exact 262 parent SHA-256 `B08619532095143A3B07C64E4C374A23498F6EBD975D34049864228D8D478324`; guarded 263 `D3D98408C4A0CA11C7A3E57E5A3C44540A0B027B67C2EC539371C68E72B1EA5C`; final guarded log-bearing save retains the subsequent dialog/prefix work and released lease.
++- Tests: 18 unchanged player Node assertions passed; all project/XAML XML and checkpoint JSON parsed; changed C# structural smoke check and unique focused case-name checks passed. Generated patch applied cleanly to an owned temporary checkpoint-262 extraction and reconstructed the source byte-for-byte; owned temporary output was cleaned after success. All existing reports/captures/template and prior repair-handoff bytes match 262. These are not C# compilation or Windows/WPF execution.
++- Deferred: compile this delta after reconciling any newer Windows repair changes, run PackageHistory/NewProject UI, inspect the real Notes dialog and disposable native separate-save/reopen.
++- Stop: execution-turn token/handoff budget approaching after the saved authoring increment, immediate accessibility/prefix continuation and preservation checks; no irreversible/cost-bearing action caused the stop.
++- Next: reconcile this separate delta after any newer Windows fixes, compile serially and run PackageHistory/NewProject UI on a fresh scratch copy; inspect Notes keyboard/error announcements and disposable native separate-save/reopen. Earlier checkpoint-262 repairs retain their own measured-rebaseline gate.
+ 
+ ## 2026-11-25 defect repair continuation
+ 
+--- a/docs/final-build-checklist.md
++++ b/docs/final-build-checklist.md
+@@ -26,6 +26,9 @@
+ - [ ] Produce final reports whose app/Core hashes match the tested binaries; refresh artifact metadata/version and retain the version guard before replacement.
+ 
+ ## Finish authoring gaps
++
++- [~] First plain notes on new slides: one existing self-closing note/notes element now expands through the lexical editor route; exact empty/no-op/clear/Undo/Redo and first-notes WPF cases are authored. Missing, duplicate, attributed and rich notes still reject. Windows compilation/route/native validation queued; see `slide-notes-edit-contract.md`.
++  - [~] Notes dialog Apply and validation now have explicit accessible names; validation is a polite live region. Existing routed first-notes fixture checks the automation properties; Windows/AT review queued.
+ 
+ - [~] Full group/state resize ownership and inheritance; group/ungroup without flattening native structures (guarded coordinated base-geometry resize for one closed mapped state-free top-level group plus an accessible capability-gated editor dialog are implemented in isolated source with flip/flag/Undo/Save coverage; stateful/inherited/embedded/rotated ownership, group/ungroup and Windows/native validation remain incomplete).
+ - [~] Broader object/media clipboard dependencies: theme/style/font ownership, non-PNG media, payload limits and OS clipboard interoperability (closed cross-project canonical factory text/basic shapes and self-contained PNG pictures can now coexist in one source-ordered atomic selection with collision-safe target names/numeric IDs/GUIDs/media ownership; theme/style/embedded-font/non-PNG dependencies, external rich/Paste Special formats, native OS object/bitmap interoperability and Windows/native validation remain incomplete).
+--- a/docs/slide-notes-edit-contract.md
++++ b/docs/slide-notes-edit-contract.md
+@@ -1,11 +1,17 @@
+ # Guarded plain slide-notes editing
+ 
+-`CanEditSlideNotes()` and `UpdateSlideNotes()` edit only one existing direct `note` or `notes` element on a current same-project slide. The notes element must share the slide root namespace, have no attributes or child elements/comments/CDATA and be lexically expandable; missing, self-closing, nested, attributed and duplicate notes remain read-only.
++`CanEditSlideNotes()` and `UpdateSlideNotes()` edit only one existing direct `note` or `notes` element on a current same-project slide. The notes element must share the slide root namespace and have no attributes or child elements/comments/CDATA. This now includes a self-closing empty element, including the current blank-slide template's `<note />`; missing, nested, attributed and duplicate notes remain read-only.
++
++For an existing self-closing element, first text entry reuses the lexical XML append operation with XML-escaped plain text. It replaces only the closing `/>` delimiter with the content and matching original tag name, preserving the source prefix, surrounding whitespace and all unrelated bytes. Empty-to-empty remains a no-op; clearing text retains the existing explicit opening/closing tags. Undo restores the exact original self-closing bytes. Neither a new notes element nor a rich payload is synthesized.
++
++A focused case also exercises a note inheriting a qualified prefix from its slide root and requires the exact original prefix in the generated closing tag. A note in a foreign namespace remains rejected without history mutation.
+ 
+ Input is limited to 32,768 characters and 128 KiB of UTF-8 and must contain valid XML characters. A successful action replaces only the mapped element content with escaped text while preserving its tag, surrounding lexical source, unknown data and every other package part. It refreshes the slide model and is one exact Undo/Redo step. Exact same text is a no-op that preserves Redo.
+ 
+ The editor keeps the Notes tab read-only and enables an accessible **Edit notes...** command only when `CanEditSlideNotes()` succeeds. Its modal field loads the exact current notes, states the plain-notes boundary, enforces the same character, UTF-8 and XML constraints, and commits only after explicit Apply. Cancel and validation failure do not mutate the project; acceptance routes one Core action, refreshes the selected slide, keeps the Notes tab selected and reports the no-op or Undo boundary.
+ 
++The dialog's Apply button has an explicit accessible name, and validation has a named polite live region so an invalid value can be announced without moving focus away from the text field. Actual Windows/assistive-technology review remains pending.
++
+ This slice does not create a notes element, interpret or author rich notes, expose notes as a player transcript, generate captions, change note styling, emit output or publish. Guide printed 49/PDF 67 was reread for the distinction between internal development notes and learner-visible notes/player content.
+ 
+-The focused PackageHistory source case covers exact entity/CR/LF escaping, refreshed model, Save Copy/reopen, Undo/Redo/no-op, missing/self-closing/attributed/nested/duplicate/CDATA/foreign rejection, input bounds and package/history purity. A focused NewProject WPF source case injects one mapped plain note, checks the accessible read-only view/dialog route, applies and refreshes, verifies exact Undo, rejects invalid XML and restores the original generated slide. Both are authored but uncompiled because this runtime has no .NET/Windows toolchain. Windows promotion must compile serially with shared compilation disabled, inspect keyboard/focus/layout behavior and compare disposable native open/separate-save/close/reopen behavior before creating missing or rich notes.
++Focused PackageHistory source cases cover `<note/>`, `<note />` and `<notes   />` expansion, entity/CR/LF escaping, refreshed model, Save Copy/reopen, exact Undo/Redo, no-op/Redo retention and clearing, plus retained missing/attributed/nested/duplicate/CDATA/foreign rejection and input bounds. A NewProject WPF case authors the first notes directly on a newly created slide through the existing accessible dialog; the existing injected-note case now expects the empty source to remain editable after cleanup. These changes are uncompiled because this runtime has no .NET/Windows toolchain. Windows promotion must compile serially with shared compilation disabled, inspect keyboard/focus/layout and perform disposable native separate-save/reopen before creating missing or rich notes. Guide PDF page 67/printed 49 was reread for this increment.
+--- a/src/StoryCanvas.App/SlideNotesDialog.cs
++++ b/src/StoryCanvas.App/SlideNotesDialog.cs
+@@ -41,6 +41,9 @@
+         NotesInput.Text = notes;
+         AutomationProperties.SetName(NotesInput, $"Notes for {slideName}");
+         AutomationProperties.SetHelpText(NotesInput, "Plain slide notes, limited to 32,768 characters and 128 KiB of UTF-8 text.");
++        AutomationProperties.SetName(ValidationText, "Slide notes validation");
++        AutomationProperties.SetLiveSetting(ValidationText, AutomationLiveSetting.Polite);
++        AutomationProperties.SetName(ApplyButton, "Apply plain slide notes");
+ 
+         var body = new StackPanel { Margin = new Thickness(24) };
+         body.Children.Add(new TextBlock { Text = "Edit slide notes", FontSize = 22, FontWeight = FontWeights.SemiBold });
+--- a/src/StoryCanvas.Core/StorySlideNotes.cs
++++ b/src/StoryCanvas.Core/StorySlideNotes.cs
+@@ -21,7 +21,7 @@
+         if (notes.Length != 1 || notes[0].Name.Namespace != root.Name.Namespace || notes[0].HasAttributes
+             || notes[0].Nodes().Any(node => node.GetType() != typeof(XText)))
+             throw new NotSupportedException("This slide does not have one direct plain notes element.");
+-        _ = xml.Content(notes[0], notes[0].Value);
++        _ = notes[0].IsEmpty ? xml.AppendChild(notes[0], "") : xml.Content(notes[0], notes[0].Value);
+         if (xml.RawElement(notes[0]).Contains("<![CDATA[", StringComparison.Ordinal))
+             throw new NotSupportedException("CDATA notes remain read-only in this version.");
+         return new(current, part, xml, notes[0]);
+@@ -49,7 +49,10 @@
+     {
+         var target = ResolveSlideNotesTarget(slide); var validated = ValidateSlideNotes(value);
+         if (target.Note.Value == validated) return;
+-        var text = LexicalXml.Apply(target.Xml.Text, [target.Xml.Content(target.Note, validated)]);
++        var patch = target.Note.IsEmpty
++            ? target.Xml.AppendChild(target.Note, LexicalXml.EscapeText(validated))
++            : target.Xml.Content(target.Note, validated);
++        var text = LexicalXml.Apply(target.Xml.Text, [patch]);
+         ApplyPackageChanges(new Dictionary<string, byte[]> { [target.Part.Name] = target.Part.Encode(text) },
+             new Dictionary<string, byte[]>(), []);
+     }
+--- a/tests/StoryCanvas.NewProjectChecks/Program.cs
++++ b/tests/StoryCanvas.NewProjectChecks/Program.cs
+@@ -52,6 +52,14 @@
+             Require(StoryProject.Open(path).Scenes.Single(s => !s.IsQuestionBank).Name == "Introduction", "Options not written to independent file");
+             Capture(window, 1440, 900, Path.Combine(output, "new-course-editor.png"));
+         });
++        Check("New blank slide accepts its first plain notes through the accessible editor", () =>
++        {
++            var p=Field<StoryProject>(window,"_project");var slide=p.Slides.Single();var part=slide.PartName;var before=p.GetPackagePartBytes(part);
++            var edit=Control<Button>(window,"EditNotesButton");Require(slide.Notes.Length==0&&edit.IsEnabled&&Control<TextBox>(window,"NotesBox").IsReadOnly,"Blank slide's existing empty note was not editable through the explicit route");
++            Set(window,"_showSlideNotesDialog",new Func<SlideNotesDialog,bool?>(dialog=>{Require(dialog.NotesInput.Text.Length==0&&AutomationProperties.GetName(dialog.ApplyButton)=="Apply plain slide notes"&&AutomationProperties.GetName(dialog.ValidationText)=="Slide notes validation"&&AutomationProperties.GetLiveSetting(dialog.ValidationText)==AutomationLiveSetting.Polite,"First notes dialog did not load the empty source or accessible apply/validation controls");dialog.NotesInput.Text="First development notes & details";return dialog.TryAccept();}));
++            Click("EditNotesButton");Layout(window);Require(p.Slides.Single().Notes=="First development notes & details"&&Control<TextBox>(window,"NotesBox").Text==p.Slides.Single().Notes&&p.CanUndo,"First notes did not refresh exact model/view/history");
++            Click("UndoButton");Layout(window);Require(before.SequenceEqual(p.GetPackagePartBytes(part))&&!p.CanUndo&&edit.IsEnabled,"First notes Undo did not restore the empty source and capability");
++        });
+         Check("Mapped plain slide notes edit once through an accessible explicit dialog", () =>
+         {
+             var p=Field<StoryProject>(window,"_project");var slide=p.Slides.Single();var part=slide.PartName;var baseBytes=p.GetPackagePartBytes(part);
+@@ -63,7 +71,7 @@
+             Click("EditNotesButton");Layout(window);Require(p.Slides.Single().Notes=="Revised & accessible notes\r\nSecond line"&&notes.Text==p.Slides.Single().Notes&&p.CanUndo,"Routed notes edit did not refresh or create one Undo step");
+             Click("UndoButton");Layout(window);Require(injected.SequenceEqual(p.GetPackagePartBytes(part))&&notes.Text=="Original notes","Notes Undo did not restore the exact injected source");
+             var invalid=new SlideNotesDialog("Welcome","Original notes");invalid.NotesInput.Text="bad\u0001notes";Require(!invalid.TryAccept()&&invalid.SlideNotes==null&&invalid.ValidationText.Text.Length>0,"Invalid XML notes were accepted or consumed");
+-            Click("UndoButton");Layout(window);Require(baseBytes.SequenceEqual(p.GetPackagePartBytes(part))&&!edit.IsEnabled&&notes.Text.Length==0,"Notes fixture cleanup did not restore the generated slide/read-only boundary");
++            Click("UndoButton");Layout(window);Require(baseBytes.SequenceEqual(p.GetPackagePartBytes(part))&&edit.IsEnabled&&notes.Text.Length==0,"Notes fixture cleanup did not restore the generated slide/read-only boundary");
+         });
+         Check("Structurally empty slide applies only a selected same-master layout", () =>
+         {
+--- a/tests/package-history/Program.cs
++++ b/tests/package-history/Program.cs
+@@ -358,6 +358,33 @@
+     var layered=Open(Parts(empty.Replace("<opaque","<sldLayerLst><sldLayer g='bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb'/></sldLayerLst><opaque")));Require(!layered.CanApplyLayoutToEmptySlide(layered.Slides.Single(),secondLayout),"Layered slide remained eligible for layout-only change");
+     var foreign=Open(Parts());Require(!p.CanApplyLayoutToEmptySlide(foreign.Slides.Single(),firstLayout),"Foreign slide entered Apply Layout capability");Reject(()=>p.ApplyLayoutToEmptySlide(foreign.Slides.Single(),firstLayout));
+ });
++Check("Empty direct notes expand lexically with exact escaping no-op and Undo",()=>
++{
++    foreach(var raw in new[]{"<note/>","<note />","<notes   />"})
++    {
++        var source=First.Replace("<opaque",raw+"<opaque",StringComparison.Ordinal);var p=Open(Plan((One,source)));var slide=p.Slides.Single();var before=p.GetPackagePartBytes(One);
++        Require(p.CanEditSlideNotes(slide)&&slide.Notes.Length==0,"Mapped empty notes remained read-only");
++        p.UpdateSlideNotes(slide,"");Require(before.SequenceEqual(p.GetPackagePartBytes(One))&&!p.CanUndo,"Empty notes no-op changed history");
++        var value="Notes & <plain>\r\nSecond line";var tag=raw.StartsWith("<notes",StringComparison.Ordinal)?"notes":"note";
++        var expected=source.Replace(raw,raw[..^2]+">Notes &amp; &lt;plain&gt;&#xD;\nSecond line</"+tag+">",StringComparison.Ordinal);
++        p.UpdateSlideNotes(slide,value);Require(Text(p,One)==expected&&p.Slides.Single().Notes==value,"Empty notes expansion lost exact source/escaping or model refresh");
++        var saved=Target();p.SaveCopy(saved);var reopened=StoryProject.Open(saved);Require(reopened.Slides.Single().Notes==value&&reopened.GetPackagePartBytes(One).SequenceEqual(Utf8(expected)),"Expanded notes did not save/reopen exactly");
++        p.Undo();Require(before.SequenceEqual(p.GetPackagePartBytes(One))&&!p.CanUndo&&p.CanRedo,"Empty notes expansion was not one exact Undo");
++        p.UpdateSlideNotes(p.Slides.Single(),"");Require(p.CanRedo&&!p.CanUndo,"Empty notes no-op consumed Redo");p.Redo();Require(Text(p,One)==expected,"Expanded notes Redo changed bytes");
++        p.UpdateSlideNotes(p.Slides.Single(),"");Require(p.Slides.Single().Notes.Length==0&&Text(p,One)==source.Replace(raw,raw[..^2]+"></"+tag+">",StringComparison.Ordinal),"Clearing plain notes changed surrounding source");
++        p.Undo();Require(Text(p,One)==expected,"Clear-notes Undo did not restore the prior text");
++    }
++});
++Check("Qualified empty notes retain their source prefix and reject foreign note ownership",()=>
++{
++    var source=First.Replace("<sld ","<n:sld xmlns:n='urn:notes-test' ",StringComparison.Ordinal).Replace("</sld>","</n:sld>",StringComparison.Ordinal).Replace("<opaque","<n:note /><opaque",StringComparison.Ordinal);
++    var p=Open(Plan((One,source)));var before=p.GetPackagePartBytes(One);Require(p.CanEditSlideNotes(p.Slides.Single()),"Inherited-prefix empty note was not mapped");
++    p.UpdateSlideNotes(p.Slides.Single(),"Qualified & plain");var expected=source.Replace("<n:note />","<n:note >Qualified &amp; plain</n:note>",StringComparison.Ordinal);
++    Require(Text(p,One)==expected&&p.Slides.Single().Notes=="Qualified & plain","Qualified notes lost exact prefix or content escaping");
++    p.Undo();Require(before.SequenceEqual(p.GetPackagePartBytes(One))&&!p.CanUndo,"Qualified note expansion did not undo exactly");
++    var foreign=Open(Plan((One,First.Replace("<opaque","<x:note xmlns:x='urn:foreign'/><opaque",StringComparison.Ordinal))));var original=foreign.GetPackagePartBytes(One);
++    Require(!foreign.CanEditSlideNotes(foreign.Slides.Single()),"Foreign namespace note entered the closed ownership contract");Reject(()=>foreign.UpdateSlideNotes(foreign.Slides.Single(),"Rejected"));Require(original.SequenceEqual(foreign.GetPackagePartBytes(One))&&!foreign.CanUndo,"Foreign note ownership rejection changed package/history");
++});
+ Check("Plain slide notes edit only mapped text with exact history and ownership guards",()=>
+ {
+     var source=First.Replace("<opaque","<note>Original &amp; notes\nLine 2</note><opaque");var p=Open(Plan((One,source)));var original=p.GetPackagePartBytes(One);var slide=p.Slides.Single();
+@@ -365,7 +392,7 @@
+     var next="Revised & <notes>\r\nLine 2";p.UpdateSlideNotes(slide,next);var expected=source.Replace("Original &amp; notes\nLine 2","Revised &amp; &lt;notes&gt;&#xD;\nLine 2");Require(Text(p,One)==expected&&p.Slides.Single().Notes==next,"Notes editing changed surrounding source or left a stale model");
+     var saved=Target();p.SaveCopy(saved);var reopened=StoryProject.Open(saved);Require(reopened.Slides.Single().Notes==next&&reopened.GetPackagePartBytes(One).SequenceEqual(Utf8(expected)),"Edited notes did not save/reopen exactly");
+     p.Undo();Require(original.SequenceEqual(p.GetPackagePartBytes(One))&&!p.CanUndo&&p.CanRedo,"Notes edit was not one exact Undo");p.UpdateSlideNotes(p.Slides.Single(),"Original & notes\nLine 2");Require(p.CanRedo&&!p.CanUndo,"Notes no-op consumed Redo");p.Redo();Require(Text(p,One)==expected,"Notes Redo failed");
+-    foreach(var invalid in new[]{First,First.Replace("<opaque","<note/><opaque"),First.Replace("<opaque","<note future='x'>Text</note><opaque"),First.Replace("<opaque","<note><b>Rich</b></note><opaque"),First.Replace("<opaque","<note>One</note><notes>Two</notes><opaque"),First.Replace("<opaque","<note><![CDATA[Text]]></note><opaque")}){var guarded=Open(Plan((One,invalid)));var before=guarded.GetPackagePartBytes(One);Require(!guarded.CanEditSlideNotes(guarded.Slides.Single()),"Unmapped notes source remained editable");Reject(()=>guarded.UpdateSlideNotes(guarded.Slides.Single(),"Rejected"));Require(before.SequenceEqual(guarded.GetPackagePartBytes(One))&&!guarded.CanUndo,"Rejected notes edit changed source/history");}
++    foreach(var invalid in new[]{First,First.Replace("<opaque","<note future='x'>Text</note><opaque"),First.Replace("<opaque","<note><b>Rich</b></note><opaque"),First.Replace("<opaque","<note>One</note><notes>Two</notes><opaque"),First.Replace("<opaque","<note><![CDATA[Text]]></note><opaque")}){var guarded=Open(Plan((One,invalid)));var before=guarded.GetPackagePartBytes(One);Require(!guarded.CanEditSlideNotes(guarded.Slides.Single()),"Unmapped notes source remained editable");Reject(()=>guarded.UpdateSlideNotes(guarded.Slides.Single(),"Rejected"));Require(before.SequenceEqual(guarded.GetPackagePartBytes(One))&&!guarded.CanUndo,"Rejected notes edit changed source/history");}
+     var bounded=Open(Plan((One,source)));var boundedBefore=bounded.GetPackagePartBytes(One);Reject(()=>bounded.UpdateSlideNotes(bounded.Slides.Single(),new string('x',32769)));Reject(()=>bounded.UpdateSlideNotes(bounded.Slides.Single(),"bad\u0001text"));Require(boundedBefore.SequenceEqual(bounded.GetPackagePartBytes(One))&&!bounded.CanUndo,"Invalid notes input changed source/history");
+     var foreign=Open(Plan((One,source)));Require(!p.CanEditSlideNotes(foreign.Slides.Single()),"Foreign slide notes remained editable");Reject(()=>p.UpdateSlideNotes(foreign.Slides.Single(),"Rejected"));
+ });

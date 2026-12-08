@@ -1,0 +1,374 @@
+{
+  "baseline_archive_sha256": "FCEEACC8E3CFAF642749684E7B3BDBFC640187F70ED3D0E7A924EA558D391D18",
+  "baseline_source_files": 796,
+  "baseline_measured_windows": {
+    "suites": 34,
+    "passed": 1847,
+    "failed": 0
+  },
+  "scope": "Source-only continuation, uncompiled; incoming evidence added byte-identically outside textual patch.",
+  "changed": [
+    {
+      "path": "Build.ps1",
+      "before_sha256": "B95A050E9C50F5405198D2F1ECE31F74DF355371461371CCBACB788A849D3873",
+      "after_sha256": "58BDECAA61045F4592D252A41855AC4501214AA758D3CCE5E8A92701289F1A44",
+      "size": 1073
+    },
+    {
+      "path": "HANDOFF-FOR-CLAUDE.md",
+      "before_sha256": null,
+      "after_sha256": "5E31942CA595958F27F99304C585800A5DCE22E9BC75E59A42965E921F15A3ED",
+      "size": 2308
+    },
+    {
+      "path": "SOURCE_CHECKPOINT.json",
+      "before_sha256": "FF8278CBAEE276448BE944C8B199567E08C9212FFCAD8EE1B57BB818B6B233C9",
+      "after_sha256": "0CB61BFBFDEA8D3E75F4AD1D78EFA82D7F0D47CE908F49E5AF0857C90C3F01C9",
+      "size": 14336
+    },
+    {
+      "path": "Validate-0.24.ps1",
+      "before_sha256": "A9ED30C8719C59640E2BACC6687A02E9FB10DF07C5FE0DF808E3978131CE516E",
+      "after_sha256": "134A2159C6724E0CA07CA4EBB38DE71A7307500729CFADC21497A0972E32BF77",
+      "size": 6180
+    },
+    {
+      "path": "docs/DEVELOPMENT_STATUS.md",
+      "before_sha256": "0CE5DE0CD736BE0CB83A1BA4BBE81C51C9DB242B11283C6F45BF4E19335E9956",
+      "after_sha256": "310EF21E7DA83B0F39ABCA61CAF0DDFC47D567E0547A05176A2185E4781F6E26",
+      "size": 185855
+    },
+    {
+      "path": "docs/build-lease.json",
+      "before_sha256": "4D899D7E6AC8C3F9CD31AC3DD6B79A301B09FF361D2D46E57B7C5A9A0FC9E509",
+      "after_sha256": "02AA100059C81406622231FAD243CE478DA62561492AADC9FA33F25F578E46C8",
+      "size": 456
+    },
+    {
+      "path": "docs/build-run-log.md",
+      "before_sha256": "225F073C6331FBF74AF704C7161181D99FA5F45678DFE8CD5766E642B5517954",
+      "after_sha256": "7296A103E661734EF495DCD284C55127B678CE056415634C79F2FDFCC51923CD",
+      "size": 42784
+    },
+    {
+      "path": "docs/final-build-checklist.md",
+      "before_sha256": "BF230F7331BB23D87D45FDE3BC44AD3E6331D607EC37A7924B2F6FC0A60BFD64",
+      "after_sha256": "9C108071A9F809D781E5A30B1B8700EBE2236D19F85124D5B999FF7CAAFB69DE",
+      "size": 39107
+    },
+    {
+      "path": "docs/fresh-source-build-contract.md",
+      "before_sha256": null,
+      "after_sha256": "17B55887C2CF54A81BDF518EE4E2DB8CAEA8A5705D38AC269ACD878DBC99E7C2",
+      "size": 1888
+    },
+    {
+      "path": "docs/jpeg-fixture-verification-20261125.json",
+      "before_sha256": null,
+      "after_sha256": "45F17B1DCAEE9FC647CCCDFBBAFA2DFF3B85A03DC1779791B63DD35B931D0244",
+      "size": 3109
+    },
+    {
+      "path": "docs/jpeg-import-contract.md",
+      "before_sha256": null,
+      "after_sha256": "373BEF07E4D01FD489C2643F17173228BA22062A85D497896DA4BD9DC608AF30",
+      "size": 8540
+    },
+    {
+      "path": "docs/node-runtime-reconciled-source-20261125.json",
+      "before_sha256": null,
+      "after_sha256": "7C72429F119B1D0BF1E2E8EF14C26C295EF0EBF38318E3E92085F02536A125CC",
+      "size": 2991
+    },
+    {
+      "path": "docs/owned-png-picture-creation-contract.md",
+      "before_sha256": null,
+      "after_sha256": "1DB57D1781547574B82028C545B0BD71B3E50D0B6FBCEF0D7BF26D284B4FBBFC",
+      "size": 2477
+    },
+    {
+      "path": "docs/project-metadata-edit-contract.md",
+      "before_sha256": null,
+      "after_sha256": "BBA76ED9342C3AB5FBD3865E544013FC4BCCCC6BF6A20CDF8FA27024954458FF",
+      "size": 6327
+    },
+    {
+      "path": "docs/user-guide.md",
+      "before_sha256": "ACA12A994B64F99F3F4E4B099C82B07F87E2A43CB1999FC4CD957D9F5B2738FC",
+      "after_sha256": "D74BF7B0D7C9EF59D98E6A05DC6E2016EBACE2BDD34B7FAF3D58A85C2BD38C02",
+      "size": 10096
+    },
+    {
+      "path": "docs/windows-verified-baseline-20261125.md",
+      "before_sha256": null,
+      "after_sha256": "CF28B6ADE900F816579F869327C1F65F1CE870126C3A31484BB2F123C8F40EB7",
+      "size": 4298
+    },
+    {
+      "path": "metadata-handoff/README.md",
+      "before_sha256": null,
+      "after_sha256": "AC2E5EDC1CF43C9573F67EFA6A8348142FCFC184AA08B8F2E6EBF2F4A3C1C7A1",
+      "size": 2648
+    },
+    {
+      "path": "metadata-handoff/changed-files.json",
+      "before_sha256": null,
+      "after_sha256": "52FD53C8A54D54AABED5350121D1F83A5250B00C71432D460DFC0AE16F968D3D",
+      "size": 3964
+    },
+    {
+      "path": "metadata-handoff/metadata-from-v264.patch",
+      "before_sha256": null,
+      "after_sha256": "0F7FA0734BDD990FC2F288D75746D40F0C63C87D9A3FC250941069E9F1EAF7F9",
+      "size": 83270
+    },
+    {
+      "path": "src/StoryCanvas.App/AccessibleHtmlExportDialog.cs",
+      "before_sha256": "F0FCDDDDED226046C6B19870ACA82DC48841235BB5AF35353C29778CA9D8A191",
+      "after_sha256": "D523F823B1DBDE932BBFDBC8E594A15AC078F4011A03216AD740EE786E9CC759",
+      "size": 24286
+    },
+    {
+      "path": "src/StoryCanvas.App/MainWindow.CaptionTracks.cs",
+      "before_sha256": null,
+      "after_sha256": "CC28D4FD6C770EE6D4C7CDB7855C56273AFF11EB017B3E928BACBC1AA9FBC66A",
+      "size": 3459
+    },
+    {
+      "path": "src/StoryCanvas.App/MainWindow.ImageResources.cs",
+      "before_sha256": "6CC88D554F9AAC820B1B378DBF2DDEC133FFE04F42B2060359EB71C44B89B1E0",
+      "after_sha256": "64AF78DE73D70AC5618A7A873E75BA42649965499DFBA16A827304B349914F81",
+      "size": 21884
+    },
+    {
+      "path": "src/StoryCanvas.App/MainWindow.JpegImport.cs",
+      "before_sha256": null,
+      "after_sha256": "CDF0A0D9604226D03F9A8BB1BEDC410220CEE7A2824F5E26A262DA2EDE8DE9F5",
+      "size": 5040
+    },
+    {
+      "path": "src/StoryCanvas.App/MainWindow.MediaUsage.cs",
+      "before_sha256": "057EEE305A7EACE5263918724BBBB7498C2A5205FFA4551921C090900E41B877",
+      "after_sha256": "95C35D9FFFD19BD7CDD3FA23F05FF34A55BCDBAEE5D4DF42E31E131C8F5ECBC6",
+      "size": 3262
+    },
+    {
+      "path": "src/StoryCanvas.App/MainWindow.PictureCrop.cs",
+      "before_sha256": null,
+      "after_sha256": "2783E503B0AF4352AA70C7735B23E68E59186CCBFF71FECEF78C550B66758F95",
+      "size": 9325
+    },
+    {
+      "path": "src/StoryCanvas.App/MainWindow.ProjectMetadata.cs",
+      "before_sha256": null,
+      "after_sha256": "A30DDF811428C81A62600ADE1EB0D30C512E59F896634CF7EA724E5ECCB91ACA",
+      "size": 3087
+    },
+    {
+      "path": "src/StoryCanvas.App/MainWindow.xaml",
+      "before_sha256": "3091FB44250E42DE566DD8BD7E85903A8E23AF34E434B04E4F11E6252E8CC203",
+      "after_sha256": "A8FB7E20139D7EED57F33EE797DD39D188DB87C29BEBB07E0DFDBD655572CDAE",
+      "size": 48555
+    },
+    {
+      "path": "src/StoryCanvas.App/MainWindow.xaml.cs",
+      "before_sha256": "591020392860A035E5CA252B6FE6FD7559B873600CE6BA6130219878C241876D",
+      "after_sha256": "D5503BFD394D02AEF61C4846D696EE829BA7C90F7CD9C9B198DF5069291BFA34",
+      "size": 57235
+    },
+    {
+      "path": "src/StoryCanvas.App/ProjectMetadataDialog.cs",
+      "before_sha256": null,
+      "after_sha256": "18468090A875354858444D0BB64DC645D7D8BB9651B675AE6A32A0BE502C0F3B",
+      "size": 4271
+    },
+    {
+      "path": "src/StoryCanvas.Core/StoryCaptionCueTrackInventory.cs",
+      "before_sha256": "8A7CA38A82FD5087D1A3FB8C99B031B7F6A318E3FE0F768F0FDB4D415EC4B3B9",
+      "after_sha256": "35D595531CF681967289FE79F7970AC594225D413BBBEF00267837227A3D3CC8",
+      "size": 3567
+    },
+    {
+      "path": "src/StoryCanvas.Core/StoryClipboardImages.cs",
+      "before_sha256": "F8CC6E0E588EB6D5AC5B78A825D0A09C5C84B726924ECF3A640685A604E50E91",
+      "after_sha256": "09748EA13447B3A79FB0C4A5D7CDF265FABEDC7A9DBC10BA739B76BA03629B2F",
+      "size": 9679
+    },
+    {
+      "path": "src/StoryCanvas.Core/StoryHtmlExportPlan.cs",
+      "before_sha256": "7415B6BD4BFAC792978C953D1CB3F540E311C7C5AC283D4C568A42196D151B91",
+      "after_sha256": "4F692A5D6D5A036A129FE2711AB7699DBA91780066C8CA518FD2A34F50BAC8FB",
+      "size": 8322
+    },
+    {
+      "path": "src/StoryCanvas.Core/StoryJpegImportSnapshot.cs",
+      "before_sha256": null,
+      "after_sha256": "CB0FE408A605CE41D2E265D32724A965807E0E294627DCB7ECB6096763B419CE",
+      "size": 13625
+    },
+    {
+      "path": "src/StoryCanvas.Core/StoryPictureCreation.cs",
+      "before_sha256": null,
+      "after_sha256": "C1E75FD2383BA0A90072F785C49B668D64D1C8B699BC1527430D917D21500F1F",
+      "size": 17306
+    },
+    {
+      "path": "src/StoryCanvas.Core/StoryProject.cs",
+      "before_sha256": "C0F472F26F082DC912B12CC29F35D7E078545E0CF7822DA07561B407C0CB5822",
+      "after_sha256": "0F4AF804EE5740D1637CDDA9C06F630F69D229A7610802F57E4010F7091E8721",
+      "size": 37447
+    },
+    {
+      "path": "src/StoryCanvas.Core/StoryProjectMetadata.cs",
+      "before_sha256": null,
+      "after_sha256": "1285799A5028DE99C2BA6BD53381DAA847550FF9BEE3F732C1839B544F6788B5",
+      "size": 10425
+    },
+    {
+      "path": "tests/StoryCanvas.ImageResourceChecks/Program.cs",
+      "before_sha256": "2924060D122B16471A4E4C936E8D1B49A90571B6E6E1AD30046A10E2B0A21DFD",
+      "after_sha256": "0E6664E908FA6C436D70205FB01EC57DBCCFA652EF7400CB1E72AB0F35EE344B",
+      "size": 56648
+    },
+    {
+      "path": "tests/StoryCanvas.ImageResourceChecks/jpeg-output-limit-vector.json",
+      "before_sha256": null,
+      "after_sha256": "258D5A72897919B4B89CE0A0B4539375DE9F0CAB4403F40CBB06A57A247D5283",
+      "size": 392027
+    },
+    {
+      "path": "tests/StoryCanvas.NewProjectChecks/Program.cs",
+      "before_sha256": "94670323079D1C41246B1E145DFE125D74E426B56972761A1AB72689F5F47583",
+      "after_sha256": "D98E68297A37D930F1A42923EC61AF8D67CE2BC2A2B1B36F3135D19AD67F86A0",
+      "size": 126857
+    },
+    {
+      "path": "tests/package-history/Program.cs",
+      "before_sha256": "365532D41B272515E73891181A5379E6E13085B87CFE3FF20FD3460329C6176D",
+      "after_sha256": "0CB530B7678EE3AE1DB3C01E91CBB57DDBD6B2F334A44BCAF67AB2334D39BCED",
+      "size": 307657
+    },
+    {
+      "path": "tests/portable-image-resources/Program.cs",
+      "before_sha256": "0DF5AE38EB35DD8884019C2A69A276494B6502AC2E09B8AC497B41C8D330C3A9",
+      "after_sha256": "2B5C7864D71455FF719A3CF0071875312FBC7C433D7E71B1DBEE2CBF11CA5056",
+      "size": 57491
+    },
+    {
+      "path": "tests/portable-image-resources/jpeg-import-vectors.json",
+      "before_sha256": null,
+      "after_sha256": "4E456AC4CC04DDB0801FFE7D081B7C65348817444297EABA10AF1AD92D0463E2",
+      "size": 25008
+    },
+    {
+      "path": "tests/project-creation/Program.cs",
+      "before_sha256": "E021FB38B1682F978EC3EC1DE0FA8FBFE5117617BA0EBD5B836F60F8E57DAC35",
+      "after_sha256": "F07DB1FF16D3841A16693C7C61191BA0E21092CB855422096A2F94F7AE5CC347",
+      "size": 28956
+    },
+    {
+      "path": "windows-baseline-evidence/HANDOFF-FOR-CHATGPT.md",
+      "before_sha256": null,
+      "after_sha256": "7A91C527B60193945482ACDBDF0EEAC37D58F9EE60E11BFB6E6043AAED3093CA",
+      "size": 14104
+    },
+    {
+      "path": "windows-baseline-evidence/changed-files.json",
+      "before_sha256": null,
+      "after_sha256": "7E4BADFFBDD160F4AEBA0616A11C5B85AC9936DE192A95C0414BBFE011C18B5B",
+      "size": 3117
+    },
+    {
+      "path": "windows-baseline-evidence/evidence/as-received/failing-suites/InitialStateChecks.run.log",
+      "before_sha256": null,
+      "after_sha256": "93863EA344D2B8E2B2F09A80ED49C2AE94776E8666B2BC8630556A1DECEA9770",
+      "size": 7971
+    },
+    {
+      "path": "windows-baseline-evidence/evidence/as-received/failing-suites/StoryCanvas.InitialStateChecks.run.log",
+      "before_sha256": null,
+      "after_sha256": "D7546E2DCF404BE33923430641919DADF932F0DD5108B41484DC30085D01C57B",
+      "size": 4167
+    },
+    {
+      "path": "windows-baseline-evidence/evidence/as-received/failing-suites/StoryCanvas.NewProjectChecks.run.log",
+      "before_sha256": null,
+      "after_sha256": "11EE4CE3544EE487D31C783E94837F87C4728ED032F24F0EF52E2EBE98E0C2BB",
+      "size": 9887
+    },
+    {
+      "path": "windows-baseline-evidence/evidence/as-received/failure-details-initial-ui-suites.txt",
+      "before_sha256": null,
+      "after_sha256": "7B363ACE9C5DD6017EEC0ED04FC85FD3445EF89C5BE96C1CE092D87756741605",
+      "size": 5480
+    },
+    {
+      "path": "windows-baseline-evidence/evidence/as-received/run-summary.txt",
+      "before_sha256": null,
+      "after_sha256": "49703339866AD0B40355F86CA9D3B240D1C9CA3088AC10E2E5053AFA053CC25B",
+      "size": 3643
+    },
+    {
+      "path": "windows-baseline-evidence/evidence/chatgpt-validate-script-focused/suite-summary.json",
+      "before_sha256": null,
+      "after_sha256": "82EFD23600DDA91C627CCA95D9F42456FD7A701137AA798126D59952CFBA99D9",
+      "size": 4602
+    },
+    {
+      "path": "windows-baseline-evidence/evidence/final/driver-progress.txt",
+      "before_sha256": null,
+      "after_sha256": "C9B7742EF6265B1973C4F266E795284B9A5B5676F07CCF61FF710741CE3EAC4A",
+      "size": 219
+    },
+    {
+      "path": "windows-baseline-evidence/evidence/final/run-summary.txt",
+      "before_sha256": null,
+      "after_sha256": "DB08F9C0F9C8A54066BC45714A59E23F9BCD7F3BEDF7E6E1F1A558F7081750AD",
+      "size": 2764
+    },
+    {
+      "path": "windows-baseline-evidence/evidence/final/test-project-builds-summary.txt",
+      "before_sha256": null,
+      "after_sha256": "B21F8E6157B8E280DDCF307A08ED4A09B9DA30E64246640A1E92F3248B1A9F47",
+      "size": 2623
+    },
+    {
+      "path": "windows-baseline-evidence/evidence/tested-tree-manifest.sha256.txt",
+      "before_sha256": null,
+      "after_sha256": "DDD460FEA8AE769CD8DD82CF0BF910C4A37E61953DB3D2F2E7EC28DCC52567A1",
+      "size": 87567
+    },
+    {
+      "path": "windows-baseline-evidence/evidence/zero-asset-test/all-fixed/PackageHistoryChecks.run.log",
+      "before_sha256": null,
+      "after_sha256": "6F842527A55861C4257A99CE1A527B31096A8DC358AED79ED189B201436E663D",
+      "size": 13624
+    },
+    {
+      "path": "windows-baseline-evidence/evidence/zero-asset-test/negative/PackageHistoryChecks.run.log",
+      "before_sha256": null,
+      "after_sha256": "B531A121E91294EE546C587FFBD3CC11581F7FED379B362FAC3EF1505F27BA98",
+      "size": 14530
+    },
+    {
+      "path": "windows-baseline-evidence/evidence/zero-asset-test/player-only/PackageHistoryChecks.run.log",
+      "before_sha256": null,
+      "after_sha256": "77018E3C8DA4741EBD528E8BC278292559944D4DEF894C078775368AFFAC07F8",
+      "size": 14528
+    },
+    {
+      "path": "windows-baseline-evidence/evidence/zero-asset-test/player-sco/PackageHistoryChecks.run.log",
+      "before_sha256": null,
+      "after_sha256": "3BB090730F5091395463AD9F2A9FF280492832E7871DE3899DD9C56347E211A4",
+      "size": 14533
+    },
+    {
+      "path": "windows-baseline-evidence/windows-fixes-after-empty-notes.patch",
+      "before_sha256": null,
+      "after_sha256": "7161CC430BA0B567D4B8A23C27FB6472E86A7C760CF73043867E0CE13F6450EE",
+      "size": 23519
+    }
+  ],
+  "unchanged_files": 774,
+  "deleted": []
+}

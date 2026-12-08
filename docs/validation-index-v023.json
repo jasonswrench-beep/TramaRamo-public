@@ -1,0 +1,192 @@
+{
+  "branch": "0.23 combined standalone authoring",
+  "core_sha256": "677ED4B6DB8177C794840C52932045F6EF9BB0D3A0B85571BDCABBBF1D9E5FCD",
+  "app_sha256": "2A77C4C5AEBC2C1B0BF58E79E110D28C74499FD748E9078F1E153ABD02EA571D",
+  "total_passed": 1632,
+  "failed": 0,
+  "suites": [
+    {
+      "suite": "Independent layer Core and corpus",
+      "passed": 60,
+      "failed": 0,
+      "report": "layer-creation-check-results.json"
+    },
+    {
+      "suite": "Layer creation WPF",
+      "passed": 26,
+      "failed": 0,
+      "report": "layer-creation-ui-check-results.json"
+    },
+    {
+      "suite": "Slide and scene structure Core",
+      "passed": 48,
+      "failed": 0,
+      "report": "course-structure-v015-check-results.json"
+    },
+    {
+      "suite": "Course structure WPF",
+      "passed": 6,
+      "failed": 0,
+      "report": "course-structure-ui-v015-check-results.json"
+    },
+    {
+      "suite": "Blank slide and scene Core",
+      "passed": 48,
+      "failed": 0,
+      "report": "slide-creation-v014-check-results.json"
+    },
+    {
+      "suite": "Slide insertion WPF",
+      "passed": 9,
+      "failed": 0,
+      "report": "slide-creation-ui-v014-check-results.json"
+    },
+    {
+      "suite": "Course organization Core",
+      "passed": 53,
+      "failed": 0,
+      "report": "course-organization-v013-check-results.json"
+    },
+    {
+      "suite": "Course organization WPF",
+      "passed": 8,
+      "failed": 0,
+      "report": "course-organization-ui-v013-check-results.json"
+    },
+    {
+      "suite": "Image clipboard",
+      "passed": 45,
+      "failed": 0,
+      "report": "clipboard-images-v012-check-results.json"
+    },
+    {
+      "suite": "Object creation",
+      "passed": 41,
+      "failed": 0,
+      "report": "object-creation-v012-check-results.json"
+    },
+    {
+      "suite": "Text authoring",
+      "passed": 44,
+      "failed": 0,
+      "report": "text-authoring-v012-check-results.json"
+    },
+    {
+      "suite": "Object arrangement",
+      "passed": 41,
+      "failed": 0,
+      "report": "object-arrangement-v012-check-results.json"
+    },
+    {
+      "suite": "Groups",
+      "passed": 42,
+      "failed": 0,
+      "report": "group-geometry-v012-check-results.json"
+    },
+    {
+      "suite": "Package history",
+      "passed": 48,
+      "failed": 0,
+      "report": "package-history-v012-check-results.json"
+    },
+    {
+      "suite": "Object structure",
+      "passed": 45,
+      "failed": 0,
+      "report": "object-structure-v012-check-results.json"
+    },
+    {
+      "suite": "Object clipboard",
+      "passed": 45,
+      "failed": 0,
+      "report": "object-clipboard-v012-check-results.json"
+    },
+    {
+      "suite": "Package parts",
+      "passed": 10,
+      "failed": 0,
+      "report": "package-parts-v012-check-results.json"
+    },
+    {
+      "suite": "ZIP preservation",
+      "passed": 800,
+      "failed": 0,
+      "report": "package-writer-v023-check-results.json"
+    },
+    {
+      "suite": "Windows save reliability",
+      "passed": 9,
+      "failed": 0,
+      "report": "save-reliability-v023-check-results.json"
+    },
+    {
+      "suite": "Arrangement WPF",
+      "passed": 28,
+      "failed": 0,
+      "report": "arrangement-ui-v012-check-results.json"
+    },
+    {
+      "suite": "Authoring WPF",
+      "passed": 8,
+      "failed": 0,
+      "report": "authoring-ui-v012-check-results.json"
+    },
+    {
+      "suite": "Desktop WPF",
+      "passed": 24,
+      "failed": 0,
+      "report": "desktop-v012-check-results.json"
+    },
+    {
+      "suite": "Flow WPF",
+      "passed": 18,
+      "failed": 0,
+      "report": "flow-v012-check-results.json"
+    },
+    {
+      "suite": "Creation and portable paste WPF",
+      "passed": 7,
+      "failed": 0,
+      "report": "creation-ui-pending-check-results.json"
+    },
+    {
+      "suite": "Portable text/shape clipboard Core",
+      "passed": 18,
+      "failed": 0,
+      "report": "portable-clipboard-v023-check-results.json"
+    },
+    {
+      "suite": "Portable PNG resources Core",
+      "passed": 55,
+      "failed": 0,
+      "report": "portable-image-resources-check-results.json"
+    },
+    {
+      "suite": "PNG file/media usage WPF",
+      "passed": 15,
+      "failed": 0,
+      "report": "image-resource-ui-pending-check-results.json"
+    },
+    {
+      "suite": "Multiple slide tabs WPF",
+      "passed": 11,
+      "failed": 0,
+      "report": "slide-tabs-pending-check-results.json"
+    },
+    {
+      "suite": "Independent new-course Core",
+      "passed": 11,
+      "failed": 0,
+      "report": "project-creation-v016-check-results.json"
+    },
+    {
+      "suite": "New course WPF",
+      "passed": 9,
+      "failed": 0,
+      "report": "new-project-ui-check-results.json"
+    }
+  ],
+  "primary_revision_33_preserved_in_primary_checkpoint": true,
+  "primary31_pending_clipboard_source_integrated": true,
+  "native_acceptance_scope": "Generated layer duplication open/display/save/reopen, matching final Core hash; only observed original unselected timeline visible normalization allowed. Historical0.15/0.16 workflows remain separately hash-bound; font scaling is unresolved."
+}

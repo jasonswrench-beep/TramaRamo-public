@@ -1,0 +1,176 @@
+{
+  "timestamp_utc": "2026-11-22T14:50:33.540324+00:00",
+  "runtime": "10.0.15",
+  "app_sha256": "E9369A306AB80326A15F3AA79504C23FEC17E48AF91760C299C43BFDCF0A321C",
+  "core_sha256": "A190DF46074C3156C1558D275BE746588D1A4D551039FBAA37B2F525FFC797C5",
+  "approach": "In-process WPF component checks using the actual app XAML/resources and event handlers. No OS UI automation or vendor-app control. Windows remain unshown; captures are arranged client areas.",
+  "size": "1280 x 800 client area at 96 DPI",
+  "assembly_sha256": "E9369A306AB80326A15F3AA79504C23FEC17E48AF91760C299C43BFDCF0A321C",
+  "core_assembly_sha256": "A190DF46074C3156C1558D275BE746588D1A4D551039FBAA37B2F525FFC797C5",
+  "passed": 24,
+  "failed": 0,
+  "checks": [
+    {
+      "Name": "Assessment source loads as 22 slides and four authored layers",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Opening presents the course map with scene cards",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Selecting a map card retains Story View and updates selected slide",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Open-slide tab enters the editor with left thumbnails and right layers",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Map double-click event enters Slide View after the normal Click event",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Visible layer list selects the actual authored layer",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Timeline, States, and Notes are functional shared bottom tabs",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Return to course map preserves the selected slide",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Switching view tabs retains unapplied editor drafts",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Simultaneous text, geometry, and name drafts retain independent Apply actions",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Invalid geometry is rejected and retained, then Discard clears the error",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Component checks leave the opened source bytes unchanged",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "APA course map represents seven scenes and 195 slides",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Course-map zoom and Fit width retain a scrollable multi-scene map",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Scene selector changes the slide thumbnail strip and selected slide",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Search filters the course map and supports filtered slide navigation",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "APA source bytes remain unchanged",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Scene jump variants retain scene identity without guessing an entry slide",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Unknown scene targets remain unresolved without an invented map edge",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Call Center course map exposes all 19 scenes and 46 slide cards",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Call Center Main Menu opens from its map card with three authored layers",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Call Center Scenario 2 layer selects and renders its own authored objects",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Call Center Scenario 2 hides the base objects and displays its heading once",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Call Center PLAY button renders its selected blue pill state inside the owning frame",
+      "Passed": true,
+      "Detail": "Passed"
+    }
+  ],
+  "layout_bounds": [
+    {
+      "view": "assessment-slide-view",
+      "navigation": {
+        "x": 0,
+        "y": 125,
+        "width": 195,
+        "height": 649
+      },
+      "editor": {
+        "x": 199,
+        "y": 167,
+        "width": 767,
+        "height": 607
+      },
+      "layers": {
+        "x": 971,
+        "y": 554,
+        "width": 309,
+        "height": 220
+      },
+      "bottom": {
+        "x": 199,
+        "y": 624,
+        "width": 767,
+        "height": 150
+      }
+    }
+  ],
+  "internal_captures": [
+    "{chatgpt-workspace}\\{project}\\work\\storycanvas-v061\\assessment-story-view.png",
+    "{chatgpt-workspace}\\{project}\\work\\storycanvas-v061\\assessment-slide-view.png",
+    "{chatgpt-workspace}\\{project}\\work\\storycanvas-v061\\apa-story-view.png",
+    "{chatgpt-workspace}\\{project}\\work\\storycanvas-v061\\apa-filtered-slide-view.png",
+    "{chatgpt-workspace}\\{project}\\work\\storycanvas-v061\\call-center-story-view.png",
+    "{chatgpt-workspace}\\{project}\\work\\storycanvas-v061\\call-center-main-menu.png",
+    "{chatgpt-workspace}\\{project}\\work\\storycanvas-v061\\call-center-scenario-2.png"
+  ],
+  "limitations": [
+    "Native mouse double-click, modal Apply/Discard/Cancel dialogs, file pickers, native save/open, physical monitor DPI, and native Storyline acceptance are not automated by this harness.",
+    "Stored thumbnails do not update after text edits; stage rendering remains approximate."
+  ]
+}

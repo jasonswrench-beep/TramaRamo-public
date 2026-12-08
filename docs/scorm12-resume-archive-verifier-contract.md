@@ -1,0 +1,9 @@
+# SCORM 1.2 resume archive preflight — UNTESTED SOURCE
+
+`StoryScorm12Packaging.VerifyResumeArchive()` independently reads one bounded local `.zip`. It rejects reparse-point inputs, noncanonical manifest position, unsafe or case-colliding paths, directories, extra/missing entries, unsupported counts/sizes, compression, changed timestamps/attributes and archive mutation during the read.
+
+The verifier extracts only non-manifest entries into a fresh uniquely named directory under the operating-system temporary path. Every path is closed before creation, every file is streamed with a per-type/aggregate limit and flushed, and the existing independent resume-output verifier then checks exact inventory, integrity, embedded scripts, metadata, static content and local-only launch behavior. The manifest remains in memory and is parsed with DTDs/resolvers disabled and a one-megabyte character cap. Its exact element order, identities, metadata, organization/item/resource links, SCO classification, launch and file order must match the verified runtime.
+
+The archive is rehashed before return. The unique temporary extraction is always removed in `finally`; the input archive and its source output are never changed. The verifier executes no JavaScript or LMS call, uses no network, creates no retained package and does not upload or publish.
+
+This is a structural/integrity preflight, not an XSD or SCORM conformance claim. Authoritative IMS sources identify `imscp_rootv1p1p2.xsd` and `ims_xml.xsd`; the exact ADL SCORM 1.2 extension dependency is not yet retained locally, so no substitute schema is invented. Focused PackageHistory source covers exact archive/manifest/runtime evidence, temporary cleanup and unexpected-entry rejection. C# compilation, failure injection, local XSD validation and Windows/LMS conformance tests remain deferred.

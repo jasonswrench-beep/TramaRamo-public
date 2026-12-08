@@ -1,0 +1,11 @@
+{
+  "timestamp_utc": "2026-11-23T03:53:43.848145+00:00",
+  "app_sha256": "21C166C0714973532698CAC399AB2AD016B936746416DE45E16D6C5384758BC8",
+  "core_sha256": "30F75E6614C2B445954B0A1654FA9C830798DF7628571568A6539E044D9A200D",
+  "component_layout_reviewed": [
+    "new-course-minimum.png: create/open/save/history/scene/slide controls all fit at1080x700; empty scene, canvas and Properties creation controls arranged",
+    "media-import-minimum.png: PNG/copy import, mapped-use summary and location action arranged at1080x700"
+  ],
+  "live_editor_review_complete": false,
+  "reason": "CUA app approval timed out for Windows Run and direct built StoryCanvas launch. Native360 prior scoped evidence remains separate. No OS-level pointer/keyboard review of0.17 claimed."
+}

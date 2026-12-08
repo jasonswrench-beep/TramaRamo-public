@@ -1,0 +1,114 @@
+{
+  "timestamp_utc": "2026-11-23T12:30:24.7835549+00:00",
+  "app_sha256": "EFDC336228034284370F8904EB4306CDD5E5D30D9D8D3437FC1EB382F70065AE",
+  "core_sha256": "05AADFABAF18FEF5BB2F9A12FB2BD77D2E144224D077E401BD595E6CBAAE9978",
+  "passed": 26,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "Layer dialog retains invalid names/duration and exposes accessible layout controls",
+      "passed": true
+    },
+    {
+      "name": "Real New layer button selects the independent layer and its own timeline",
+      "passed": true
+    },
+    {
+      "name": "Cancelled layer options preserve an unapplied slide-name draft",
+      "passed": true
+    },
+    {
+      "name": "Draft cancellation after accepted layer options leaves source and selection unchanged",
+      "passed": true
+    },
+    {
+      "name": "Duplicate layer names report an error without another source/history mutation",
+      "passed": true
+    },
+    {
+      "name": "New layer receives routed authored text and persists through independent Save Copy and Undo",
+      "passed": true
+    },
+    {
+      "name": "Layer command honors busy, pointer and course-map guards before opening options",
+      "passed": true
+    },
+    {
+      "name": "New layer action and layer list remain visible at the minimum editor size",
+      "passed": true
+    },
+    {
+      "name": "Existing-layer dialog shows current values, validates names and has an accessible name field",
+      "passed": true
+    },
+    {
+      "name": "Actual properties button renames and changes visibility in one Undo while keeping the layer selected",
+      "passed": true
+    },
+    {
+      "name": "Cancelled properties dialog preserves an unapplied slide-name draft",
+      "passed": true
+    },
+    {
+      "name": "Draft cancellation prevents accepted layer properties from mutating source",
+      "passed": true
+    },
+    {
+      "name": "Base slide, busy/pointer and map guards prevent layer-properties dialogs",
+      "passed": true
+    },
+    {
+      "name": "Properties persist with authored content and remain visible at minimum editor size",
+      "passed": true
+    },
+    {
+      "name": "Real Up and Down actions retain layer selection through save and Undo/Redo",
+      "passed": true
+    },
+    {
+      "name": "Ordering cancels when unapplied drafts are retained",
+      "passed": true
+    },
+    {
+      "name": "Base, boundary, busy/pointer and story-map ordering actions leave history untouched",
+      "passed": true
+    },
+    {
+      "name": "Layer ordering and properties controls fit the minimum editor and list remains usable",
+      "passed": true
+    },
+    {
+      "name": "Actual Delete empty action returns to base, saves and restores the same layer with Undo/Redo",
+      "passed": true
+    },
+    {
+      "name": "Delete empty disables for base/content and honors busy, pointer and map guards",
+      "passed": true
+    },
+    {
+      "name": "Draft cancellation prevents empty-layer deletion and retains the selected source/draft",
+      "passed": true
+    },
+    {
+      "name": "Referenced-layer deletion reports a preserving error and its footer fits the minimum editor",
+      "passed": true
+    },
+    {
+      "name": "Actual Duplicate layer action copies authored objects/settings, selects copy and shares one Undo",
+      "passed": true
+    },
+    {
+      "name": "Duplicate layer cancellation keeps drafts and selected source without inserting anything",
+      "passed": true
+    },
+    {
+      "name": "Base, unsupported backgrounds and busy/pointer/map guards do not duplicate layers",
+      "passed": true
+    },
+    {
+      "name": "Duplicate/New layer header and footer remain accessible and fit minimum editor size",
+      "passed": true
+    }
+  ],
+  "scope": "Real WPF dialog/routed layer creation, drafts, selected scope, independent timeline, object creation, save/history, guards, accessible labels and minimum layout. Live OS and native acceptance are separate."
+}

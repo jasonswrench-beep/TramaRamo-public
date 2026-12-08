@@ -1,0 +1,180 @@
+{
+  "branch": "0.17 combined standalone authoring",
+  "core_sha256": "30F75E6614C2B445954B0A1654FA9C830798DF7628571568A6539E044D9A200D",
+  "app_sha256": "21C166C0714973532698CAC399AB2AD016B936746416DE45E16D6C5384758BC8",
+  "total_passed": 1537,
+  "failed": 0,
+  "suites": [
+    {
+      "suite": "Slide and scene structure Core",
+      "passed": 48,
+      "failed": 0,
+      "report": "course-structure-v015-check-results.json"
+    },
+    {
+      "suite": "Course structure WPF",
+      "passed": 6,
+      "failed": 0,
+      "report": "course-structure-ui-v015-check-results.json"
+    },
+    {
+      "suite": "Blank slide and scene Core",
+      "passed": 48,
+      "failed": 0,
+      "report": "slide-creation-v014-check-results.json"
+    },
+    {
+      "suite": "Slide insertion WPF",
+      "passed": 9,
+      "failed": 0,
+      "report": "slide-creation-ui-v014-check-results.json"
+    },
+    {
+      "suite": "Course organization Core",
+      "passed": 53,
+      "failed": 0,
+      "report": "course-organization-v013-check-results.json"
+    },
+    {
+      "suite": "Course organization WPF",
+      "passed": 8,
+      "failed": 0,
+      "report": "course-organization-ui-v013-check-results.json"
+    },
+    {
+      "suite": "Image clipboard",
+      "passed": 45,
+      "failed": 0,
+      "report": "clipboard-images-v012-check-results.json"
+    },
+    {
+      "suite": "Object creation",
+      "passed": 41,
+      "failed": 0,
+      "report": "object-creation-v012-check-results.json"
+    },
+    {
+      "suite": "Text authoring",
+      "passed": 44,
+      "failed": 0,
+      "report": "text-authoring-v012-check-results.json"
+    },
+    {
+      "suite": "Object arrangement",
+      "passed": 41,
+      "failed": 0,
+      "report": "object-arrangement-v012-check-results.json"
+    },
+    {
+      "suite": "Groups",
+      "passed": 42,
+      "failed": 0,
+      "report": "group-geometry-v012-check-results.json"
+    },
+    {
+      "suite": "Package history",
+      "passed": 48,
+      "failed": 0,
+      "report": "package-history-v012-check-results.json"
+    },
+    {
+      "suite": "Object structure",
+      "passed": 45,
+      "failed": 0,
+      "report": "object-structure-v012-check-results.json"
+    },
+    {
+      "suite": "Object clipboard",
+      "passed": 45,
+      "failed": 0,
+      "report": "object-clipboard-v012-check-results.json"
+    },
+    {
+      "suite": "Package parts",
+      "passed": 10,
+      "failed": 0,
+      "report": "package-parts-v012-check-results.json"
+    },
+    {
+      "suite": "ZIP preservation",
+      "passed": 800,
+      "failed": 0,
+      "report": "package-writer-v017-check-results.json"
+    },
+    {
+      "suite": "Windows save reliability",
+      "passed": 9,
+      "failed": 0,
+      "report": "save-reliability-v017-check-results.json"
+    },
+    {
+      "suite": "Arrangement WPF",
+      "passed": 28,
+      "failed": 0,
+      "report": "arrangement-ui-v012-check-results.json"
+    },
+    {
+      "suite": "Authoring WPF",
+      "passed": 8,
+      "failed": 0,
+      "report": "authoring-ui-v012-check-results.json"
+    },
+    {
+      "suite": "Desktop WPF",
+      "passed": 24,
+      "failed": 0,
+      "report": "desktop-v012-check-results.json"
+    },
+    {
+      "suite": "Flow WPF",
+      "passed": 18,
+      "failed": 0,
+      "report": "flow-v012-check-results.json"
+    },
+    {
+      "suite": "Creation and portable paste WPF",
+      "passed": 7,
+      "failed": 0,
+      "report": "creation-ui-pending-check-results.json"
+    },
+    {
+      "suite": "Portable text/shape clipboard Core",
+      "passed": 18,
+      "failed": 0,
+      "report": "portable-clipboard-v017-check-results.json"
+    },
+    {
+      "suite": "Portable PNG resources Core",
+      "passed": 47,
+      "failed": 0,
+      "report": "portable-image-resources-check-results.json"
+    },
+    {
+      "suite": "PNG file/media usage WPF",
+      "passed": 14,
+      "failed": 0,
+      "report": "image-resource-ui-pending-check-results.json"
+    },
+    {
+      "suite": "Multiple slide tabs WPF",
+      "passed": 11,
+      "failed": 0,
+      "report": "slide-tabs-pending-check-results.json"
+    },
+    {
+      "suite": "Independent new-course Core",
+      "passed": 11,
+      "failed": 0,
+      "report": "project-creation-v016-check-results.json"
+    },
+    {
+      "suite": "New course WPF",
+      "passed": 9,
+      "failed": 0,
+      "report": "new-project-ui-check-results.json"
+    }
+  ],
+  "primary_revision_32_preserved": true,
+  "primary31_pending_clipboard_source_integrated": true,
+  "native_acceptance_scope": "Historical generated authoring0.15/new-course0.16 workflows only; see their exact hashes and font-scaling limits"
+}

@@ -1,0 +1,53 @@
+{
+  "timestamp_utc": "2026-11-23T12:30:31.5646377+00:00",
+  "core_sha256": "05AADFABAF18FEF5BB2F9A12FB2BD77D2E144224D077E401BD595E6CBAAE9978",
+  "passed": 11,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "New course is an empty editable widescreen scene with one owned slide",
+      "passed": true
+    },
+    {
+      "name": "Custom names, author, title and portrait dimensions survive independent XML and reopen",
+      "passed": true
+    },
+    {
+      "name": "Separate courses receive disjoint project, scene, slide and timeline identities",
+      "passed": true
+    },
+    {
+      "name": "Every internal package relationship and content-type target resolves",
+      "passed": true
+    },
+    {
+      "name": "Immediate text, shape, slide and scene authoring persists with original-byte Undo",
+      "passed": true
+    },
+    {
+      "name": "No-change Save Copy is byte identical and cannot replace the created source",
+      "passed": true
+    },
+    {
+      "name": "Invalid options reject before creating any file",
+      "passed": true
+    },
+    {
+      "name": "Existing file or directory is preserved and no temporary files leak",
+      "passed": true
+    },
+    {
+      "name": "Missing folders and non-story paths are rejected without side effects",
+      "passed": true
+    },
+    {
+      "name": "Concurrent attempts at one filename create exactly one valid course",
+      "passed": true
+    },
+    {
+      "name": "Default metadata contains no captured author or source path",
+      "passed": true
+    }
+  ],
+  "scope": "Independent Core/package and real filesystem checks. Native acceptance is a separate UI gate."
+}

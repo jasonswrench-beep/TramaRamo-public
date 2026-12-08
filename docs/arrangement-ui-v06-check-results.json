@@ -1,0 +1,46 @@
+{
+  "timestamp_utc": "2026-11-22T14:18:55.6760708+00:00",
+  "app_sha256": "0801C473391CEFCF11284267E4F32465837D03C6480146A5CD3DEA8C2473776D",
+  "core_sha256": "3C0352EAE0EED464EA920FA182F68220DDBB7EC99DE7F4D217EBA57DD2E41105",
+  "passed": 9,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "Stage Ctrl/Shift selection toggles items and safely disables individual editing",
+      "passed": true
+    },
+    {
+      "name": "Native extended object-list events retain selection and latest queued state",
+      "passed": true
+    },
+    {
+      "name": "Timeline Shift range selection uses a stable anchor and highlights every selected track",
+      "passed": true
+    },
+    {
+      "name": "Selection alignment commits one action and retains selected identities through undo/redo",
+      "passed": true
+    },
+    {
+      "name": "Slide reference, distribution and last-selected size matching are wired to real commands",
+      "passed": true
+    },
+    {
+      "name": "Stacking commands update stage and list order and preserve the selected block",
+      "passed": true
+    },
+    {
+      "name": "Multiple outlines are shown and resize handles stay limited to one object",
+      "passed": true
+    },
+    {
+      "name": "Read-only members disable arrangement and layer changes cannot retain foreign selection",
+      "passed": true
+    },
+    {
+      "name": "Marquee geometry selects fully contained objects and selection controls do not mutate source",
+      "passed": true
+    }
+  ],
+  "approach": "Actual WPF selection controls, modifiers, queued selection handlers, arrangement actions, stage/list ordering, source-backed package reopen and arranged client capture. OS pointer/keyboard injection and native Storyline are separate checks."
+}

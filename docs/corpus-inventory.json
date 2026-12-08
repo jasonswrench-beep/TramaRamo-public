@@ -1,0 +1,1836 @@
+{
+  "root": "{cmm125-2017}",
+  "inspection_date": "2026-11-21",
+  "files": 30,
+  "containers": {
+    "ZIP": 27,
+    "OLE compound": 3
+  },
+  "versions": {
+    "2.7.1509.1408": 1,
+    "legacy/unknown": 3,
+    "3.9.13567.0": 10,
+    "2.10.1607.1221": 2,
+    "2.9.1605.1919": 1,
+    "2.11.1609.3020": 1,
+    "2.4.1501.717": 1,
+    "3.3.9986.0": 1,
+    "3.8.13281.0": 2,
+    "3.9.13510.0": 4,
+    "3.10.13923.0": 4
+  },
+  "all_sources_unchanged": true,
+  "native_storyline_reopen": "not yet verified",
+  "projects": [
+    {
+      "path": "{cmm125-2017}\\Graphics\\Games\\e-learning-battleship-game.story",
+      "relative_path": "Graphics\\Games\\e-learning-battleship-game.story",
+      "size_bytes": 623450,
+      "sha256": "7327b6a5d6c46f3e085070a5482dd2849e50af4337f4101a21f1565201268746",
+      "signature_hex": "504b030414000000",
+      "container": "ZIP",
+      "app_version": "2.7.1509.1408",
+      "zip_members": 66,
+      "slide_parts": 11,
+      "scenes": 1,
+      "variables": 13,
+      "media_parts": 14,
+      "slide_records": {
+        "triggers": 164,
+        "actual_layer_nodes": 3,
+        "text_boxes": 29,
+        "rich_text_documents": 29,
+        "span_count": 29,
+        "rich_plain_differences": 0,
+        "state_elements": 287,
+        "timing_elements": 1668
+      },
+      "trigger_actions": {
+        "jumpToSlide": 28,
+        "changeShapeState": 56,
+        "showSubSlide": 3,
+        "adjustVar": 26,
+        "hideSubSlide": 17,
+        "submitInteraction": 8,
+        "Move": 24,
+        "ResetQuizSL": 1,
+        "SubmitQuizSL": 1
+      },
+      "trigger_events": {
+        "OnClick": 71,
+        "OnStateChange": 1,
+        "OnStart": 76,
+        "OnAnimationComplete": 16
+      },
+      "feature_declarations": null,
+      "xml_parse_issues": [],
+      "embedded_text_inspector_notes": [],
+      "missing_relationships": [],
+      "external_relationships": 0,
+      "member_crc_reads": "all member reads succeeded",
+      "embedded_text_document_roots": {
+        "Document": 152
+      },
+      "embedded_text_owner_types": {
+        "textBox": 29,
+        "rect": 91,
+        "feedbackTextBox": 32
+      },
+      "observed_object_element_counts": {
+        "textBox": 29,
+        "shape": 164,
+        "group": 86,
+        "video": 164,
+        "audio": 164
+      },
+      "inspection": "readable",
+      "source_unchanged": true
+    },
+    {
+      "path": "{cmm125-2017}\\Graphics\\Games\\GetBananas-JeanetteBrooks\\GetTheBananas-JeanetteBrooks - SL1 Backup.story",
+      "relative_path": "Graphics\\Games\\GetBananas-JeanetteBrooks\\GetTheBananas-JeanetteBrooks - SL1 Backup.story",
+      "size_bytes": 12521472,
+      "sha256": "db7e755da8ed9e7ad7c67ae0af7e010b9aa896159fee16e4caba72c5c89f1aeb",
+      "signature_hex": "d0cf11e0a1b11ae1",
+      "container": "OLE compound",
+      "inspection": "unsupported legacy container",
+      "source_unchanged": true
+    },
+    {
+      "path": "{cmm125-2017}\\Graphics\\Games\\GetBananas-JeanetteBrooks\\GetTheBananas-JeanetteBrooks.story",
+      "relative_path": "Graphics\\Games\\GetBananas-JeanetteBrooks\\GetTheBananas-JeanetteBrooks.story",
+      "size_bytes": 5128564,
+      "sha256": "ab9346b4e16c70938806aa261e6ee17fda4ee9cf5e126014e378252bc68c0562",
+      "signature_hex": "504b030414000000",
+      "container": "ZIP",
+      "app_version": "3.9.13567.0",
+      "zip_members": 453,
+      "slide_parts": 38,
+      "scenes": 4,
+      "variables": 9,
+      "media_parts": 336,
+      "slide_records": {
+        "triggers": 482,
+        "actual_layer_nodes": 218,
+        "text_boxes": 40,
+        "rich_text_documents": 40,
+        "span_count": 49,
+        "rich_plain_differences": 0,
+        "state_elements": 639,
+        "timing_elements": 2054
+      },
+      "trigger_actions": {
+        "jumpToSlide": 98,
+        "adjustVar": 92,
+        "showSubSlide": 218,
+        "SubmitQuizSL": 1,
+        "ResetQuizSL": 1,
+        "submitInteraction": 24,
+        "hideSubSlide": 48
+      },
+      "trigger_events": {
+        "OnNextButtonClick": 13,
+        "OnStart": 251,
+        "OnClick": 218
+      },
+      "feature_declarations": [],
+      "xml_parse_issues": [],
+      "embedded_text_inspector_notes": [],
+      "missing_relationships": [],
+      "external_relationships": 0,
+      "member_crc_reads": "all member reads succeeded",
+      "embedded_text_document_roots": {
+        "Document": 197,
+        "plain-string": 15
+      },
+      "embedded_text_owner_types": {
+        "explosion2": 1,
+        "moon": 3,
+        "textBox": 40,
+        "p": 3,
+        "btn": 33,
+        "radio": 72,
+        "multiChoiceIntr": 24,
+        "feedbackTextBox": 24,
+        "feedBackBtn": 12
+      },
+      "observed_object_element_counts": {
+        "textBox": 40,
+        "pic": 503,
+        "shape": 482,
+        "radio": 864,
+        "button": 304,
+        "video": 482,
+        "audio": 482
+      },
+      "inspection": "readable",
+      "source_unchanged": true
+    },
+    {
+      "path": "{cmm125-2017}\\Graphics\\Games\\multiple_dots.story",
+      "relative_path": "Graphics\\Games\\multiple_dots.story",
+      "size_bytes": 1337710,
+      "sha256": "a69a24884c4b8c9a1d5c2288d3acf4fbceb65c86e2bffc1c7d5dd955654bcea9",
+      "signature_hex": "504b030414000000",
+      "container": "ZIP",
+      "app_version": "2.10.1607.1221",
+      "zip_members": 59,
+      "slide_parts": 6,
+      "scenes": 1,
+      "variables": 8,
+      "media_parts": 19,
+      "slide_records": {
+        "triggers": 104,
+        "actual_layer_nodes": 12,
+        "text_boxes": 7,
+        "rich_text_documents": 7,
+        "span_count": 7,
+        "rich_plain_differences": 0,
+        "state_elements": 139,
+        "timing_elements": 648
+      },
+      "trigger_actions": {
+        "submitInteraction": 20,
+        "changeShapeState": 40,
+        "showSubSlide": 22,
+        "jumpToFileUrl": 6,
+        "jumpToSlide": 12,
+        "SubmitQuizSL": 1,
+        "exitProject": 2,
+        "restartProject": 1
+      },
+      "trigger_events": {
+        "OnClick": 100,
+        "OnNextButtonClick": 1,
+        "OnStart": 3
+      },
+      "feature_declarations": null,
+      "xml_parse_issues": [],
+      "embedded_text_inspector_notes": [],
+      "missing_relationships": [],
+      "external_relationships": 0,
+      "member_crc_reads": "all member reads succeeded",
+      "embedded_text_document_roots": {
+        "Document": 95
+      },
+      "embedded_text_owner_types": {
+        "rect": 65,
+        "roundRectCallout": 10,
+        "btn": 13,
+        "textBox": 7
+      },
+      "observed_object_element_counts": {
+        "textBox": 7,
+        "pic": 132,
+        "shape": 104,
+        "button": 78,
+        "video": 104,
+        "audio": 104
+      },
+      "inspection": "readable",
+      "source_unchanged": true
+    },
+    {
+      "path": "{cmm125-2017}\\Graphics\\Games\\multiplechoice - SL2 Backup.story",
+      "relative_path": "Graphics\\Games\\multiplechoice - SL2 Backup.story",
+      "size_bytes": 532002,
+      "sha256": "ea734c525ec0e08b41ce4c7c30a3757f5032105516437d39bc5a0ed1ffe1fc4f",
+      "signature_hex": "504b030414000000",
+      "container": "ZIP",
+      "app_version": "2.9.1605.1919",
+      "zip_members": 68,
+      "slide_parts": 8,
+      "scenes": 1,
+      "variables": 4,
+      "media_parts": 24,
+      "slide_records": {
+        "triggers": 24,
+        "actual_layer_nodes": 2,
+        "text_boxes": 69,
+        "rich_text_documents": 53,
+        "span_count": 60,
+        "rich_plain_differences": 0,
+        "state_elements": 187,
+        "timing_elements": 552
+      },
+      "trigger_actions": {
+        "jumpToSlide": 14,
+        "submitInteraction": 4,
+        "SubmitQuizSL": 1,
+        "showSubSlide": 2,
+        "exitProject": 2,
+        "restartProject": 1
+      },
+      "trigger_events": {
+        "OnClick": 21,
+        "OnStart": 3
+      },
+      "feature_declarations": null,
+      "xml_parse_issues": [],
+      "embedded_text_inspector_notes": [],
+      "missing_relationships": [],
+      "external_relationships": 0,
+      "member_crc_reads": "all member reads succeeded",
+      "embedded_text_document_roots": {
+        "Document": 84
+      },
+      "embedded_text_owner_types": {
+        "textBox": 53,
+        "btn": 15,
+        "feedbackTextBox": 16
+      },
+      "observed_object_element_counts": {
+        "textBox": 69,
+        "pic": 64,
+        "shape": 24,
+        "group": 16,
+        "radio": 192,
+        "button": 90,
+        "video": 24,
+        "audio": 24
+      },
+      "inspection": "readable",
+      "source_unchanged": true
+    },
+    {
+      "path": "{cmm125-2017}\\Graphics\\Games\\multiplechoice.story",
+      "relative_path": "Graphics\\Games\\multiplechoice.story",
+      "size_bytes": 513826,
+      "sha256": "02ba60ffd7fcc2ac0435b0c2c62bb9ee2501d81854a95b2ce62568f42bd35e43",
+      "signature_hex": "504b030414000000",
+      "container": "ZIP",
+      "app_version": "3.9.13567.0",
+      "zip_members": 64,
+      "slide_parts": 8,
+      "scenes": 1,
+      "variables": 5,
+      "media_parts": 19,
+      "slide_records": {
+        "triggers": 24,
+        "actual_layer_nodes": 2,
+        "text_boxes": 69,
+        "rich_text_documents": 53,
+        "span_count": 60,
+        "rich_plain_differences": 0,
+        "state_elements": 187,
+        "timing_elements": 552
+      },
+      "trigger_actions": {
+        "jumpToSlide": 14,
+        "submitInteraction": 4,
+        "SubmitQuizSL": 1,
+        "showSubSlide": 2,
+        "exitProject": 2,
+        "restartProject": 1
+      },
+      "trigger_events": {
+        "OnClick": 21,
+        "OnStart": 3
+      },
+      "feature_declarations": [],
+      "xml_parse_issues": [],
+      "embedded_text_inspector_notes": [],
+      "missing_relationships": [],
+      "external_relationships": 0,
+      "member_crc_reads": "all member reads succeeded",
+      "embedded_text_document_roots": {
+        "Document": 84
+      },
+      "embedded_text_owner_types": {
+        "textBox": 53,
+        "btn": 15,
+        "feedbackTextBox": 16
+      },
+      "observed_object_element_counts": {
+        "textBox": 69,
+        "pic": 64,
+        "shape": 24,
+        "group": 16,
+        "radio": 192,
+        "button": 90,
+        "video": 24,
+        "audio": 24
+      },
+      "inspection": "readable",
+      "source_unchanged": true
+    },
+    {
+      "path": "{cmm125-2017}\\Graphics\\Games\\PirateWars-Saglam - SL1 Backup.story",
+      "relative_path": "Graphics\\Games\\PirateWars-Saglam - SL1 Backup.story",
+      "size_bytes": 10530816,
+      "sha256": "ee54732701c6c0df51561c7c61ddf906e8aa1de19bba0a0ce8c26c88f66ca901",
+      "signature_hex": "d0cf11e0a1b11ae1",
+      "container": "OLE compound",
+      "inspection": "unsupported legacy container",
+      "source_unchanged": true
+    },
+    {
+      "path": "{cmm125-2017}\\Graphics\\Games\\PirateWars-Saglam.story",
+      "relative_path": "Graphics\\Games\\PirateWars-Saglam.story",
+      "size_bytes": 9774093,
+      "sha256": "0008747c5f49467efdebcfb5bc53c6a7f43cf3cfe5a702097cac98cb04d1b9c9",
+      "signature_hex": "504b030414000000",
+      "container": "ZIP",
+      "app_version": "3.9.13567.0",
+      "zip_members": 89,
+      "slide_parts": 4,
+      "scenes": 1,
+      "variables": 8,
+      "media_parts": 52,
+      "slide_records": {
+        "triggers": 22,
+        "actual_layer_nodes": 6,
+        "text_boxes": 26,
+        "rich_text_documents": 26,
+        "span_count": 115,
+        "rich_plain_differences": 0,
+        "state_elements": 31,
+        "timing_elements": 186
+      },
+      "trigger_actions": {
+        "showSubSlide": 6,
+        "jumpToSlide": 9,
+        "submitInteraction": 2,
+        "ResetQuizSL": 1,
+        "SubmitQuizSL": 1,
+        "jumpToFileUrl": 3
+      },
+      "trigger_events": {
+        "OnClick": 19,
+        "OnStart": 3
+      },
+      "feature_declarations": [],
+      "xml_parse_issues": [],
+      "embedded_text_inspector_notes": [],
+      "missing_relationships": [],
+      "external_relationships": 0,
+      "member_crc_reads": "all member reads succeeded",
+      "embedded_text_document_roots": {
+        "Document": 49,
+        "plain-string": 2
+      },
+      "embedded_text_owner_types": {
+        "textEntry": 2,
+        "rect": 4,
+        "textBox": 26,
+        "roundRectCallout": 11,
+        "intrFreeChoice": 2,
+        "radio": 3,
+        "multiChoiceIntr": 1,
+        "rsltBtn": 2
+      },
+      "observed_object_element_counts": {
+        "textBox": 26,
+        "pic": 133,
+        "shape": 24,
+        "radio": 36,
+        "button": 10,
+        "video": 32,
+        "audio": 24
+      },
+      "inspection": "readable",
+      "source_unchanged": true
+    },
+    {
+      "path": "{cmm125-2017}\\Graphics\\Games\\RandomDiceGameDownload-DianaMyers.story",
+      "relative_path": "Graphics\\Games\\RandomDiceGameDownload-DianaMyers.story",
+      "size_bytes": 10988406,
+      "sha256": "5cd216d5ca39dc4614cfa272ebdab91b0357a76262ca924e30c7792656c137a6",
+      "signature_hex": "504b030414000000",
+      "container": "ZIP",
+      "app_version": "2.11.1609.3020",
+      "zip_members": 169,
+      "slide_parts": 65,
+      "scenes": 2,
+      "variables": 5,
+      "media_parts": 55,
+      "slide_records": {
+        "triggers": 566,
+        "actual_layer_nodes": 8,
+        "text_boxes": 17,
+        "rich_text_documents": 17,
+        "span_count": 40,
+        "rich_plain_differences": 0,
+        "state_elements": 523,
+        "timing_elements": 1297
+      },
+      "trigger_actions": {
+        "Move": 2,
+        "jumpToSlide": 408,
+        "showSubSlide": 20,
+        "changeShapeState": 53,
+        "playMedia": 2,
+        "executeJavaScript": 1,
+        "adjustVar": 27,
+        "hideSubSlide": 36,
+        "restartProject": 1,
+        "exitProject": 1,
+        "submitInteraction": 15
+      },
+      "trigger_events": {
+        "OnStart": 21,
+        "OnEnd": 289,
+        "OnClick": 152,
+        "OnVariableValueChange": 50,
+        "OnStateChange": 1,
+        "OnMediaComplete": 6,
+        "OnNextButtonClick": 47
+      },
+      "feature_declarations": null,
+      "xml_parse_issues": [],
+      "embedded_text_inspector_notes": [],
+      "missing_relationships": [],
+      "external_relationships": 0,
+      "member_crc_reads": "all member reads succeeded",
+      "embedded_text_document_roots": {
+        "Document": 110,
+        "plain-string": 60
+      },
+      "embedded_text_owner_types": {
+        "textBox": 17,
+        "rect": 1,
+        "btn": 2,
+        "radio": 60,
+        "feedbackTextBox": 60,
+        "feedBackBtn": 30
+      },
+      "observed_object_element_counts": {
+        "textBox": 17,
+        "pic": 172,
+        "shape": 566,
+        "radio": 720,
+        "button": 192,
+        "video": 566,
+        "audio": 566
+      },
+      "inspection": "readable",
+      "source_unchanged": true
+    },
+    {
+      "path": "{cmm125-2017}\\Graphics\\Games\\scoreboard-results-template.story",
+      "relative_path": "Graphics\\Games\\scoreboard-results-template.story",
+      "size_bytes": 779819,
+      "sha256": "ac14e8f0262fc74ae1cf3f803611afff51ada91df4e0d21d51b4969b2bdec129",
+      "signature_hex": "504b030414000000",
+      "container": "ZIP",
+      "app_version": "2.4.1501.717",
+      "zip_members": 57,
+      "slide_parts": 7,
+      "scenes": 1,
+      "variables": 9,
+      "media_parts": 12,
+      "slide_records": {
+        "triggers": 47,
+        "actual_layer_nodes": 2,
+        "text_boxes": 15,
+        "rich_text_documents": 15,
+        "span_count": 21,
+        "rich_plain_differences": 0,
+        "state_elements": 150,
+        "timing_elements": 374
+      },
+      "trigger_actions": {
+        "jumpToSlide": 14,
+        "submitInteraction": 5,
+        "hideSubSlide": 10,
+        "adjustVar": 5,
+        "showSubSlide": 2,
+        "SubmitQuizSL": 1,
+        "changeShapeState": 10
+      },
+      "trigger_events": {
+        "OnNextButtonClick": 2,
+        "OnClick": 27,
+        "OnStart": 18
+      },
+      "feature_declarations": null,
+      "xml_parse_issues": [],
+      "embedded_text_inspector_notes": [],
+      "missing_relationships": [],
+      "external_relationships": 0,
+      "member_crc_reads": "all member reads succeeded",
+      "embedded_text_document_roots": {
+        "Document": 72,
+        "plain-string": 10
+      },
+      "embedded_text_owner_types": {
+        "rect": 20,
+        "textBox": 15,
+        "radio": 9,
+        "feedbackTextBox": 20,
+        "feedBackBtn": 10,
+        "checkBox": 8
+      },
+      "observed_object_element_counts": {
+        "textBox": 15,
+        "pic": 1,
+        "shape": 47,
+        "group": 1,
+        "radio": 108,
+        "button": 60,
+        "video": 47,
+        "audio": 47
+      },
+      "inspection": "readable",
+      "source_unchanged": true
+    },
+    {
+      "path": "{cmm125-2017}\\Graphics\\Games\\shootout - SL2 Backup.story",
+      "relative_path": "Graphics\\Games\\shootout - SL2 Backup.story",
+      "size_bytes": 6472212,
+      "sha256": "1e9ea8e01d291a95de4fe3967aa9fcbf12e958ac271d3ed1300bd49bbd9a68f6",
+      "signature_hex": "504b030414000000",
+      "container": "ZIP",
+      "app_version": "2.10.1607.1221",
+      "zip_members": 139,
+      "slide_parts": 12,
+      "scenes": 1,
+      "variables": 7,
+      "media_parts": 79,
+      "slide_records": {
+        "triggers": 154,
+        "actual_layer_nodes": 3,
+        "text_boxes": 331,
+        "rich_text_documents": 331,
+        "span_count": 418,
+        "rich_plain_differences": 0,
+        "state_elements": 318,
+        "timing_elements": 1326
+      },
+      "trigger_actions": {
+        "showSubSlide": 37,
+        "adjustVar": 22,
+        "jumpToSlide": 43,
+        "submitInteraction": 10,
+        "hideSubSlide": 20,
+        "Move": 20,
+        "ResetQuizSL": 1,
+        "SubmitQuizSL": 1
+      },
+      "trigger_events": {
+        "OnClick": 121,
+        "OnEnd": 10,
+        "OnStart": 23
+      },
+      "feature_declarations": null,
+      "xml_parse_issues": [],
+      "embedded_text_inspector_notes": [],
+      "missing_relationships": [],
+      "external_relationships": 0,
+      "member_crc_reads": "all member reads succeeded",
+      "embedded_text_document_roots": {
+        "Document": 400,
+        "plain-string": 20
+      },
+      "embedded_text_owner_types": {
+        "textBox": 331,
+        "textEntry": 1,
+        "roundRect": 36,
+        "radio": 30,
+        "feedBackBtn": 20,
+        "rsltBtn": 2
+      },
+      "observed_object_element_counts": {
+        "textBox": 331,
+        "pic": 448,
+        "shape": 155,
+        "group": 10,
+        "radio": 360,
+        "button": 125,
+        "video": 155,
+        "audio": 155
+      },
+      "inspection": "readable",
+      "source_unchanged": true
+    },
+    {
+      "path": "{cmm125-2017}\\Graphics\\Games\\shootout.story",
+      "relative_path": "Graphics\\Games\\shootout.story",
+      "size_bytes": 6081853,
+      "sha256": "b7e5543dca1da460a7d3f6989a846e57b25f4c52aba377b59fc30e88c4218bf6",
+      "signature_hex": "504b030414000000",
+      "container": "ZIP",
+      "app_version": "3.9.13567.0",
+      "zip_members": 135,
+      "slide_parts": 12,
+      "scenes": 1,
+      "variables": 8,
+      "media_parts": 74,
+      "slide_records": {
+        "triggers": 154,
+        "actual_layer_nodes": 3,
+        "text_boxes": 331,
+        "rich_text_documents": 331,
+        "span_count": 418,
+        "rich_plain_differences": 0,
+        "state_elements": 318,
+        "timing_elements": 1326
+      },
+      "trigger_actions": {
+        "showSubSlide": 37,
+        "adjustVar": 22,
+        "jumpToSlide": 43,
+        "submitInteraction": 10,
+        "hideSubSlide": 20,
+        "Move": 20,
+        "ResetQuizSL": 1,
+        "SubmitQuizSL": 1
+      },
+      "trigger_events": {
+        "OnClick": 121,
+        "OnEnd": 10,
+        "OnStart": 23
+      },
+      "feature_declarations": [],
+      "xml_parse_issues": [],
+      "embedded_text_inspector_notes": [],
+      "missing_relationships": [],
+      "external_relationships": 0,
+      "member_crc_reads": "all member reads succeeded",
+      "embedded_text_document_roots": {
+        "Document": 400,
+        "plain-string": 20
+      },
+      "embedded_text_owner_types": {
+        "textBox": 331,
+        "textEntry": 1,
+        "roundRect": 36,
+        "radio": 30,
+        "feedBackBtn": 20,
+        "rsltBtn": 2
+      },
+      "observed_object_element_counts": {
+        "textBox": 331,
+        "pic": 448,
+        "shape": 155,
+        "group": 10,
+        "radio": 360,
+        "button": 125,
+        "video": 155,
+        "audio": 155
+      },
+      "inspection": "readable",
+      "source_unchanged": true
+    },
+    {
+      "path": "{cmm125-2017}\\Graphics\\Games\\SL360-JEOPARDY.story",
+      "relative_path": "Graphics\\Games\\SL360-JEOPARDY.story",
+      "size_bytes": 6737804,
+      "sha256": "eab786cd861815fcdbfca87a61b888c964fec23c7322799441bdb8bd662b7880",
+      "signature_hex": "504b030414000000",
+      "container": "ZIP",
+      "app_version": "3.3.9986.0",
+      "zip_members": 107,
+      "slide_parts": 22,
+      "scenes": 5,
+      "variables": 7,
+      "media_parts": 32,
+      "slide_records": {
+        "triggers": 254,
+        "actual_layer_nodes": 2,
+        "text_boxes": 48,
+        "rich_text_documents": 48,
+        "span_count": 88,
+        "rich_plain_differences": 0,
+        "state_elements": 381,
+        "timing_elements": 1129
+      },
+      "trigger_actions": {
+        "changeShapeState": 20,
+        "jumpToSlide": 66,
+        "showSubSlide": 3,
+        "hideSubSlide": 41,
+        "adjustVar": 41,
+        "exitProject": 1,
+        "SubmitQuizSL": 1,
+        "playMedia": 60,
+        "submitInteraction": 20,
+        "PauseTimeline": 1
+      },
+      "trigger_events": {
+        "OnClick": 227,
+        "OnStart": 26,
+        "OnTimelineEvent": 1
+      },
+      "feature_declarations": [],
+      "xml_parse_issues": [],
+      "embedded_text_inspector_notes": [],
+      "missing_relationships": [],
+      "external_relationships": 0,
+      "member_crc_reads": "all member reads succeeded",
+      "embedded_text_document_roots": {
+        "Document": 337
+      },
+      "embedded_text_owner_types": {
+        "rect": 85,
+        "textBox": 48,
+        "roundRect": 21,
+        "feedbackTextBox": 82,
+        "feedBackBtn": 41,
+        "radio": 60
+      },
+      "observed_object_element_counts": {
+        "textBox": 48,
+        "pic": 3,
+        "shape": 254,
+        "radio": 640,
+        "button": 82,
+        "video": 254,
+        "audio": 254
+      },
+      "inspection": "readable",
+      "source_unchanged": true
+    },
+    {
+      "path": "{cmm125-2017}\\Graphics\\Games\\TriviaTemplate-TimSlade.story",
+      "relative_path": "Graphics\\Games\\TriviaTemplate-TimSlade.story",
+      "size_bytes": 811008,
+      "sha256": "497583e2a11c5fc3f9ccf7c57e6a1e130460debdba64817fd2ebcb4d5927a3f1",
+      "signature_hex": "d0cf11e0a1b11ae1",
+      "container": "OLE compound",
+      "inspection": "unsupported legacy container",
+      "source_unchanged": true
+    },
+    {
+      "path": "{cmm125-2017}\\M1\\Module 1 - CA.story",
+      "relative_path": "M1\\Module 1 - CA.story",
+      "size_bytes": 64232695,
+      "sha256": "72f3876b3a1e899a1eb8be5a3c59091a54bb0d0c192e9279ec4f5cff6aaf95e2",
+      "signature_hex": "504b030414000000",
+      "container": "ZIP",
+      "app_version": "3.8.13281.0",
+      "zip_members": 398,
+      "slide_parts": 37,
+      "scenes": 1,
+      "variables": 1,
+      "media_parts": 150,
+      "slide_records": {
+        "triggers": 112,
+        "actual_layer_nodes": 0,
+        "text_boxes": 40,
+        "rich_text_documents": 40,
+        "span_count": 98,
+        "rich_plain_differences": 0,
+        "state_elements": 10,
+        "timing_elements": 113
+      },
+      "trigger_actions": {
+        "jumpToSlide": 112
+      },
+      "trigger_events": {
+        "OnNextButtonClick": 37,
+        "OnClick": 39,
+        "OnEnd": 36
+      },
+      "feature_declarations": [],
+      "xml_parse_issues": [],
+      "embedded_text_inspector_notes": [],
+      "missing_relationships": [],
+      "external_relationships": 0,
+      "member_crc_reads": "all member reads succeeded",
+      "embedded_text_document_roots": {
+        "Document": 44,
+        "plain-string": 14
+      },
+      "embedded_text_owner_types": {
+        "textBox": 40,
+        "btn": 2,
+        "rect": 2,
+        "p": 14
+      },
+      "observed_object_element_counts": {
+        "textBox": 40,
+        "pic": 40,
+        "shape": 113,
+        "button": 12,
+        "video": 115,
+        "audio": 112
+      },
+      "inspection": "readable",
+      "source_unchanged": true
+    },
+    {
+      "path": "{cmm125-2017}\\M1\\Sample Quiz Module 1.story",
+      "relative_path": "M1\\Sample Quiz Module 1.story",
+      "size_bytes": 10464064,
+      "sha256": "778804e586d4a6eb7ee94987d96bc92b2da819688f42419e6b5c241ab5cb1afb",
+      "signature_hex": "504b030414000000",
+      "container": "ZIP",
+      "app_version": "3.8.13281.0",
+      "zip_members": 190,
+      "slide_parts": 14,
+      "scenes": 1,
+      "variables": 5,
+      "media_parts": 133,
+      "slide_records": {
+        "triggers": 124,
+        "actual_layer_nodes": 3,
+        "text_boxes": 15,
+        "rich_text_documents": 15,
+        "span_count": 19,
+        "rich_plain_differences": 0,
+        "state_elements": 376,
+        "timing_elements": 1662
+      },
+      "trigger_actions": {
+        "showSubSlide": 3,
+        "jumpToSlide": 47,
+        "SubmitQuizSL": 1,
+        "jumpToFileUrl": 7,
+        "restartProject": 1,
+        "submitInteraction": 11,
+        "adjustVar": 11,
+        "hideSubSlide": 41,
+        "playMedia": 2
+      },
+      "trigger_events": {
+        "OnClick": 118,
+        "OnNextButtonClick": 2,
+        "OnStart": 4
+      },
+      "feature_declarations": [],
+      "xml_parse_issues": [],
+      "embedded_text_inspector_notes": [],
+      "missing_relationships": [],
+      "external_relationships": 0,
+      "member_crc_reads": "all member reads succeeded",
+      "embedded_text_document_roots": {
+        "Document": 215,
+        "plain-string": 20
+      },
+      "embedded_text_owner_types": {
+        "roundRectCallout": 46,
+        "textEntry": 1,
+        "textBox": 15,
+        "btn": 2,
+        "rect": 44,
+        "roundRect": 6,
+        "feedBackBtn": 42,
+        "radio": 41,
+        "multiChoiceIntr": 10,
+        "feedbackTextBox": 22,
+        "ovalCallout": 4,
+        "intrFreeChoice": 1,
+        "intrTextEntryBox": 1
+      },
+      "observed_object_element_counts": {
+        "textBox": 15,
+        "pic": 1018,
+        "shape": 126,
+        "group": 38,
+        "radio": 480,
+        "button": 264,
+        "video": 126,
+        "audio": 126
+      },
+      "inspection": "readable",
+      "source_unchanged": true
+    },
+    {
+      "path": "{cmm125-2017}\\M2\\Module 2 Storyline.story",
+      "relative_path": "M2\\Module 2 Storyline.story",
+      "size_bytes": 63529826,
+      "sha256": "4ff165aab66b75db010d2c49d81d3a3adad2e0fb32782fd86508d5809c3d9fb7",
+      "signature_hex": "504b030414000000",
+      "container": "ZIP",
+      "app_version": "3.9.13567.0",
+      "zip_members": 352,
+      "slide_parts": 48,
+      "scenes": 1,
+      "variables": 1,
+      "media_parts": 152,
+      "slide_records": {
+        "triggers": 143,
+        "actual_layer_nodes": 0,
+        "text_boxes": 74,
+        "rich_text_documents": 74,
+        "span_count": 158,
+        "rich_plain_differences": 0,
+        "state_elements": 5,
+        "timing_elements": 103
+      },
+      "trigger_actions": {
+        "jumpToSlide": 143
+      },
+      "trigger_events": {
+        "OnNextButtonClick": 47,
+        "OnClick": 49,
+        "OnEnd": 47
+      },
+      "feature_declarations": [
+        {
+          "tag": "Tables",
+          "attributes": {},
+          "text": null
+        }
+      ],
+      "xml_parse_issues": [],
+      "embedded_text_inspector_notes": [],
+      "missing_relationships": [],
+      "external_relationships": 0,
+      "member_crc_reads": "all member reads succeeded",
+      "embedded_text_document_roots": {
+        "Document": 75
+      },
+      "embedded_text_owner_types": {
+        "textBox": 74,
+        "btn": 1
+      },
+      "observed_object_element_counts": {
+        "textBox": 74,
+        "pic": 28,
+        "shape": 143,
+        "button": 6,
+        "table": 8,
+        "video": 146,
+        "audio": 143
+      },
+      "inspection": "readable",
+      "source_unchanged": true
+    },
+    {
+      "path": "{cmm125-2017}\\M2\\Sample Quiz Module 2.story",
+      "relative_path": "M2\\Sample Quiz Module 2.story",
+      "size_bytes": 7054445,
+      "sha256": "57b35d96f81d7ed8cea816a8f521474398100e8da90fab9dee6f1cbed5620631",
+      "signature_hex": "504b030414000000",
+      "container": "ZIP",
+      "app_version": "3.9.13567.0",
+      "zip_members": 153,
+      "slide_parts": 22,
+      "scenes": 5,
+      "variables": 8,
+      "media_parts": 78,
+      "slide_records": {
+        "triggers": 254,
+        "actual_layer_nodes": 2,
+        "text_boxes": 48,
+        "rich_text_documents": 48,
+        "span_count": 52,
+        "rich_plain_differences": 0,
+        "state_elements": 381,
+        "timing_elements": 1129
+      },
+      "trigger_actions": {
+        "changeShapeState": 20,
+        "jumpToSlide": 66,
+        "showSubSlide": 3,
+        "hideSubSlide": 41,
+        "adjustVar": 41,
+        "exitProject": 1,
+        "SubmitQuizSL": 1,
+        "playMedia": 60,
+        "submitInteraction": 20,
+        "PauseTimeline": 1
+      },
+      "trigger_events": {
+        "OnClick": 227,
+        "OnStart": 26,
+        "OnTimelineEvent": 1
+      },
+      "feature_declarations": [],
+      "xml_parse_issues": [],
+      "embedded_text_inspector_notes": [],
+      "missing_relationships": [],
+      "external_relationships": 0,
+      "member_crc_reads": "all member reads succeeded",
+      "embedded_text_document_roots": {
+        "Document": 337
+      },
+      "embedded_text_owner_types": {
+        "rect": 85,
+        "textBox": 48,
+        "roundRect": 21,
+        "feedbackTextBox": 82,
+        "feedBackBtn": 41,
+        "radio": 60
+      },
+      "observed_object_element_counts": {
+        "textBox": 48,
+        "pic": 3,
+        "shape": 254,
+        "radio": 640,
+        "button": 82,
+        "video": 254,
+        "audio": 254
+      },
+      "inspection": "readable",
+      "source_unchanged": true
+    },
+    {
+      "path": "{cmm125-2017}\\M3\\Module 3 Storyline.story",
+      "relative_path": "M3\\Module 3 Storyline.story",
+      "size_bytes": 77447914,
+      "sha256": "9e808aa47198d49acf13ef9192bcc8a2d237ed7ac9c2dd4ce3e33745064aeb21",
+      "signature_hex": "504b030414000000",
+      "container": "ZIP",
+      "app_version": "3.9.13510.0",
+      "zip_members": 384,
+      "slide_parts": 56,
+      "scenes": 1,
+      "variables": 1,
+      "media_parts": 166,
+      "slide_records": {
+        "triggers": 168,
+        "actual_layer_nodes": 0,
+        "text_boxes": 83,
+        "rich_text_documents": 83,
+        "span_count": 166,
+        "rich_plain_differences": 0,
+        "state_elements": 0,
+        "timing_elements": 121
+      },
+      "trigger_actions": {
+        "jumpToSlide": 168
+      },
+      "trigger_events": {
+        "OnNextButtonClick": 56,
+        "OnClick": 56,
+        "OnEnd": 56
+      },
+      "feature_declarations": [
+        {
+          "tag": "Tables",
+          "attributes": {},
+          "text": null
+        }
+      ],
+      "xml_parse_issues": [],
+      "embedded_text_inspector_notes": [],
+      "missing_relationships": [],
+      "external_relationships": 0,
+      "member_crc_reads": "all member reads succeeded",
+      "embedded_text_document_roots": {
+        "Document": 83
+      },
+      "embedded_text_owner_types": {
+        "textBox": 83
+      },
+      "observed_object_element_counts": {
+        "textBox": 83,
+        "pic": 26,
+        "shape": 168,
+        "table": 16,
+        "video": 171,
+        "audio": 168
+      },
+      "inspection": "readable",
+      "source_unchanged": true
+    },
+    {
+      "path": "{cmm125-2017}\\M3\\Sample Quiz Module 3.story",
+      "relative_path": "M3\\Sample Quiz Module 3.story",
+      "size_bytes": 6626832,
+      "sha256": "6baa542b52e5962c4002982907b81a736b9d2a0a012e85161109653160ab3ad4",
+      "signature_hex": "504b030414000000",
+      "container": "ZIP",
+      "app_version": "3.9.13567.0",
+      "zip_members": 161,
+      "slide_parts": 12,
+      "scenes": 1,
+      "variables": 8,
+      "media_parts": 100,
+      "slide_records": {
+        "triggers": 154,
+        "actual_layer_nodes": 3,
+        "text_boxes": 331,
+        "rich_text_documents": 331,
+        "span_count": 377,
+        "rich_plain_differences": 0,
+        "state_elements": 318,
+        "timing_elements": 1326
+      },
+      "trigger_actions": {
+        "showSubSlide": 37,
+        "adjustVar": 22,
+        "jumpToSlide": 43,
+        "submitInteraction": 10,
+        "hideSubSlide": 20,
+        "Move": 20,
+        "ResetQuizSL": 1,
+        "SubmitQuizSL": 1
+      },
+      "trigger_events": {
+        "OnClick": 121,
+        "OnEnd": 10,
+        "OnStart": 23
+      },
+      "feature_declarations": [],
+      "xml_parse_issues": [],
+      "embedded_text_inspector_notes": [],
+      "missing_relationships": [],
+      "external_relationships": 0,
+      "member_crc_reads": "all member reads succeeded",
+      "embedded_text_document_roots": {
+        "Document": 400,
+        "plain-string": 20
+      },
+      "embedded_text_owner_types": {
+        "textBox": 331,
+        "textEntry": 1,
+        "roundRect": 36,
+        "radio": 30,
+        "feedBackBtn": 20,
+        "rsltBtn": 2
+      },
+      "observed_object_element_counts": {
+        "textBox": 331,
+        "pic": 448,
+        "shape": 155,
+        "group": 10,
+        "radio": 360,
+        "button": 125,
+        "video": 155,
+        "audio": 155
+      },
+      "inspection": "readable",
+      "source_unchanged": true
+    },
+    {
+      "path": "{cmm125-2017}\\M4\\Module 4 Storyline.story",
+      "relative_path": "M4\\Module 4 Storyline.story",
+      "size_bytes": 67745426,
+      "sha256": "e403ff2df4540f2aa751bcf762e84a0bc365def2a20eb26cb1b553871915d4f8",
+      "signature_hex": "504b030414000000",
+      "container": "ZIP",
+      "app_version": "3.9.13567.0",
+      "zip_members": 332,
+      "slide_parts": 43,
+      "scenes": 1,
+      "variables": 1,
+      "media_parts": 142,
+      "slide_records": {
+        "triggers": 128,
+        "actual_layer_nodes": 0,
+        "text_boxes": 69,
+        "rich_text_documents": 69,
+        "span_count": 184,
+        "rich_plain_differences": 0,
+        "state_elements": 5,
+        "timing_elements": 98
+      },
+      "trigger_actions": {
+        "jumpToSlide": 128
+      },
+      "trigger_events": {
+        "OnNextButtonClick": 42,
+        "OnClick": 44,
+        "OnEnd": 42
+      },
+      "feature_declarations": [
+        {
+          "tag": "Tables",
+          "attributes": {},
+          "text": null
+        }
+      ],
+      "xml_parse_issues": [],
+      "embedded_text_inspector_notes": [],
+      "missing_relationships": [],
+      "external_relationships": 0,
+      "member_crc_reads": "all member reads succeeded",
+      "embedded_text_document_roots": {
+        "Document": 70
+      },
+      "embedded_text_owner_types": {
+        "textBox": 69,
+        "btn": 1
+      },
+      "observed_object_element_counts": {
+        "textBox": 69,
+        "pic": 28,
+        "shape": 128,
+        "button": 6,
+        "table": 2,
+        "video": 130,
+        "audio": 128
+      },
+      "inspection": "readable",
+      "source_unchanged": true
+    },
+    {
+      "path": "{cmm125-2017}\\M4\\Sample Quiz Module 4.story",
+      "relative_path": "M4\\Sample Quiz Module 4.story",
+      "size_bytes": 19220779,
+      "sha256": "3442402736003a1af6418bf5c9ce7e8f4c00002cec8ef754fb7bac0f1f7bf8d1",
+      "signature_hex": "504b030414000000",
+      "container": "ZIP",
+      "app_version": "3.9.13567.0",
+      "zip_members": 108,
+      "slide_parts": 8,
+      "scenes": 1,
+      "variables": 5,
+      "media_parts": 29,
+      "slide_records": {
+        "triggers": 38,
+        "actual_layer_nodes": 2,
+        "text_boxes": 20,
+        "rich_text_documents": 20,
+        "span_count": 20,
+        "rich_plain_differences": 0,
+        "state_elements": 85,
+        "timing_elements": 515
+      },
+      "trigger_actions": {
+        "jumpToSlide": 16,
+        "submitInteraction": 5,
+        "hideSubSlide": 15,
+        "showSubSlide": 2
+      },
+      "trigger_events": {
+        "OnNextButtonClick": 3,
+        "OnClick": 33,
+        "OnStart": 2
+      },
+      "feature_declarations": [
+        {
+          "tag": "CustomShapeName",
+          "attributes": {},
+          "text": null
+        }
+      ],
+      "xml_parse_issues": [],
+      "embedded_text_inspector_notes": [],
+      "missing_relationships": [],
+      "external_relationships": 0,
+      "member_crc_reads": "all member reads succeeded",
+      "embedded_text_document_roots": {
+        "Document": 67,
+        "plain-string": 25
+      },
+      "embedded_text_owner_types": {
+        "textBox": 20,
+        "radio": 20,
+        "feedBackBtn": 15,
+        "feedbackTextBox": 30,
+        "rect": 1,
+        "rsltBtn": 6
+      },
+      "observed_object_element_counts": {
+        "textBox": 20,
+        "pic": 11,
+        "shape": 43,
+        "radio": 240,
+        "button": 99,
+        "video": 44,
+        "audio": 43
+      },
+      "inspection": "readable",
+      "source_unchanged": true
+    },
+    {
+      "path": "{cmm125-2017}\\M5\\Module 5 Storyline.story",
+      "relative_path": "M5\\Module 5 Storyline.story",
+      "size_bytes": 45606042,
+      "sha256": "dd2e974279f7a51f731e2adef67dca9a0b2c32d3bbeb450f9beafc4509127501",
+      "signature_hex": "504b030414000000",
+      "container": "ZIP",
+      "app_version": "3.9.13510.0",
+      "zip_members": 329,
+      "slide_parts": 42,
+      "scenes": 1,
+      "variables": 1,
+      "media_parts": 141,
+      "slide_records": {
+        "triggers": 126,
+        "actual_layer_nodes": 0,
+        "text_boxes": 70,
+        "rich_text_documents": 70,
+        "span_count": 217,
+        "rich_plain_differences": 0,
+        "state_elements": 0,
+        "timing_elements": 85
+      },
+      "trigger_actions": {
+        "jumpToSlide": 126
+      },
+      "trigger_events": {
+        "OnNextButtonClick": 42,
+        "OnClick": 42,
+        "OnEnd": 42
+      },
+      "feature_declarations": [],
+      "xml_parse_issues": [],
+      "embedded_text_inspector_notes": [],
+      "missing_relationships": [],
+      "external_relationships": 0,
+      "member_crc_reads": "all member reads succeeded",
+      "embedded_text_document_roots": {
+        "Document": 70
+      },
+      "embedded_text_owner_types": {
+        "textBox": 70
+      },
+      "observed_object_element_counts": {
+        "textBox": 70,
+        "pic": 16,
+        "shape": 126,
+        "video": 129,
+        "audio": 126
+      },
+      "inspection": "readable",
+      "source_unchanged": true
+    },
+    {
+      "path": "{cmm125-2017}\\M5\\Sample Quiz Module 5.story",
+      "relative_path": "M5\\Sample Quiz Module 5.story",
+      "size_bytes": 4076457,
+      "sha256": "45e66fa9ea77d051e786aa5b5adc42992a70d4690cd2811d167f1b60be97ab54",
+      "signature_hex": "504b030414000000",
+      "container": "ZIP",
+      "app_version": "3.10.13923.0",
+      "zip_members": 107,
+      "slide_parts": 13,
+      "scenes": 1,
+      "variables": 5,
+      "media_parts": 39,
+      "slide_records": {
+        "triggers": 61,
+        "actual_layer_nodes": 2,
+        "text_boxes": 22,
+        "rich_text_documents": 17,
+        "span_count": 23,
+        "rich_plain_differences": 0,
+        "state_elements": 114,
+        "timing_elements": 775
+      },
+      "trigger_actions": {
+        "jumpToSlide": 28,
+        "submitInteraction": 10,
+        "hideSubSlide": 20,
+        "showSubSlide": 2,
+        "restartProject": 1
+      },
+      "trigger_events": {
+        "OnNextButtonClick": 3,
+        "OnClick": 55,
+        "OnEnd": 1,
+        "OnStart": 2
+      },
+      "feature_declarations": [],
+      "xml_parse_issues": [],
+      "embedded_text_inspector_notes": [
+        {
+          "part": "story/slides/slided.xml",
+          "reason": "Unparsed embedded text document"
+        },
+        {
+          "part": "story/slides/slided.xml",
+          "reason": "Unparsed embedded text document"
+        },
+        {
+          "part": "story/slides/slided.xml",
+          "reason": "Unparsed embedded text document"
+        },
+        {
+          "part": "story/slides/slided.xml",
+          "reason": "Unparsed embedded text document"
+        },
+        {
+          "part": "story/slides/slided.xml",
+          "reason": "Unparsed embedded text document"
+        }
+      ],
+      "missing_relationships": [],
+      "external_relationships": 0,
+      "member_crc_reads": "all member reads succeeded",
+      "embedded_text_document_roots": {
+        "Document": 59,
+        "plain-string": 66
+      },
+      "embedded_text_owner_types": {
+        "textBox": 22,
+        "btn": 2,
+        "radio": 40,
+        "feedbackTextBox": 40,
+        "feedBackBtn": 20,
+        "rsltBtn": 1
+      },
+      "observed_object_element_counts": {
+        "textBox": 22,
+        "pic": 46,
+        "shape": 63,
+        "radio": 480,
+        "button": 137,
+        "video": 66,
+        "audio": 63
+      },
+      "inspection": "readable",
+      "source_unchanged": true
+    },
+    {
+      "path": "{cmm125-2017}\\M6\\Module 6 Storyline.story",
+      "relative_path": "M6\\Module 6 Storyline.story",
+      "size_bytes": 66868630,
+      "sha256": "69384bed30958e704bd714b21ebcfbc7b9d02fb6a1404a51bb57c721f26fc7b6",
+      "signature_hex": "504b030414000000",
+      "container": "ZIP",
+      "app_version": "3.9.13510.0",
+      "zip_members": 356,
+      "slide_parts": 48,
+      "scenes": 1,
+      "variables": 1,
+      "media_parts": 155,
+      "slide_records": {
+        "triggers": 144,
+        "actual_layer_nodes": 0,
+        "text_boxes": 73,
+        "rich_text_documents": 73,
+        "span_count": 179,
+        "rich_plain_differences": 0,
+        "state_elements": 0,
+        "timing_elements": 100
+      },
+      "trigger_actions": {
+        "jumpToSlide": 144
+      },
+      "trigger_events": {
+        "OnNextButtonClick": 48,
+        "OnClick": 48,
+        "OnEnd": 48
+      },
+      "feature_declarations": [
+        {
+          "tag": "Tables",
+          "attributes": {},
+          "text": null
+        }
+      ],
+      "xml_parse_issues": [],
+      "embedded_text_inspector_notes": [],
+      "missing_relationships": [],
+      "external_relationships": 0,
+      "member_crc_reads": "all member reads succeeded",
+      "embedded_text_document_roots": {
+        "Document": 73
+      },
+      "embedded_text_owner_types": {
+        "textBox": 73
+      },
+      "observed_object_element_counts": {
+        "textBox": 73,
+        "pic": 32,
+        "shape": 144,
+        "table": 2,
+        "video": 148,
+        "audio": 144
+      },
+      "inspection": "readable",
+      "source_unchanged": true
+    },
+    {
+      "path": "{cmm125-2017}\\M6\\Sample Quiz Module 6.story",
+      "relative_path": "M6\\Sample Quiz Module 6.story",
+      "size_bytes": 2507838,
+      "sha256": "e9cea9b0c0077e74428d6cd74a17855c8cdc2318f657ccc63eb9441a1ba88fc4",
+      "signature_hex": "504b030414000000",
+      "container": "ZIP",
+      "app_version": "3.10.13923.0",
+      "zip_members": 327,
+      "slide_parts": 13,
+      "scenes": 1,
+      "variables": 5,
+      "media_parts": 220,
+      "slide_records": {
+        "triggers": 65,
+        "actual_layer_nodes": 0,
+        "text_boxes": 18,
+        "rich_text_documents": 18,
+        "span_count": 25,
+        "rich_plain_differences": 0,
+        "state_elements": 121,
+        "timing_elements": 1387
+      },
+      "trigger_actions": {
+        "jumpToSlide": 29,
+        "submitInteraction": 10,
+        "hideSubSlide": 20,
+        "showSubSlide": 2,
+        "ResetQuizSL": 2,
+        "ReviewQuizSL": 2
+      },
+      "trigger_events": {
+        "OnNextButtonClick": 1,
+        "OnClick": 61,
+        "OnEnd": 1,
+        "OnStart": 2
+      },
+      "feature_declarations": [
+        {
+          "tag": "PlaceholderParagraphFormatting",
+          "attributes": {},
+          "text": null
+        }
+      ],
+      "xml_parse_issues": [],
+      "embedded_text_inspector_notes": [],
+      "missing_relationships": [],
+      "external_relationships": 0,
+      "member_crc_reads": "all member reads succeeded",
+      "embedded_text_document_roots": {
+        "Document": 76,
+        "plain-string": 60
+      },
+      "embedded_text_owner_types": {
+        "textBox": 18,
+        "btn": 1,
+        "radio": 40,
+        "feedbackTextBox": 40,
+        "feedBackBtn": 20,
+        "rsltBtn": 13,
+        "resltVarTextBox": 4
+      },
+      "observed_object_element_counts": {
+        "textBox": 18,
+        "pic": 1012,
+        "shape": 65,
+        "group": 31,
+        "radio": 480,
+        "button": 146,
+        "video": 65,
+        "audio": 65
+      },
+      "inspection": "readable",
+      "source_unchanged": true
+    },
+    {
+      "path": "{cmm125-2017}\\M7\\Module 7 Storyline.story",
+      "relative_path": "M7\\Module 7 Storyline.story",
+      "size_bytes": 70090854,
+      "sha256": "eb39e255b8830fd241b7bedcc7f34bca6d1f401d2ccb106e1bd267e8f1796986",
+      "signature_hex": "504b030414000000",
+      "container": "ZIP",
+      "app_version": "3.9.13567.0",
+      "zip_members": 392,
+      "slide_parts": 56,
+      "scenes": 1,
+      "variables": 1,
+      "media_parts": 175,
+      "slide_records": {
+        "triggers": 168,
+        "actual_layer_nodes": 0,
+        "text_boxes": 93,
+        "rich_text_documents": 93,
+        "span_count": 257,
+        "rich_plain_differences": 0,
+        "state_elements": 0,
+        "timing_elements": 116
+      },
+      "trigger_actions": {
+        "jumpToSlide": 168
+      },
+      "trigger_events": {
+        "OnNextButtonClick": 56,
+        "OnClick": 56,
+        "OnEnd": 56
+      },
+      "feature_declarations": [],
+      "xml_parse_issues": [],
+      "embedded_text_inspector_notes": [],
+      "missing_relationships": [],
+      "external_relationships": 0,
+      "member_crc_reads": "all member reads succeeded",
+      "embedded_text_document_roots": {
+        "Document": 93
+      },
+      "embedded_text_owner_types": {
+        "textBox": 93
+      },
+      "observed_object_element_counts": {
+        "textBox": 93,
+        "pic": 24,
+        "shape": 168,
+        "video": 173,
+        "audio": 168
+      },
+      "inspection": "readable",
+      "source_unchanged": true
+    },
+    {
+      "path": "{cmm125-2017}\\M7\\Sample Quiz Module 7.story",
+      "relative_path": "M7\\Sample Quiz Module 7.story",
+      "size_bytes": 13903571,
+      "sha256": "e7103a68e70b1e38e2156646b3b31614e07bfb5502f1022e3810858119db3307",
+      "signature_hex": "504b030414000000",
+      "container": "ZIP",
+      "app_version": "3.10.13923.0",
+      "zip_members": 83,
+      "slide_parts": 8,
+      "scenes": 1,
+      "variables": 5,
+      "media_parts": 38,
+      "slide_records": {
+        "triggers": 24,
+        "actual_layer_nodes": 2,
+        "text_boxes": 69,
+        "rich_text_documents": 53,
+        "span_count": 60,
+        "rich_plain_differences": 0,
+        "state_elements": 187,
+        "timing_elements": 553
+      },
+      "trigger_actions": {
+        "jumpToSlide": 14,
+        "submitInteraction": 4,
+        "SubmitQuizSL": 1,
+        "showSubSlide": 2,
+        "exitProject": 2,
+        "restartProject": 1
+      },
+      "trigger_events": {
+        "OnClick": 21,
+        "OnStart": 3
+      },
+      "feature_declarations": [
+        {
+          "tag": "CustomShapeName",
+          "attributes": {},
+          "text": null
+        }
+      ],
+      "xml_parse_issues": [],
+      "embedded_text_inspector_notes": [],
+      "missing_relationships": [],
+      "external_relationships": 0,
+      "member_crc_reads": "all member reads succeeded",
+      "embedded_text_document_roots": {
+        "Document": 84
+      },
+      "embedded_text_owner_types": {
+        "textBox": 53,
+        "btn": 15,
+        "feedbackTextBox": 16
+      },
+      "observed_object_element_counts": {
+        "textBox": 69,
+        "pic": 66,
+        "shape": 24,
+        "group": 16,
+        "radio": 192,
+        "button": 90,
+        "video": 25,
+        "audio": 24
+      },
+      "inspection": "readable",
+      "source_unchanged": true
+    },
+    {
+      "path": "{cmm125-2017}\\M8\\Module 8 Storyline.story",
+      "relative_path": "M8\\Module 8 Storyline.story",
+      "size_bytes": 40589530,
+      "sha256": "30475ec34920e172da7a5dad012de573a908a95f7fa11de565624446fdc9c32a",
+      "signature_hex": "504b030414000000",
+      "container": "ZIP",
+      "app_version": "3.9.13510.0",
+      "zip_members": 257,
+      "slide_parts": 24,
+      "scenes": 1,
+      "variables": 1,
+      "media_parts": 105,
+      "slide_records": {
+        "triggers": 72,
+        "actual_layer_nodes": 0,
+        "text_boxes": 36,
+        "rich_text_documents": 36,
+        "span_count": 56,
+        "rich_plain_differences": 0,
+        "state_elements": 0,
+        "timing_elements": 62
+      },
+      "trigger_actions": {
+        "jumpToSlide": 72
+      },
+      "trigger_events": {
+        "OnNextButtonClick": 24,
+        "OnClick": 24,
+        "OnEnd": 24
+      },
+      "feature_declarations": [],
+      "xml_parse_issues": [],
+      "embedded_text_inspector_notes": [],
+      "missing_relationships": [],
+      "external_relationships": 0,
+      "member_crc_reads": "all member reads succeeded",
+      "embedded_text_document_roots": {
+        "Document": 36
+      },
+      "embedded_text_owner_types": {
+        "textBox": 36
+      },
+      "observed_object_element_counts": {
+        "textBox": 36,
+        "pic": 32,
+        "shape": 72,
+        "video": 75,
+        "audio": 72
+      },
+      "inspection": "readable",
+      "source_unchanged": true
+    },
+    {
+      "path": "{cmm125-2017}\\M8\\Sample Quiz Module 8.story",
+      "relative_path": "M8\\Sample Quiz Module 8.story",
+      "size_bytes": 3548911,
+      "sha256": "a32edc14e2df582dcc34d6264dde13b2f22f38ea2e14b8e959bd1be0d3631574",
+      "signature_hex": "504b030414000000",
+      "container": "ZIP",
+      "app_version": "3.10.13923.0",
+      "zip_members": 86,
+      "slide_parts": 7,
+      "scenes": 1,
+      "variables": 8,
+      "media_parts": 43,
+      "slide_records": {
+        "triggers": 31,
+        "actual_layer_nodes": 3,
+        "text_boxes": 14,
+        "rich_text_documents": 14,
+        "span_count": 22,
+        "rich_plain_differences": 0,
+        "state_elements": 50,
+        "timing_elements": 414
+      },
+      "trigger_actions": {
+        "showSubSlide": 3,
+        "jumpToSlide": 12,
+        "submitInteraction": 5,
+        "hideSubSlide": 10,
+        "SubmitQuizSL": 1
+      },
+      "trigger_events": {
+        "OnClick": 28,
+        "OnStart": 3
+      },
+      "feature_declarations": [],
+      "xml_parse_issues": [],
+      "embedded_text_inspector_notes": [],
+      "missing_relationships": [],
+      "external_relationships": 0,
+      "member_crc_reads": "all member reads succeeded",
+      "embedded_text_document_roots": {
+        "Document": 42,
+        "plain-string": 30
+      },
+      "embedded_text_owner_types": {
+        "textEntry": 1,
+        "textBox": 14,
+        "rect": 6,
+        "roundRectCallout": 1,
+        "radio": 20,
+        "feedbackTextBox": 20,
+        "feedBackBtn": 10
+      },
+      "observed_object_element_counts": {
+        "textBox": 14,
+        "pic": 69,
+        "shape": 32,
+        "radio": 240,
+        "button": 60,
+        "video": 32,
+        "audio": 32
+      },
+      "inspection": "readable",
+      "source_unchanged": true
+    }
+  ]
+}

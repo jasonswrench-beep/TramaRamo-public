@@ -1,0 +1,11 @@
+# Diagnostics text writer contract
+
+`StoryDiagnosticsTextWriter.WriteFresh()` is a separate local file transaction over exactly one `StoryDiagnosticsTextDocument` returned by the current-process renderer. Reconstructing an equal public record is insufficient: the renderer privately attests the exact strict UTF-8 bytes, byte count, text SHA-256 and report-evidence SHA-256. The writer rechecks that attestation before staging and immediately before commit. The closed payload limit is 4 MiB.
+
+The caller supplies one explicit destination. It must resolve to a new `.txt` file beneath an existing real directory, may not be a filesystem root, and may not traverse a symbolic link or reparse point. Existing files and directories are never replaced. The writer creates one unpredictable dot-prefixed sibling staging file with `CreateNew`, writes the exact no-BOM UTF-8 bytes, flushes them to disk, verifies byte-for-byte content plus size/SHA-256, rechecks the document and destination, then performs one atomic no-overwrite rename.
+
+On failure, cleanup targets only that unique owned staging file. A committed destination is never treated as staging. The result retains the canonical destination, exact size, text SHA-256 and originating report-evidence SHA-256. The operation does not reread or change the `.story` project, recovery snapshots, prior-session marker, application history or diagnostic evidence.
+
+The editor now reaches this Core writer only through the diagnostics dialog's separate explicit **Save report…** action and caller-selected destination. There is still no automatic export. The writer does not choose a path, overwrite, open output, schedule work, repair, delete, restore, upload or publish. The book's Chapter 16 local-output guidance was reread: generated output stays separate from the editable `.story` source, the destination is chosen explicitly, and local output remains distinct from distribution/publication. See `diagnostics-text-save-route-contract.md`.
+
+The focused disposable fixture verifies exact no-BOM bytes, independent text/report hashes, current-process attestation, new `.txt` enforcement, existing/missing/directory destination rejection, owned-staging cleanup and unchanged source/marker/package history. Windows sharing, reparse, destination-race and disk-failure injection remain deferred.

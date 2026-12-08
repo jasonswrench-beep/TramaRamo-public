@@ -1,0 +1,9 @@
+# Layer source and visible order
+
+ReorderLayer resolves one current owned slide/layer under a unique source layer list. All layer GUIDs and namespaces must be unambiguous; unknown list elements or explicit index/order/zOrder fields reject. The operation moves exact lexical source fragments between existing slots. Comments/whitespace, layer contents and source IDs/references, resources, settings, duration and the base slide retain their bytes. It adds no parts. No-op preserves Redo; outer failure restores exact bytes/Redo.
+
+Core indices describe source-list back-to-front order. Storyline360 displays the list in reverse, with the base slide last. The actual editor uses that same order; Up increments the source index, Down decrements it. Boundary buttons disable correctly. Selected layer stays selected through source refresh/Undo/Redo; draft cancellation and busy/pointer/map guards prevent partial operations. No drag control is claimed.
+
+Four new Core fixtures and four new WPF scenarios extend the layer suites. Qualified namespaces and real existing layer source are covered. The32-project corpus includes 23 actual existing-layer reorder/save/reopen/exact-Undo samples, in addition to independent layer creation/content/properties/preservation. The new WPF footer and reversed list were visually reviewed at1080x700.
+
+Native360 displayed Summary/Updated details/Practice/Base for source Practice/Updated details/Summary, both before and after separate native save/close/reopen. Independent ZIP/XML inventories retained all three identities/order plus the selected layer's content/settings/timing, and the authored source hash stayed unchanged. See native-layer-order-v021-results.json for the exact final Core hash and scoped limits. Guide printed152/PDF170 was read. Full preview/font conversion, native drag interoperability, layer duplication/deletion and states remain separate work.

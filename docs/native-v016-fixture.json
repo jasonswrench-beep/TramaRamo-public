@@ -1,0 +1,8 @@
+{
+  "source": "{chatgpt-workspace}\\{project}\\StoryCanvas\\work\\course-authoring-0.16\\check-results\\native-v016\\new-course-6348f2cb.story",
+  "authored": "{chatgpt-workspace}\\{project}\\StoryCanvas\\work\\course-authoring-0.16\\check-results/native-v016\\new-course-authored-6348f2cb.story",
+  "core_sha256": "C16D30248029940D1C509A8DC65874C2A68A41A708E8F4FCFB61F1BC13CC3C75",
+  "authored_sha256": "1B64CD693826EDEB5BBFA2269AE90FB7702FC57627D3972D2D15002E2DDA026C",
+  "expected_slides": 3,
+  "expected_regular_scenes": 2
+}

@@ -1,0 +1,46 @@
+{
+  "timestamp_utc": "2026-11-23T12:30:40.6731791+00:00",
+  "app_sha256": "EFDC336228034284370F8904EB4306CDD5E5D30D9D8D3437FC1EB382F70065AE",
+  "core_sha256": "05AADFABAF18FEF5BB2F9A12FB2BD77D2E144224D077E401BD595E6CBAAE9978",
+  "passed": 9,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "New dialog validates names and integer dimensions without consuming invalid input",
+      "passed": true
+    },
+    {
+      "name": "Welcome command creates and selects an editable independent course",
+      "passed": true
+    },
+    {
+      "name": "Cancelled options preserve unapplied drafts and never open a path picker",
+      "passed": true
+    },
+    {
+      "name": "Cancelled filename preserves drafts before any leave confirmation",
+      "passed": true
+    },
+    {
+      "name": "Existing destination rejects without replacing its bytes or active project",
+      "passed": true
+    },
+    {
+      "name": "Unsaved cancellation keeps the current course and pending slide-name draft",
+      "passed": true
+    },
+    {
+      "name": "Accepted leave only resets tabs and drafts after successful creation",
+      "passed": true
+    },
+    {
+      "name": "New command honors busy and pointer guards before showing dialogs",
+      "passed": true
+    },
+    {
+      "name": "Project and scene commands fit the minimum-width editor",
+      "passed": true
+    }
+  ],
+  "scope": "Actual WPF new-course dialog/routed command, independent files, cancellation, draft/leave/error guards, tabs and minimum layout. Native round trip and rendering fidelity are separately reported."
+}

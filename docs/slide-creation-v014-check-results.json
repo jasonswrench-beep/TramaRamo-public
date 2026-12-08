@@ -1,0 +1,363 @@
+{
+  "timestamp_utc": "2026-11-23T12:32:25.1104727+00:00",
+  "core_sha256": "05AADFABAF18FEF5BB2F9A12FB2BD77D2E144224D077E401BD595E6CBAAE9978",
+  "passed": 48,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "Blank-layout discovery proves theme/master ownership and makes no history",
+      "passed": true
+    },
+    {
+      "name": "New blank slide has independent identity, explicit package links and white empty content",
+      "passed": true
+    },
+    {
+      "name": "Objects created on new slides remain independently editable and survive reopen",
+      "passed": true
+    },
+    {
+      "name": "Created source satisfies records verified by Storyline 360 native acceptance",
+      "passed": true
+    },
+    {
+      "name": "New scenes own one fresh blank slide and undo both in one action",
+      "passed": true
+    },
+    {
+      "name": "Repeated insertion has fresh part/relationship/owned IDs and precise destination order",
+      "passed": true
+    },
+    {
+      "name": "Foreign, removed, question-bank and synthetic scenes cannot receive new slides",
+      "passed": true
+    },
+    {
+      "name": "Current stale scene models resolve by identity after other source edits",
+      "passed": true
+    },
+    {
+      "name": "Names, positions and unavailable layouts reject without disturbing Redo",
+      "passed": true
+    },
+    {
+      "name": "Missing catalogs and unsupported content-type metadata disable creation",
+      "passed": true
+    },
+    {
+      "name": "Unregistered, externally linked and nonempty layouts are not blank choices",
+      "passed": true
+    },
+    {
+      "name": "Duplicate layout identity or multiple content-master owners cannot be guessed",
+      "passed": true
+    },
+    {
+      "name": "Creation retains inherited namespace ownership and immediate object editing",
+      "passed": true
+    },
+    {
+      "name": "UTF-16/BOM edited root/link/type documents retain their original encoding",
+      "passed": true
+    },
+    {
+      "name": "Outer transaction and incompatible-catalog failures preserve graph/history versions",
+      "passed": true
+    },
+    {
+      "name": "Unmapped scene-entry metadata and complex slide ownership reject insertion",
+      "passed": true
+    },
+    {
+      "name": "Blank slide corpus: call-center-source.story",
+      "passed": true
+    },
+    {
+      "name": "Blank slide corpus: e-learning-battleship-game.story",
+      "passed": true
+    },
+    {
+      "name": "Blank slide corpus: GetTheBananas-JeanetteBrooks.story",
+      "passed": true
+    },
+    {
+      "name": "Blank slide corpus: multiplechoice - SL2 Backup.story",
+      "passed": true
+    },
+    {
+      "name": "Blank slide corpus: multiplechoice.story",
+      "passed": true
+    },
+    {
+      "name": "Blank slide corpus: multiple_dots.story",
+      "passed": true
+    },
+    {
+      "name": "Blank slide corpus: PirateWars-Saglam.story",
+      "passed": true
+    },
+    {
+      "name": "Blank slide corpus: RandomDiceGameDownload-DianaMyers.story",
+      "passed": true
+    },
+    {
+      "name": "Blank slide corpus: scoreboard-results-template.story",
+      "passed": true
+    },
+    {
+      "name": "Blank slide corpus: shootout - SL2 Backup.story",
+      "passed": true
+    },
+    {
+      "name": "Blank slide corpus: shootout.story",
+      "passed": true
+    },
+    {
+      "name": "Blank slide corpus: SL360-JEOPARDY.story",
+      "passed": true
+    },
+    {
+      "name": "Blank slide corpus: Module 1 - CA.story",
+      "passed": true
+    },
+    {
+      "name": "Blank slide corpus: Sample Quiz Module 1.story",
+      "passed": true
+    },
+    {
+      "name": "Blank slide corpus: Module 2 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Blank slide corpus: Sample Quiz Module 2.story",
+      "passed": true
+    },
+    {
+      "name": "Blank slide corpus: Module 3 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Blank slide corpus: Sample Quiz Module 3.story",
+      "passed": true
+    },
+    {
+      "name": "Blank slide corpus: Module 4 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Blank slide corpus: Sample Quiz Module 4.story",
+      "passed": true
+    },
+    {
+      "name": "Blank slide corpus: Module 5 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Blank slide corpus: Sample Quiz Module 5.story",
+      "passed": true
+    },
+    {
+      "name": "Blank slide corpus: Module 6 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Blank slide corpus: Sample Quiz Module 6.story",
+      "passed": true
+    },
+    {
+      "name": "Blank slide corpus: Module 7 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Blank slide corpus: Sample Quiz Module 7.story",
+      "passed": true
+    },
+    {
+      "name": "Blank slide corpus: Module 8 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Blank slide corpus: Sample Quiz Module 8.story",
+      "passed": true
+    },
+    {
+      "name": "Blank slide corpus: Coronavirus Presentation - backup.story",
+      "passed": true
+    },
+    {
+      "name": "Blank slide corpus: T\u0026D Skill Assessment - SL2 Backup.story",
+      "passed": true
+    },
+    {
+      "name": "Blank slide corpus: T\u0026D Skill Assessment.story",
+      "passed": true
+    },
+    {
+      "name": "Blank slide corpus: Understanding the 7th Edition of APA Style.story",
+      "passed": true
+    }
+  ],
+  "corpus": [
+    {
+      "file": "call-center-source.story",
+      "created": true,
+      "reason": "Blank slide and new scene save/reopen/content/Undo"
+    },
+    {
+      "file": "e-learning-battleship-game.story",
+      "created": false,
+      "reason": "No mapped empty content layout or source graph"
+    },
+    {
+      "file": "GetTheBananas-JeanetteBrooks.story",
+      "created": true,
+      "reason": "Blank slide and new scene save/reopen/content/Undo"
+    },
+    {
+      "file": "multiplechoice - SL2 Backup.story",
+      "created": true,
+      "reason": "Blank slide and new scene save/reopen/content/Undo"
+    },
+    {
+      "file": "multiplechoice.story",
+      "created": true,
+      "reason": "Blank slide and new scene save/reopen/content/Undo"
+    },
+    {
+      "file": "multiple_dots.story",
+      "created": true,
+      "reason": "Blank slide and new scene save/reopen/content/Undo"
+    },
+    {
+      "file": "PirateWars-Saglam.story",
+      "created": true,
+      "reason": "Blank slide and new scene save/reopen/content/Undo"
+    },
+    {
+      "file": "RandomDiceGameDownload-DianaMyers.story",
+      "created": true,
+      "reason": "Blank slide and new scene save/reopen/content/Undo"
+    },
+    {
+      "file": "scoreboard-results-template.story",
+      "created": false,
+      "reason": "No mapped empty content layout or source graph"
+    },
+    {
+      "file": "shootout - SL2 Backup.story",
+      "created": true,
+      "reason": "Blank slide and new scene save/reopen/content/Undo"
+    },
+    {
+      "file": "shootout.story",
+      "created": true,
+      "reason": "Blank slide and new scene save/reopen/content/Undo"
+    },
+    {
+      "file": "SL360-JEOPARDY.story",
+      "created": true,
+      "reason": "Blank slide and new scene save/reopen/content/Undo"
+    },
+    {
+      "file": "Module 1 - CA.story",
+      "created": true,
+      "reason": "Blank slide and new scene save/reopen/content/Undo"
+    },
+    {
+      "file": "Sample Quiz Module 1.story",
+      "created": true,
+      "reason": "Blank slide and new scene save/reopen/content/Undo"
+    },
+    {
+      "file": "Module 2 Storyline.story",
+      "created": true,
+      "reason": "Blank slide and new scene save/reopen/content/Undo"
+    },
+    {
+      "file": "Sample Quiz Module 2.story",
+      "created": true,
+      "reason": "Blank slide and new scene save/reopen/content/Undo"
+    },
+    {
+      "file": "Module 3 Storyline.story",
+      "created": true,
+      "reason": "Blank slide and new scene save/reopen/content/Undo"
+    },
+    {
+      "file": "Sample Quiz Module 3.story",
+      "created": true,
+      "reason": "Blank slide and new scene save/reopen/content/Undo"
+    },
+    {
+      "file": "Module 4 Storyline.story",
+      "created": true,
+      "reason": "Blank slide and new scene save/reopen/content/Undo"
+    },
+    {
+      "file": "Sample Quiz Module 4.story",
+      "created": true,
+      "reason": "Blank slide and new scene save/reopen/content/Undo"
+    },
+    {
+      "file": "Module 5 Storyline.story",
+      "created": true,
+      "reason": "Blank slide and new scene save/reopen/content/Undo"
+    },
+    {
+      "file": "Sample Quiz Module 5.story",
+      "created": true,
+      "reason": "Blank slide and new scene save/reopen/content/Undo"
+    },
+    {
+      "file": "Module 6 Storyline.story",
+      "created": true,
+      "reason": "Blank slide and new scene save/reopen/content/Undo"
+    },
+    {
+      "file": "Sample Quiz Module 6.story",
+      "created": true,
+      "reason": "Blank slide and new scene save/reopen/content/Undo"
+    },
+    {
+      "file": "Module 7 Storyline.story",
+      "created": true,
+      "reason": "Blank slide and new scene save/reopen/content/Undo"
+    },
+    {
+      "file": "Sample Quiz Module 7.story",
+      "created": true,
+      "reason": "Blank slide and new scene save/reopen/content/Undo"
+    },
+    {
+      "file": "Module 8 Storyline.story",
+      "created": true,
+      "reason": "Blank slide and new scene save/reopen/content/Undo"
+    },
+    {
+      "file": "Sample Quiz Module 8.story",
+      "created": true,
+      "reason": "Blank slide and new scene save/reopen/content/Undo"
+    },
+    {
+      "file": "Coronavirus Presentation - backup.story",
+      "created": true,
+      "reason": "Blank slide and new scene save/reopen/content/Undo"
+    },
+    {
+      "file": "T\u0026D Skill Assessment - SL2 Backup.story",
+      "created": true,
+      "reason": "Blank slide and new scene save/reopen/content/Undo"
+    },
+    {
+      "file": "T\u0026D Skill Assessment.story",
+      "created": true,
+      "reason": "Blank slide and new scene save/reopen/content/Undo"
+    },
+    {
+      "file": "Understanding the 7th Edition of APA Style.story",
+      "created": true,
+      "reason": "Blank slide and new scene save/reopen/content/Undo"
+    }
+  ],
+  "limitations": "Existing uniquely owned empty content layouts only; original projects preserved. New slides have white background and no authored objects/actions. Native Storyline acceptance, standalone new-project creation and publishing remain separate gates."
+}

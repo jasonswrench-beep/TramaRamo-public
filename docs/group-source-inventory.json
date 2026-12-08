@@ -1,0 +1,11 @@
+{
+  "scope": "32 supported ZIP/XML projects; all group records in slide parts, including nested/state groups",
+  "counts": {
+    "groups": 260,
+    "loc_present": 260,
+    "references": 228,
+    "embedded": 0
+  },
+  "projects_with_group_records": 12,
+  "note": "Raw group XML stays outside the application/source deliverable. See group-geometry-v07-check-results.json for supported slide/layer root groups and sampled translation outcomes."
+}

@@ -1,0 +1,6 @@
+<Project>
+  <!-- Security review T-L4: every test project resolves private course paths through one shared lookup. -->
+  <ItemGroup Condition="'$(MSBuildProjectExtension)' == '.csproj'">
+    <Compile Include="$(MSBuildThisFileDirectory)Shared/CorpusPaths.cs" Link="Shared/CorpusPaths.cs" />
+  </ItemGroup>
+</Project>

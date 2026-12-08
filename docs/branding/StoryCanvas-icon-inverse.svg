@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">StoryCanvas branching scenario icon</title>
+  <rect width="256" height="256" rx="47" fill="#F2EFE6"/>
+  <path d="M128 97v33M65 164v-34h126v34" fill="none" stroke="#2F3B33" stroke-width="10" stroke-linejoin="round"/>
+  <rect x="60" y="44" width="136" height="56" rx="11" fill="#2F3B33"/>
+  <rect x="19" y="159" width="94" height="50" rx="10" fill="#A3B5A0"/>
+  <rect x="143" y="159" width="94" height="50" rx="10" fill="#D9C9A8"/>
+</svg>

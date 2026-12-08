@@ -1,0 +1,11 @@
+# Stored automatic slide-advance preview contract (isolated 0.24 source, untested)
+
+`StoryPreviewSession` captures the exact `StorySlide.AdvancesAutomatically` projection at session creation only for slides in mapped regular scenes. It separately captures the next slide within each same regular scene. Question-bank and unassigned slides are excluded, and the last slide in a scene has no bounded automatic destination.
+
+`DispatchStoredAutomaticAdvance()` consumes the current lifecycle batch. It navigates only when that batch contains the current slide's `TimelineEnd`, the captured slide had exact `advMode=auto`, and a captured next slide exists in the same regular scene. Success clears the consumed observations, performs one transient navigation, resets the playhead/playing state and preserves Back history. TimelineStart, `advMode=user`, last-slide and unsupported-scope batches drain without navigation.
+
+The independent preview exposes this behavior behind its own unchecked accessible opt-in. It is mutually exclusive with the separate mapped relative-trigger opt-in so one timeline end cannot dispatch competing automatic and trigger navigation routes. The route runs only when playback newly crosses TimelineEnd, logs the result, keeps manual navigation available and announces a bounded no-destination result without closing preview.
+
+This contract does not create or edit timing triggers, infer a transition type/duration, consult `useNextTrans`, execute animation, continue across scene boundaries, enter question banks, apply revisit policy or change package bytes/history. It changes only transient preview navigation. Guide printed 50/PDF 68 provides the slide automatic-versus-user workflow and the independent preview foundation supplies the explicit execution boundary; native runtime equivalence remains unclaimed.
+
+Focused PackageHistory source covers initial-event/user/last-slide boundaries, strict-source rejection, exact same-scene navigation, Back state and package/history purity. Focused NewProject WPF source covers accessible default-off opt-in, mutual exclusion, timeline-end route, status/log, package/history purity and exact fixture cleanup. Windows compilation, actual playback inspection and disposable native Storyline comparison remain required before `[x]` promotion.

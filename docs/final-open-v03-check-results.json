@@ -1,0 +1,586 @@
+{
+  "timestamp_utc": "2026-11-21T21:55:46.1458358+00:00",
+  "inputs": 34,
+  "passed": 31,
+  "unsupported_rejected": 3,
+  "edited_projects": 1,
+  "geometry_and_rename_roundtrip": true,
+  "failures": 0,
+  "suite_errors": [],
+  "native_storyline_reopen": "not verified by this harness; an independent native-app gate is required",
+  "run_directory": "{chatgpt-workspace}\\{project}\\StoryCanvas\\check-results\\final-open-v03\\run-aca8d633c7374f28878be4ee8a8648af",
+  "cases": [
+    {
+      "File": "{chatgpt-workspace}\\{project}\\work\\storycanvas-v03\\call-center-source.story",
+      "Status": "passed",
+      "Version": "3.83.31444.0",
+      "Slides": 46,
+      "EntryCount": 275,
+      "OriginalSha256": "A6E32AA862A3DA1522C8963BE2C8AD408623BE62B63B677BFE746264BD908909",
+      "EditedPart": "story/slides/slide.xml",
+      "SourceUnchanged": true,
+      "Checks": [
+        "Open and byte-identical no-change SaveCopy",
+        "Source overwrite refused",
+        "Text edit, escaping, reopening, and unrelated decoded/raw ZIP preservation",
+        "Undo restores original bytes; redo reproduces edited content",
+        "Slide rename and object geometry survive a separate round trip"
+      ],
+      "Error": null
+    },
+    {
+      "File": "{cmm125-2017}\\Graphics\\Games\\e-learning-battleship-game.story",
+      "Status": "passed",
+      "Version": "2.7.1509.1408",
+      "Slides": 11,
+      "EntryCount": 66,
+      "OriginalSha256": "7327B6A5D6C46F3E085070A5482DD2849E50AF4337F4101A21F1565201268746",
+      "EditedPart": null,
+      "SourceUnchanged": true,
+      "Checks": [
+        "Open and byte-identical no-change SaveCopy",
+        "Source overwrite refused",
+        "Edit limit reached; open/no-change checks only"
+      ],
+      "Error": null
+    },
+    {
+      "File": "{cmm125-2017}\\Graphics\\Games\\GetBananas-JeanetteBrooks\\GetTheBananas-JeanetteBrooks - SL1 Backup.story",
+      "Status": "unsupported-rejected",
+      "Version": null,
+      "Slides": 0,
+      "EntryCount": 0,
+      "OriginalSha256": "DB7E755DA8ED9E7AD7C67AE0AF7E010B9AA896159FEE16E4CABA72C5C89F1AEB",
+      "EditedPart": null,
+      "SourceUnchanged": true,
+      "Checks": [
+        "Unsupported legacy container rejected with an explanatory error"
+      ],
+      "Error": null
+    },
+    {
+      "File": "{cmm125-2017}\\Graphics\\Games\\GetBananas-JeanetteBrooks\\GetTheBananas-JeanetteBrooks.story",
+      "Status": "passed",
+      "Version": "3.9.13567.0",
+      "Slides": 38,
+      "EntryCount": 453,
+      "OriginalSha256": "AB9346B4E16C70938806AA261E6EE17FDA4EE9CF5E126014E378252BC68C0562",
+      "EditedPart": null,
+      "SourceUnchanged": true,
+      "Checks": [
+        "Open and byte-identical no-change SaveCopy",
+        "Source overwrite refused",
+        "Edit limit reached; open/no-change checks only"
+      ],
+      "Error": null
+    },
+    {
+      "File": "{cmm125-2017}\\Graphics\\Games\\multiplechoice - SL2 Backup.story",
+      "Status": "passed",
+      "Version": "2.9.1605.1919",
+      "Slides": 8,
+      "EntryCount": 68,
+      "OriginalSha256": "EA734C525EC0E08B41CE4C7C30A3757F5032105516437D39BC5A0ED1FFE1FC4F",
+      "EditedPart": null,
+      "SourceUnchanged": true,
+      "Checks": [
+        "Open and byte-identical no-change SaveCopy",
+        "Source overwrite refused",
+        "Edit limit reached; open/no-change checks only"
+      ],
+      "Error": null
+    },
+    {
+      "File": "{cmm125-2017}\\Graphics\\Games\\multiplechoice.story",
+      "Status": "passed",
+      "Version": "3.9.13567.0",
+      "Slides": 8,
+      "EntryCount": 64,
+      "OriginalSha256": "02BA60FFD7FCC2AC0435B0C2C62BB9EE2501D81854A95B2CE62568F42BD35E43",
+      "EditedPart": null,
+      "SourceUnchanged": true,
+      "Checks": [
+        "Open and byte-identical no-change SaveCopy",
+        "Source overwrite refused",
+        "Edit limit reached; open/no-change checks only"
+      ],
+      "Error": null
+    },
+    {
+      "File": "{cmm125-2017}\\Graphics\\Games\\multiple_dots.story",
+      "Status": "passed",
+      "Version": "2.10.1607.1221",
+      "Slides": 6,
+      "EntryCount": 59,
+      "OriginalSha256": "A69A24884C4B8C9A1D5C2288D3ACF4FBCEB65C86E2BFFC1C7D5DD955654BCEA9",
+      "EditedPart": null,
+      "SourceUnchanged": true,
+      "Checks": [
+        "Open and byte-identical no-change SaveCopy",
+        "Source overwrite refused",
+        "Edit limit reached; open/no-change checks only"
+      ],
+      "Error": null
+    },
+    {
+      "File": "{cmm125-2017}\\Graphics\\Games\\PirateWars-Saglam - SL1 Backup.story",
+      "Status": "unsupported-rejected",
+      "Version": null,
+      "Slides": 0,
+      "EntryCount": 0,
+      "OriginalSha256": "EE54732701C6C0DF51561C7C61DDF906E8AA1DE19BBA0A0CE8C26C88F66CA901",
+      "EditedPart": null,
+      "SourceUnchanged": true,
+      "Checks": [
+        "Unsupported legacy container rejected with an explanatory error"
+      ],
+      "Error": null
+    },
+    {
+      "File": "{cmm125-2017}\\Graphics\\Games\\PirateWars-Saglam.story",
+      "Status": "passed",
+      "Version": "3.9.13567.0",
+      "Slides": 4,
+      "EntryCount": 89,
+      "OriginalSha256": "0008747C5F49467EFDEBCFB5BC53C6A7F43CF3CFE5A702097CAC98CB04D1B9C9",
+      "EditedPart": null,
+      "SourceUnchanged": true,
+      "Checks": [
+        "Open and byte-identical no-change SaveCopy",
+        "Source overwrite refused",
+        "Edit limit reached; open/no-change checks only"
+      ],
+      "Error": null
+    },
+    {
+      "File": "{cmm125-2017}\\Graphics\\Games\\RandomDiceGameDownload-DianaMyers.story",
+      "Status": "passed",
+      "Version": "2.11.1609.3020",
+      "Slides": 65,
+      "EntryCount": 169,
+      "OriginalSha256": "5CD216D5CA39DC4614CFA272EBDAB91B0357A76262CA924E30C7792656C137A6",
+      "EditedPart": null,
+      "SourceUnchanged": true,
+      "Checks": [
+        "Open and byte-identical no-change SaveCopy",
+        "Source overwrite refused",
+        "Edit limit reached; open/no-change checks only"
+      ],
+      "Error": null
+    },
+    {
+      "File": "{cmm125-2017}\\Graphics\\Games\\scoreboard-results-template.story",
+      "Status": "passed",
+      "Version": "2.4.1501.717",
+      "Slides": 7,
+      "EntryCount": 57,
+      "OriginalSha256": "AC14E8F0262FC74AE1CF3F803611AFFF51ADA91DF4E0D21D51B4969B2BDEC129",
+      "EditedPart": null,
+      "SourceUnchanged": true,
+      "Checks": [
+        "Open and byte-identical no-change SaveCopy",
+        "Source overwrite refused",
+        "Edit limit reached; open/no-change checks only"
+      ],
+      "Error": null
+    },
+    {
+      "File": "{cmm125-2017}\\Graphics\\Games\\shootout - SL2 Backup.story",
+      "Status": "passed",
+      "Version": "2.10.1607.1221",
+      "Slides": 12,
+      "EntryCount": 139,
+      "OriginalSha256": "1E9EA8E01D291A95DE4FE3967AA9FCBF12E958AC271D3ED1300BD49BBD9A68F6",
+      "EditedPart": null,
+      "SourceUnchanged": true,
+      "Checks": [
+        "Open and byte-identical no-change SaveCopy",
+        "Source overwrite refused",
+        "Edit limit reached; open/no-change checks only"
+      ],
+      "Error": null
+    },
+    {
+      "File": "{cmm125-2017}\\Graphics\\Games\\shootout.story",
+      "Status": "passed",
+      "Version": "3.9.13567.0",
+      "Slides": 12,
+      "EntryCount": 135,
+      "OriginalSha256": "B7E5543DCA1DA460A7D3F6989A846E57B25F4C52ABA377B59FC30E88C4218BF6",
+      "EditedPart": null,
+      "SourceUnchanged": true,
+      "Checks": [
+        "Open and byte-identical no-change SaveCopy",
+        "Source overwrite refused",
+        "Edit limit reached; open/no-change checks only"
+      ],
+      "Error": null
+    },
+    {
+      "File": "{cmm125-2017}\\Graphics\\Games\\SL360-JEOPARDY.story",
+      "Status": "passed",
+      "Version": "3.3.9986.0",
+      "Slides": 22,
+      "EntryCount": 107,
+      "OriginalSha256": "EAB786CD861815FCDBFCA87A61B888C964FEC23C7322799441BDB8BD662B7880",
+      "EditedPart": null,
+      "SourceUnchanged": true,
+      "Checks": [
+        "Open and byte-identical no-change SaveCopy",
+        "Source overwrite refused",
+        "Edit limit reached; open/no-change checks only"
+      ],
+      "Error": null
+    },
+    {
+      "File": "{cmm125-2017}\\Graphics\\Games\\TriviaTemplate-TimSlade.story",
+      "Status": "unsupported-rejected",
+      "Version": null,
+      "Slides": 0,
+      "EntryCount": 0,
+      "OriginalSha256": "497583E2A11C5FC3F9CCF7C57E6A1E130460DEBDBA64817FD2EBCB4D5927A3F1",
+      "EditedPart": null,
+      "SourceUnchanged": true,
+      "Checks": [
+        "Unsupported legacy container rejected with an explanatory error"
+      ],
+      "Error": null
+    },
+    {
+      "File": "{cmm125-2017}\\M1\\Sample Quiz Module 1.story",
+      "Status": "passed",
+      "Version": "3.8.13281.0",
+      "Slides": 14,
+      "EntryCount": 190,
+      "OriginalSha256": "778804E586D4A6EB7EE94987D96BC92B2DA819688F42419E6B5C241AB5CB1AFB",
+      "EditedPart": null,
+      "SourceUnchanged": true,
+      "Checks": [
+        "Open and byte-identical no-change SaveCopy",
+        "Source overwrite refused",
+        "Edit limit reached; open/no-change checks only"
+      ],
+      "Error": null
+    },
+    {
+      "File": "{cmm125-2017}\\M2\\Module 2 Storyline.story",
+      "Status": "passed",
+      "Version": "3.9.13567.0",
+      "Slides": 48,
+      "EntryCount": 352,
+      "OriginalSha256": "4FF165AAB66B75DB010D2C49D81D3A3ADAD2E0FB32782FD86508D5809C3D9FB7",
+      "EditedPart": null,
+      "SourceUnchanged": true,
+      "Checks": [
+        "Open and byte-identical no-change SaveCopy",
+        "Source overwrite refused",
+        "Edit limit reached; open/no-change checks only"
+      ],
+      "Error": null
+    },
+    {
+      "File": "{cmm125-2017}\\M2\\Sample Quiz Module 2.story",
+      "Status": "passed",
+      "Version": "3.9.13567.0",
+      "Slides": 22,
+      "EntryCount": 153,
+      "OriginalSha256": "57B35D96F81D7ED8CEA816A8F521474398100E8DA90FAB9DEE6F1CBED5620631",
+      "EditedPart": null,
+      "SourceUnchanged": true,
+      "Checks": [
+        "Open and byte-identical no-change SaveCopy",
+        "Source overwrite refused",
+        "Edit limit reached; open/no-change checks only"
+      ],
+      "Error": null
+    },
+    {
+      "File": "{cmm125-2017}\\M3\\Module 3 Storyline.story",
+      "Status": "passed",
+      "Version": "3.9.13510.0",
+      "Slides": 56,
+      "EntryCount": 384,
+      "OriginalSha256": "9E808AA47198D49ACF13EF9192BCC8A2D237ED7AC9C2DD4CE3E33745064AEB21",
+      "EditedPart": null,
+      "SourceUnchanged": true,
+      "Checks": [
+        "Open and byte-identical no-change SaveCopy",
+        "Source overwrite refused",
+        "Edit limit reached; open/no-change checks only"
+      ],
+      "Error": null
+    },
+    {
+      "File": "{cmm125-2017}\\M3\\Sample Quiz Module 3.story",
+      "Status": "passed",
+      "Version": "3.9.13567.0",
+      "Slides": 12,
+      "EntryCount": 161,
+      "OriginalSha256": "6BAA542B52E5962C4002982907B81A736B9D2A0A012E85161109653160AB3AD4",
+      "EditedPart": null,
+      "SourceUnchanged": true,
+      "Checks": [
+        "Open and byte-identical no-change SaveCopy",
+        "Source overwrite refused",
+        "Edit limit reached; open/no-change checks only"
+      ],
+      "Error": null
+    },
+    {
+      "File": "{cmm125-2017}\\M4\\Module 4 Storyline.story",
+      "Status": "passed",
+      "Version": "3.9.13567.0",
+      "Slides": 43,
+      "EntryCount": 332,
+      "OriginalSha256": "E403FF2DF4540F2AA751BCF762E84A0BC365DEF2A20EB26CB1B553871915D4F8",
+      "EditedPart": null,
+      "SourceUnchanged": true,
+      "Checks": [
+        "Open and byte-identical no-change SaveCopy",
+        "Source overwrite refused",
+        "Edit limit reached; open/no-change checks only"
+      ],
+      "Error": null
+    },
+    {
+      "File": "{cmm125-2017}\\M4\\Sample Quiz Module 4.story",
+      "Status": "passed",
+      "Version": "3.9.13567.0",
+      "Slides": 8,
+      "EntryCount": 108,
+      "OriginalSha256": "3442402736003A1AF6418BF5C9CE7E8F4C00002CEC8EF754FB7BAC0F1F7BF8D1",
+      "EditedPart": null,
+      "SourceUnchanged": true,
+      "Checks": [
+        "Open and byte-identical no-change SaveCopy",
+        "Source overwrite refused",
+        "Edit limit reached; open/no-change checks only"
+      ],
+      "Error": null
+    },
+    {
+      "File": "{cmm125-2017}\\M5\\Module 5 Storyline.story",
+      "Status": "passed",
+      "Version": "3.9.13510.0",
+      "Slides": 42,
+      "EntryCount": 329,
+      "OriginalSha256": "DD2E974279F7A51F731E2ADEF67DCA9A0B2C32D3BBEB450F9BEAFC4509127501",
+      "EditedPart": null,
+      "SourceUnchanged": true,
+      "Checks": [
+        "Open and byte-identical no-change SaveCopy",
+        "Source overwrite refused",
+        "Edit limit reached; open/no-change checks only"
+      ],
+      "Error": null
+    },
+    {
+      "File": "{cmm125-2017}\\M5\\Sample Quiz Module 5.story",
+      "Status": "passed",
+      "Version": "3.10.13923.0",
+      "Slides": 13,
+      "EntryCount": 107,
+      "OriginalSha256": "45E66FA9EA77D051E786AA5B5ADC42992A70D4690CD2811D167F1B60BE97AB54",
+      "EditedPart": null,
+      "SourceUnchanged": true,
+      "Checks": [
+        "Open and byte-identical no-change SaveCopy",
+        "Source overwrite refused",
+        "Edit limit reached; open/no-change checks only"
+      ],
+      "Error": null
+    },
+    {
+      "File": "{cmm125-2017}\\M6\\Module 6 Storyline.story",
+      "Status": "passed",
+      "Version": "3.9.13510.0",
+      "Slides": 48,
+      "EntryCount": 356,
+      "OriginalSha256": "69384BED30958E704BD714B21EBCFBC7B9D02FB6A1404A51BB57C721F26FC7B6",
+      "EditedPart": null,
+      "SourceUnchanged": true,
+      "Checks": [
+        "Open and byte-identical no-change SaveCopy",
+        "Source overwrite refused",
+        "Edit limit reached; open/no-change checks only"
+      ],
+      "Error": null
+    },
+    {
+      "File": "{cmm125-2017}\\M6\\Sample Quiz Module 6.story",
+      "Status": "passed",
+      "Version": "3.10.13923.0",
+      "Slides": 13,
+      "EntryCount": 327,
+      "OriginalSha256": "E9CEA9B0C0077E74428D6CD74A17855C8CDC2318F657CCC63EB9441A1BA88FC4",
+      "EditedPart": null,
+      "SourceUnchanged": true,
+      "Checks": [
+        "Open and byte-identical no-change SaveCopy",
+        "Source overwrite refused",
+        "Edit limit reached; open/no-change checks only"
+      ],
+      "Error": null
+    },
+    {
+      "File": "{cmm125-2017}\\M7\\Module 7 Storyline.story",
+      "Status": "passed",
+      "Version": "3.9.13567.0",
+      "Slides": 56,
+      "EntryCount": 392,
+      "OriginalSha256": "EB39E255B8830FD241B7BEDCC7F34BCA6D1F401D2CCB106E1BD267E8F1796986",
+      "EditedPart": null,
+      "SourceUnchanged": true,
+      "Checks": [
+        "Open and byte-identical no-change SaveCopy",
+        "Source overwrite refused",
+        "Edit limit reached; open/no-change checks only"
+      ],
+      "Error": null
+    },
+    {
+      "File": "{cmm125-2017}\\M7\\Sample Quiz Module 7.story",
+      "Status": "passed",
+      "Version": "3.10.13923.0",
+      "Slides": 8,
+      "EntryCount": 83,
+      "OriginalSha256": "E7103A68E70B1E38E2156646B3B31614E07BFB5502F1022E3810858119DB3307",
+      "EditedPart": null,
+      "SourceUnchanged": true,
+      "Checks": [
+        "Open and byte-identical no-change SaveCopy",
+        "Source overwrite refused",
+        "Edit limit reached; open/no-change checks only"
+      ],
+      "Error": null
+    },
+    {
+      "File": "{cmm125-2017}\\M8\\Module 8 Storyline.story",
+      "Status": "passed",
+      "Version": "3.9.13510.0",
+      "Slides": 24,
+      "EntryCount": 257,
+      "OriginalSha256": "30475EC34920E172DA7A5DAD012DE573A908A95F7FA11DE565624446FDC9C32A",
+      "EditedPart": null,
+      "SourceUnchanged": true,
+      "Checks": [
+        "Open and byte-identical no-change SaveCopy",
+        "Source overwrite refused",
+        "Edit limit reached; open/no-change checks only"
+      ],
+      "Error": null
+    },
+    {
+      "File": "{cmm125-2017}\\M8\\Sample Quiz Module 8.story",
+      "Status": "passed",
+      "Version": "3.10.13923.0",
+      "Slides": 7,
+      "EntryCount": 86,
+      "OriginalSha256": "A32EDC14E2DF582DCC34D6264DDE13B2F22F38EA2E14B8E959BD1BE0D3631574",
+      "EditedPart": null,
+      "SourceUnchanged": true,
+      "Checks": [
+        "Open and byte-identical no-change SaveCopy",
+        "Source overwrite refused",
+        "Edit limit reached; open/no-change checks only"
+      ],
+      "Error": null
+    },
+    {
+      "File": "{articulate-projects}\\Coronavirus Presentation - backup.story",
+      "Status": "passed",
+      "Version": "3.17.27621.0",
+      "Slides": 105,
+      "EntryCount": 857,
+      "OriginalSha256": "BB58D94D9972ADED8DD0304DC43E473440EE13BE45184312ACB3AC69E7F6B1B2",
+      "EditedPart": null,
+      "SourceUnchanged": true,
+      "Checks": [
+        "Open and byte-identical no-change SaveCopy",
+        "Source overwrite refused",
+        "Edit limit reached; open/no-change checks only"
+      ],
+      "Error": null
+    },
+    {
+      "File": "{articulate-projects}\\T\u0026D Skill Assessment - SL2 Backup.story",
+      "Status": "passed",
+      "Version": "2.4.1501.717",
+      "Slides": 22,
+      "EntryCount": 97,
+      "OriginalSha256": "262D9A87911E7DDCF647A3FC6DC977283BAAA48666E354FF7648C3A70C23A8A2",
+      "EditedPart": null,
+      "SourceUnchanged": true,
+      "Checks": [
+        "Open and byte-identical no-change SaveCopy",
+        "Source overwrite refused",
+        "Edit limit reached; open/no-change checks only"
+      ],
+      "Error": null
+    },
+    {
+      "File": "{articulate-projects}\\T\u0026D Skill Assessment.story",
+      "Status": "passed",
+      "Version": "3.17.27621.0",
+      "Slides": 22,
+      "EntryCount": 119,
+      "OriginalSha256": "72808ADF04EAC08CC7EF953767C58D18873B6BCA5600A9EE23E3F73FA80CA477",
+      "EditedPart": null,
+      "SourceUnchanged": true,
+      "Checks": [
+        "Open and byte-identical no-change SaveCopy",
+        "Source overwrite refused",
+        "Edit limit reached; open/no-change checks only"
+      ],
+      "Error": null
+    },
+    {
+      "File": "{articulate-projects}\\Understanding the 7th Edition of APA Style.story",
+      "Status": "passed",
+      "Version": "3.9.21069.0",
+      "Slides": 195,
+      "EntryCount": 1357,
+      "OriginalSha256": "55128FD344665915753FF38BB23CFE9BAD19DF4DD4562AD0184549BB6D75DDAC",
+      "EditedPart": null,
+      "SourceUnchanged": true,
+      "Checks": [
+        "Open and byte-identical no-change SaveCopy",
+        "Source overwrite refused",
+        "Edit limit reached; open/no-change checks only"
+      ],
+      "Error": null
+    }
+  ],
+  "malformed": [
+    {
+      "kind": "not-zip",
+      "status": "passed"
+    },
+    {
+      "kind": "missing-story",
+      "status": "passed"
+    },
+    {
+      "kind": "malformed-xml",
+      "status": "passed"
+    },
+    {
+      "kind": "duplicate-part",
+      "status": "passed"
+    },
+    {
+      "kind": "unsafe-path",
+      "status": "passed"
+    },
+    {
+      "kind": "dtd",
+      "status": "passed"
+    }
+  ],
+  "regressions": [
+    {
+      "kind": "cp437-plain-label-incomplete-bounds",
+      "status": "passed"
+    }
+  ]
+}

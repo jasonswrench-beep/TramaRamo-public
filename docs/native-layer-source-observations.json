@@ -1,0 +1,20 @@
+{
+  "native_version": "3.130.39111.0",
+  "seed": "Owned generated0.16 empty course; saved as separate native probe copies. No original user course changed.",
+  "guide": "Printed152-153 / PDF170-171 reviewed",
+  "observed_default": "Native New Layer; hide-other checked, hide-base unchecked, seek/revisit auto, presentAs Layer, modal/pause false",
+  "hide_base_delta": "hideAllInheritable=true and tmProps.hideAll=true both change together",
+  "scope": "Source mapping only. No StoryCanvas layer creation implemented/certified by these native probes.",
+  "samples": [
+    {
+      "file": "native-empty-layer.story",
+      "sha256": "cfdf7cfd295733ab7057df6ed1c989dbb461e8aaaca06501329705649d4064fe",
+      "layer_xml": "<sldLayer g=\"ae27f3d3-b332-4dd5-abe7-b18684188300\" verG=\"b2db7b16-5c68-43ad-bcba-454ebeee4b0e\" timeManagerVisibilityLocked=\"false\" typeName=\"\" id=\"1\" state=\"0\" showMasterSp=\"false\" name=\"\" role=\"\" resetMode=\"auto\" layoutG=\"eba1aaff-dc15-4380-a6e2-073f7f994c2e\" stateG=\"00000000-0000-0000-0000-000000000000\" showPlay=\"false\" clrScheme=\"def\" isDrawingThemeUpgraded=\"true\" modal=\"false\" pause=\"false\" stop=\"true\" hideEnd=\"false\" top=\"true\" seek=\"auto\" presentAs=\"Layer\" labeledBy=\"00000000-0000-0000-0000-000000000000\" describedBy=\"00000000-0000-0000-0000-000000000000\"><tmProps g=\"16486a55-6e5b-46d3-9849-3cb500de7cdb\" verG=\"e318edf5-daff-48e7-b6c3-4e432ffe0eb2\" cur=\"0\" min=\"5000\" visible=\"true\" hideAll=\"false\"><markers nextId=\"0\" /></tmProps><sz w=\"0\" h=\"0\" /><bg><lineStyle w=\"0\" scale=\"1\" cap=\"def\" join=\"def\" dash=\"cstm\" cmpnd=\"cstm\"><arrow scale=\"1\"><begin type=\"def\" sz=\"def\" /><end type=\"def\" sz=\"def\" /></arrow></lineStyle><gradOvrlyFill type=\"def\" style=\"def\" rot=\"none\" angle=\"3.4028235E+38\" blendMode=\"def\" alpha=\"-1\" scale=\"-1\" reverse=\"none\" adjustY=\"-2147483648\" overlayFillType=\"Default\"><centerPt x=\"-1\" y=\"-1\" /><fillRect l=\"0\" t=\"0\" r=\"0\" b=\"0\" /><stops /></gradOvrlyFill></bg><shapeLst /><trigLst /><localizedName /><trans /><thumbProv g=\"c9c248c1-3b0d-4d16-aef0-ac03ba71adab\" sz=\"30\" /></sldLayer>"
+    },
+    {
+      "file": "native-layer-hide-base.story",
+      "sha256": "299fa7f1216df960cea3644265b8049f666cf10aa0536053f7b630383d8d91a8",
+      "layer_xml": "<sldLayer g=\"ae27f3d3-b332-4dd5-abe7-b18684188300\" verG=\"55207509-6dde-40b4-8faa-9d2b39feb1d3\" timeManagerVisibilityLocked=\"false\" typeName=\"\" id=\"1\" state=\"0\" showMasterSp=\"false\" name=\"\" role=\"\" resetMode=\"auto\" layoutG=\"eba1aaff-dc15-4380-a6e2-073f7f994c2e\" stateG=\"00000000-0000-0000-0000-000000000000\" showPlay=\"false\" clrScheme=\"def\" isDrawingThemeUpgraded=\"true\" modal=\"false\" pause=\"false\" stop=\"true\" hideEnd=\"false\" top=\"true\" seek=\"auto\" presentAs=\"Layer\" labeledBy=\"00000000-0000-0000-0000-000000000000\" describedBy=\"00000000-0000-0000-0000-000000000000\" hideAllInheritable=\"true\"><tmProps g=\"16486a55-6e5b-46d3-9849-3cb500de7cdb\" verG=\"e318edf5-daff-48e7-b6c3-4e432ffe0eb2\" cur=\"0\" min=\"5000\" visible=\"true\" hideAll=\"true\"><markers nextId=\"0\" /></tmProps><sz w=\"0\" h=\"0\" /><bg><lineStyle w=\"0\" scale=\"1\" cap=\"def\" join=\"def\" dash=\"cstm\" cmpnd=\"cstm\"><arrow scale=\"1\"><begin type=\"def\" sz=\"def\" /><end type=\"def\" sz=\"def\" /></arrow></lineStyle><gradOvrlyFill type=\"def\" style=\"def\" rot=\"none\" angle=\"3.4028235E+38\" blendMode=\"def\" alpha=\"-1\" scale=\"-1\" reverse=\"none\" adjustY=\"-2147483648\" overlayFillType=\"Default\"><centerPt x=\"-1\" y=\"-1\" /><fillRect l=\"0\" t=\"0\" r=\"0\" b=\"0\" /><stops /></gradOvrlyFill></bg><shapeLst /><trigLst /><localizedName /><trans /><thumbProv g=\"593a2ed4-870e-4c3a-a7a8-1783ec294552\" sz=\"30\" /></sldLayer>"
+    }
+  ]
+}

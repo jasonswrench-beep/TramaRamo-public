@@ -1,0 +1,57 @@
+{
+  "timestamp_utc": "2026-11-25T16:01:14.498518+00:00",
+  "node_version": "v24.22.3",
+  "source_kind": "Windows-reconciled source-only continuation",
+  "scope": "Exact-resource synthetic Node VM assertions only; not a browser, WPF, native Storyline, LMS or compiled C# result. The 1847/0 Windows baseline is separate incoming evidence.",
+  "cases": [
+    {
+      "script": "tests/html-player/runtime-check.mjs",
+      "script_sha256": "EE502E3FC02B6D9ACC6DE86E2CC6BE7CECFAE26DAD5F4E4EA4FDEE08E6E4151C",
+      "exit_code": 0,
+      "stdout": "{\"runtime\":\"src/StoryCanvas.Core/Resources/storycanvas-html-player.js\",\"assertions\":18,\"status\":\"passed\"}",
+      "stderr": ""
+    },
+    {
+      "script": "tests/scorm12-runtime/adapter-check.mjs",
+      "script_sha256": "F4B727ABD5B7C0DCC152D5FBFA0B170A5E6A305CB7ABFF9D325F47E68AAC6725",
+      "exit_code": 0,
+      "stdout": "{\"runtime\":\"src/StoryCanvas.Core/Resources/storycanvas-scorm12-runtime.js\",\"assertions\":40,\"status\":\"passed\"}",
+      "stderr": ""
+    },
+    {
+      "script": "tests/scorm12-runtime/bootstrap-check.mjs",
+      "script_sha256": "639BF408F3D7120FB0C0D25D6606654D84DDEDA007F07571C732ABD2440B2926",
+      "exit_code": 0,
+      "stdout": "{\"bootstrap\":\"src/StoryCanvas.Core/Resources/storycanvas-scorm12-course.js\",\"assertions\":21,\"status\":\"passed\"}",
+      "stderr": ""
+    },
+    {
+      "script": "tests/scorm12-runtime/location-check.mjs",
+      "script_sha256": "693897D33483501A8A125DF64FE68309BACF3BDC2B6EAA6C0046DF719F77FC0C",
+      "exit_code": 0,
+      "stdout": "{\"assertions\":22,\"status\":\"passed\",\"resource\":\"src/StoryCanvas.Core/Resources/storycanvas-scorm12-location.js\"}",
+      "stderr": ""
+    },
+    {
+      "script": "tests/scorm12-runtime/resume-bootstrap-check.mjs",
+      "script_sha256": "821D99CE7D8F40043E5CBE04F6A07694728469E7477040909CF387A0730AD294",
+      "exit_code": 0,
+      "stdout": "{\"assertions\":9,\"status\":\"passed\",\"resource\":\"src/StoryCanvas.Core/Resources/storycanvas-scorm12-course-resume.js\"}",
+      "stderr": ""
+    },
+    {
+      "script": "tests/scorm12-runtime/integrated-check.mjs",
+      "script_sha256": "479B917C32BFA74622E5D99CBF4833C4A03CBAB61812C8896834C37A1B0E086E",
+      "exit_code": 0,
+      "stdout": "{\"assertions\":14,\"status\":\"passed\",\"resources\":[\"storycanvas-scorm12-runtime.js\",\"storycanvas-scorm12-course.js\"]}",
+      "stderr": ""
+    }
+  ],
+  "resources": {
+    "storycanvas-scorm12-course-resume.js": "181622BEFFECE9CA341F0D391451C959366CFC69E0B02B41219057314244F8AD",
+    "storycanvas-scorm12-runtime.js": "9503BCF1ED6E589DFB9222C2327C05F1CB35A8D9E927CC47E635B97391694AB7",
+    "storycanvas-scorm12-location.js": "2AE13BC9A95C91562C915941BD2CE3CC1D154046AB28777101404385B62F9879",
+    "storycanvas-scorm12-course.js": "5FB82782B3037BA37A7F0BE198533C0F9952A63A97ECFEDB952C0028DAD7C46C",
+    "storycanvas-html-player.js": "FDE1A456E4A7518EBBFAE6F5689560AF2B0DA714F42B489D7BA1028699B10839"
+  }
+}

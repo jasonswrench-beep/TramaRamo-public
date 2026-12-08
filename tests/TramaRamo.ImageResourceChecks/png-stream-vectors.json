@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Indexed one-bit palette and transparency",
+    "valid": true,
+    "base64": "iVBORw0KGgoAAAANSUhEUgAAAAMAAAABAQMAAAAhLob3AAAABlBMVEUAAAD///+l2Z/dAAAAAnRSTlMA/1uRIrUAAAAKSURBVHicY3AAAABCAEEpN/TvAAAAAElFTkSuQmCC"
+  },
+  {
+    "name": "Sixteen-bit grayscale",
+    "valid": true,
+    "base64": "iVBORw0KGgoAAAANSUhEUgAAAAIAAAABEAAAAACB2fwVAAAADUlEQVR4nGMQMll9FgADDAG/brnGXQAAAABJRU5ErkJggg=="
+  },
+  {
+    "name": "Three by three Adam7 RGBA",
+    "valid": true,
+    "base64": "iVBORw0KGgoAAAANSUhEUgAAAAMAAAADCAYAAAEhL4UpAAAAFUlEQVR4nGNQWjXzPwOcQOXBhUAYAK3wFYUHmlPyAAAAAElFTkSuQmCC"
+  },
+  {
+    "name": "Truncated zlib trailer",
+    "valid": false,
+    "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAACUlEQVR4nGNo+A8AAgIwgqILAAAAAElFTkSuQmCC"
+  },
+  {
+    "name": "Wrong Adler checksum",
+    "valid": false,
+    "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR4nGNo+A8AAgIBgRlRu4UAAAAASUVORK5CYII="
+  },
+  {
+    "name": "Extra decompressed scanline data",
+    "valid": false,
+    "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAADElEQVR4nGNo+M8AAAOCAYB04NylAAAAAElFTkSuQmCC"
+  },
+  {
+    "name": "Invalid scanline filter",
+    "valid": false,
+    "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR4nGNt+A8AAhEBhUi8bNEAAAAASUVORK5CYII="
+  },
+  {
+    "name": "Missing sample byte",
+    "valid": false,
+    "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAACklEQVR4nGNoAAAAggCBd81ytgAAAABJRU5ErkJggg=="
+  },
+  {
+    "name": "Empty compressed stream",
+    "valid": false,
+    "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAACElEQVR4nAMAAAAAAUgGidIAAAAASUVORK5CYII="
+  }
+]

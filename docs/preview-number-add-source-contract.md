@@ -1,0 +1,18 @@
+# Synthetic preview Number Add Literal contract (isolated 0.24, UNTESTED)
+
+This increment begins typed transient variable evaluation without changing project defaults or claiming stored-trigger execution. The guide distinguishes Text, Number and True/False variables at printed pages 193–196/PDF pages 211–214, then describes Adjust Variable at printed pages 198–201/PDF pages 216–219. For Number variables, the guide permits Set or add/subtract/multiply/divide with a literal, another variable or a random value. StoryCanvas implements only the smallest independently evidenced combination: **add one finite literal to a Number variable**.
+
+The retained native inspection in `docs/call-center-structure.json` contains an object-owned `adjustVar` action with `op="add"`, `useVar="false"`, `dblVal="1"` and a mapped variable GUID. That observation confirms the private action/operator/literal fields, but its event is `OnClick` and its owner is a rounded rectangle. Click dispatch and object ownership are not implemented in this increment, so no stored XML adapter is exposed.
+
+## Closed evaluator
+
+- The evaluator snapshots only non-random user Number variables that already pass the exact mapped default-value ownership contract. Text, True/False, built-in, random, ambiguous and non-finite defaults are absent from transient Number state.
+- Rules and lifecycle observations are supplied explicitly by tests or a future unified dispatcher. A rule names one captured slide part, one existing `TimelineStart` or `TimelineEnd` observation kind, one mapped Number variable, one finite literal, an optional distinct rule identity and a nonnegative source-order index.
+- Observations must have strictly increasing sequence numbers, exact captured slide part/ID ownership and finite nonnegative elapsed time. Rules are bounded to 256, observations to 4,096 and applied actions to an explicit 1–1,024 budget (64 by default).
+- Multiple actions for the same slide/event require distinct identities and strictly increasing source order. Each addition sees the value produced by the prior action. Caller-supplied continuation state must contain every mapped Number variable exactly once and only finite values.
+- A result returns a new read-only value snapshot plus an ordered change log containing before/literal/after values. The project, stored variable defaults, package bytes, Undo history and caller dictionaries are never changed.
+- Unknown variables/slides, wrong slide identities, non-finite operands/results, duplicate identities, reordered rules, malformed observations and budget overflow reject the complete pure evaluation.
+
+The pure Number evaluator can now participate in the shared all-or-nothing planner documented in `preview-unified-batch-source-contract.md`, so navigation and Number changes see one observation snapshot and one combined budget. The Core session can atomically commit caller-supplied synthetic Number rules to detached transient state, but the preview window has no stored Number-action plan and nothing is connected to stored `adjustVar` XML. Object clicks, Set/subtract/multiply/divide, variable/random operands, Text, True/False, conditions, Else groups, reference rewriting and persistent authoring remain unavailable. Windows compilation and scenario execution remain deferred.
+
+The preview window now exposes the session's mapped transient Number snapshot in a read-only accessible list using invariant formatting. The list initially mirrors captured defaults and refreshes whenever the window refreshes; it cannot edit stored or transient values. When no mapped user Number variable exists, it states that explicitly. Stored Number-action execution remains disconnected.

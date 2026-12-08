@@ -1,0 +1,1519 @@
+{
+  "product": "TramaRamo",
+  "version": "1.0.0",
+  "checkpoint_kind": "isolated-source-untested",
+  "completed_increment": "Adopted the verified 796-file Windows baseline and all seven fixes, measured 1847/0 in 34 suites. Reconciled metadata/JPEG/cancellation source and added guarded picture-object creation from already-owned canonical PNG media on the current mapped slide/layer. Placement preserves media/catalog/relationships, allocates fresh identities and has a separate exact Undo boundary. All continuation C#/PowerShell remains unexecuted.",
+  "source_parent_library_version": null,
+  "source_parent_archive_sha256": "FCEEACC8E3CFAF642749684E7B3BDBFC640187F70ED3D0E7A924EA558D391D18",
+  "next_incomplete_work": "On Windows, compile this complete reconciled continuation in a fresh source copy serially without shared compilation. Start with PortableImageResource and ImageResource UI for PNG/JPEG import and owned-media picture placement, then PackageHistory, ProjectCreation, NewProject UI and all 34 suites with exact binaries/logs. Actual editor, native Storyline, browser/LMS, installer and signing remain separate gates. If Windows is unavailable continue isolated reversible media authoring without inventing native JPEG ownership.",
+  "tested_baseline": {
+    "version": "0.24.0",
+    "handoff_library_file_id": "libfile_fde3_f-793f212838c08191909452cad04da835_8a13f023fba081918b2ad915bd4ac2bb",
+    "archive_sha256": "FCEEACC8E3CFAF642749684E7B3BDBFC640187F70ED3D0E7A924EA558D391D18",
+    "source_files": 796,
+    "source_manifest_sha256": "DDD460FEA8AE769CD8DD82CF0BF910C4A37E61953DB3D2F2E7EC28DCC52567A1",
+    "passing_checks": 1847,
+    "failed": 0,
+    "suites": 34,
+    "package_history_passed": 123,
+    "evidence": "windows-baseline-evidence/evidence/final/run-summary.txt",
+    "scope": "Measured incoming Windows run on exact supplied source; continuation changes remain uncompiled."
+  },
+  "parent_candidate": {
+    "version": "0.24.0",
+    "handoff_library_file_id": "libfile_fde3_f-793f212838c08191909452cad04da835_8a13f023fba081918b2ad915bd4ac2bb",
+    "archive_sha256": "FCEEACC8E3CFAF642749684E7B3BDBFC640187F70ED3D0E7A924EA558D391D18",
+    "source_files": 796,
+    "source_manifest_sha256": "DDD460FEA8AE769CD8DD82CF0BF910C4A37E61953DB3D2F2E7EC28DCC52567A1",
+    "passing_checks": 1847,
+    "failed": 0,
+    "suites": 34,
+    "package_history_passed": 123,
+    "evidence": "windows-baseline-evidence/evidence/final/run-summary.txt",
+    "scope": "Measured incoming Windows run on exact supplied source; continuation changes remain uncompiled."
+  },
+  "increment": "State/variable/trigger authoring, independent preview/assessment/media, accessible local HTML/SCORM publishing, recovery/diagnostics, bounded legacy preservation and exact caption-resource evidence",
+  "last_focused_windows_result": {
+    "passed": 1847,
+    "failed": 0,
+    "failure": null,
+    "scope": "Incoming full measured 34-suite Windows baseline, not the newer continuation"
+  },
+  "source_after_last_run": "The supplied baseline has a measured 1847/0 Windows run in 34 suites. Its source docs/*-check-results.json are stale and are not current evidence. New metadata, export-title and JPEG/cancellation source is isolated and uncompiled. Fresh exact-resource Node synthetic harnesses pass 18 player and 106 SCORM assertions here, independently of the incoming Windows result; no browser/LMS/native/editor/installer/signature acceptance is claimed.",
+  "packaging_follow_up": "Resolved: every current source checkpoint includes the unchanged embedded BlankCourse.template.zip at SHA-256 F47606B0CC6F2B9CCE85D4F1536264A9EDE314E929AFD28C04F6559209194800.",
+  "windows_result": {
+    "passed": 1847,
+    "failed": 0,
+    "suites": 34,
+    "core_sha256": "B29C3BBEEAE6C484424486EB1A9E707B050946B01872811AA1EB49EE5A0BBF02",
+    "app_exe_sha256": "925D215CA7398E78FD4266492DCA8292EF6D47884DE54FA18D0A5D022FE1539C",
+    "binary_evidence_kind": "Reported in incoming handoff; binaries are not included in its source/evidence tree; do not pair with rebuilt files or historical docs reports."
+  },
+  "deferred": [
+    "Compile all isolated C# source serially on Windows with shared compilation disabled, then run the exact-runtime Playwright smoke harness in supported Windows browsers and independently inspect keyboard order, zoom, high contrast and assistive-technology announcements; the Linux container blocked Chromium before page creation and no browser assertion passed here",
+    "Compile and run the format-neutral caption cue-track PackageHistory case on Windows; verify exact WebVTT/SRT/SBV resource identity, format, size/SHA-256/BOM, deterministic part order, cue timing/payload/source order, WebVTT header/identifier/settings, SRT sequence, combined bounds and invalid/SUB exclusion with unchanged package/history. Compare retained native caption resources or disposable byte-identical copies without treating the projection as proof of media ownership, language, transcript/player exposure, playback or export behavior",
+    "Compile and run the SBV cue PackageHistory case on Windows; verify strict UTF-8, optional BOM, LF/CRLF, canonical comma-separated hour/minute/second timing, one-through-three fractional digit scaling, ordered positive intervals/overlap, multiline payload and all bounds plus nonmonotonic/nonpositive/spacing/leading-hour-zero/overprecision/bare-CR/control/invalid-UTF8/non-SBV rejection with unchanged package/history. Compare a retained native SBV resource or disposable byte-identical copy without treating parsed cues as proof of media ownership, language, transcript/player exposure or playback",
+    "Compile and run the SRT cue PackageHistory case on Windows; verify strict UTF-8, optional BOM, LF/CRLF, canonical contiguous positive sequence numbers, exact comma-millisecond timing/ranges/order/overlap, multiline payload and all bounds plus noncontiguous/nonmonotonic/nonpositive/dot-timestamp/bare-CR/control/payload-arrow/leading-zero/invalid-UTF8/non-SRT rejection with unchanged package/history. Compare a retained native SRT resource or disposable byte-identical copy without treating parsed cues as proof of media ownership, language, transcript/player exposure or playback",
+    "Compile and run the WebVTT cue PackageHistory case on Windows; verify strict UTF-8, BOM, LF/CRLF, header, cue-only blocks, optional unique identifiers, valid timestamp forms/ranges/order/overlap, raw settings, multiline payload, all bounds and invalid UTF-8/bare CR/control/payload-arrow/non-cue rejection with unchanged package/history. Compare the retained eleven-VTT project read-only without treating parsed cues as proof of media ownership, language, transcript/player exposure or playback",
+    "Compile and run the caption-resource PackageHistory case on Windows; verify exact SRT/VTT/SBV/SUB resource identity, byte length/SHA-256, Default/Override content-type evidence, orphan status and bounded direct inbound internal relationships; exercise unsupported, external, duplicate-ID, malformed, unsafe, oversized and ambiguous-catalog exclusions with unchanged package/history. Inspect the retained eleven-VTT Call Center project or disposable exact copy and retain the exact native audio/video-to-caption source reference before implementing ownership, language, transcript, caption authoring or publication",
+    "Compile and run LegacyOleChecks on Windows; exercise v3/v4 header, FAT/DIFAT/MiniFAT/directory/root/regular/mini allocation bounds, exact coverage, ownership/cycles/overlap/orphans, opaque exact-length fingerprints, working-copy inventory/plan attestation, single use, exact byte output, source/destination/reparse/sharing/permission/flush/rename failure and owned staging cleanup; compare the three retained OLE sources read-only and use only disposable exact copies for writer cases without connecting inventory/copy to StoryProject.Open",
+    "Compile and run the separate diagnostics text writer fixture on Windows, including current-process attestation, 4 MiB/no-BOM bytes, text/report hashes, fresh .txt/reparse/path/race/sharing/failure guards, staging cleanup and unchanged project/recovery/session/history; keep the editor route absent until Core passes",
+    "Compile and run diagnostics renderer/viewer Core and WPF cases on Windows, verify report/text hashes, LF/no-BOM UTF-8, exact explicit copy, accessibility/layout and unchanged project/history/evidence roots; keep file export and repairs separate",
+    "Compile and run the closed stored object Number Add Literal candidate case on Windows, including exact owner/trigger/variable identity and source order, sibling navigation, unsupported owner/event/condition/operand/metadata rejection and unchanged package/history; do not connect it to click dispatch",
+    "Compile and inspect the bounded accessible preview lifecycle/action log on Windows, including mode-change clearing, TimelineEnd/navigation/blocked entries, 100-entry retention and unchanged package/history",
+    "Compile and inspect accessible transient Number-value preview list on Windows, including invariant display, empty-state text, focus/layout and unchanged stored defaults/package/history",
+    "Compile and run atomic unified session-commit cases on Windows, including success drain, detached Number continuation, one navigation destination, rejection retention and unchanged stored defaults/package/history",
+    "Compile and run unified preview batch-planner cases on Windows, including shared observations, cross-action source order/identity, combined budget, continued Number state and unchanged project/package history",
+    "Compile and run pure synthetic Number Add Literal cases on Windows, including mapped-variable filtering, ordered continuation state, finite-math/type/ownership/order/budget rejection and unchanged project defaults/package/history",
+    "Compile and run the explicit preview opt-in WPF case on Windows, including new-TimelineEnd-only dispatch, successful transient navigation, visible competing-destination rejection, retained event/manual navigation and unchanged package bytes/history",
+    "Compile and run guarded transient relative-dispatch cases on Windows, including successful history navigation, observation draining, rejection retention and unchanged package bytes/Undo history",
+    "Compile and run closed stored-trigger preview-plan filtering/order/evaluator cases on Windows, including disabled/event/specific/unclosed-list exclusions and unchanged project history",
+    "Compile and run synthetic preview TimelineStart/TimelineEnd ordering, drain, seek/no-duplicate, navigation-history and relative-action budget/cycle cases on Windows",
+    "Compile and run the independent preview Core/WPF cases on Windows, inspect the live Play/Pause/Seek/navigation controls, and confirm package bytes/history remain unchanged",
+    "Compile and run guarded unused-variable deletion Core/WPF cases on Windows, including exact complete-block history and independent name/main-GUID/version-GUID/text reference guards",
+    "Compile and run mapped project-variable creation Core/WPF cases on Windows, including all three types, identity/name collisions, 256-record bound, exact Undo and accessible dialog selection",
+    "Compile and run guarded trigger display-name Core/WPF cases on Windows, including exact lexical escaping, duplicate/reference/missing-name rejection and routed selection retention",
+    "Compile and run explicit destination-slide trigger creation Core/WPF cases on Windows, including same-project ownership, exact spec target storage, collision handling and foreign-target rejection",
+    "Compile and run relative timeline-end trigger creation Core/WPF cases on Windows, including empty-list expansion, collision-safe identity/name allocation, append order and the 64-action guard",
+    "Compile and run guarded direct slide-trigger deletion Core/WPF cases on Windows, including exact block removal and project-wide identity-reference rejection",
+    "Compile and run direct slide-trigger enabled-state Core/WPF cases on Windows, including exact Boolean patching and accessible dynamic control labels",
+    "Compile and run the direct slide-trigger ordering PackageHistory/WPF cases on Windows, including exact lexical movement, accessible boundary controls and all closed-contract rejection guards",
+    "Inspect trigger ordering in the actual StoryCanvas editor and complete disposable Storyline 360 Save As, close, reopen and source inventory without modifying an original",
+    "Compile and run guarded unused-variable rename Core/WPF cases on Windows, including lexical preservation and name/identity reference guards",
+    "Compile and run the new custom-state rename Core/WPF cases on Windows, including initState and old/proposed-name reference guards",
+    "Compile and run the new stored-state deletion Core/WPF cases on Windows, including exact Undo and reference guards",
+    "Compile and run the new focused selected-run state formatting checks on Windows, then rerun proportionate regression suites and regenerate matching reports/binaries",
+    "Inspect the live editor after its desktop launch approval timeout",
+    "Open, Save As, close and reopen Normal, Hidden, text/style and direct-RGB-fill state fixtures in Storyline 360"
+  ],
+  "incoming_windows_handoff_20261125": {
+    "source_checkpoint": 259,
+    "all_34_projects_compiled": true,
+    "release_checks_passed": 29,
+    "full_run_measured_passed": 1802,
+    "full_run_measured_failed": 39,
+    "corrected_layer_suite_passed": 26,
+    "remaining_failures_after_separate_layer_fix": 38,
+    "aggregate_after_layer_fix_is_derived": true,
+    "layer_fixture_sha256": "905AB6614DEE2212F703CF49D720D1EF0D6434D54C08A7EC46CEA165C26BBFE2",
+    "provenance": "User-supplied Claude Windows handoff; full Windows logs remain external",
+    "current_repair_source_compiled": false
+  },
+  "promotion_allowed": false,
+  "historical_windows_result_before_handoff": {
+    "passed": 1684,
+    "failed": 0,
+    "suites": 32,
+    "core_sha256": "05AADFABAF18FEF5BB2F9A12FB2BD77D2E144224D077E401BD595E6CBAAE9978",
+    "app_sha256": "EFDC336228034284370F8904EB4306CDD5E5D30D9D8D3437FC1EB382F70065AE"
+  },
+  "source_parent_library_file_id": "libfile_fde3_f-793f212838c08191909452cad04da835_8a13f023fba081918b2ad915bd4ac2bb",
+  "windows_claude_round2_20261126": {
+    "source_root": "C:\\Dev\\StoryCanvas-295",
+    "base_archive_sha256": "457BA367FD1B1D86C79B16CCDBF2D399C8E80CE6FF383D74297F424DE2EE211B",
+    "suites": 34,
+    "passed": 1902,
+    "failed": 0,
+    "measurement_note": "33 suites from one full run of the final tree; PackageHistoryChecks (125/0) from a re-run after a fixture literal fix that only touched tests/package-history/Program.cs.",
+    "changes": [
+      "Read-only GetCaptionOwnerProjection",
+      "WebVTT header lines accepted and retained (native Storyline tracks)",
+      "Caption viewer and Media panel accessibility fixes from live UI Automation inspection",
+      "Caption heading grammar",
+      "CS0649 seam warnings removed"
+    ],
+    "native_evidence": "call-center-source.story copy: 11 cue tracks, 76 cues, 11 of 11 owners resolved; original unchanged",
+    "corpus_hashes_unchanged": "30 of 30",
+    "open": [
+      "Visual confirmation of viewer/Media fixes",
+      "Native Storyline 360 round trip",
+      "Node and Playwright on Windows",
+      "Installer and signing"
+    ],
+    "validation_folder": "C:\\Dev\\StoryCanvas-validation\\2026-11-25-checkpoint-295"
+  },
+  "windows_claude_round3_20261126": {
+    "source_root": "C:\\Dev\\StoryCanvas-295",
+    "owner": "Claude Code on Windows (no further ChatGPT handoffs)",
+    "suites": 34,
+    "checks_passed": 1902,
+    "checks_failed": 0,
+    "measurement_note": "Full run of the branded source: all 1,902 checks passed; PackageWriterChecks and SaveReliabilityChecks were marked failed only by the runner's missing-Core-DLL hash step, then passed (800/0, 9/0) with the runner fix together with ReleaseInventoryChecks (29/0).",
+    "changes": [
+      "Brand icon (Assets/StoryCanvas.ico, ApplicationIcon) and header mark from docs/branding",
+      "Forest/cream/sage/sand chrome palette",
+      "Validate-0.24.ps1 hashes Core only when present"
+    ],
+    "live_inspection": "D1-D11 all fixed live; see live-editor-inspection-round2/FINDINGS.md",
+    "corpus_hashes_unchanged": "30 of 30",
+    "open": [
+      "Native Storyline 360 round trip",
+      "Node and Playwright on Windows",
+      "Installer and signing"
+    ],
+    "validation_folder": "C:\\Dev\\StoryCanvas-validation\\2026-11-25-checkpoint-295",
+    "round3b": {
+      "app_build_warnings": 0,
+      "suites_passed": 34,
+      "checks_passed": 1902,
+      "checks_failed": 0,
+      "note": "Full 34-suite run passed with exit 0 after the warning fixes; affected suites re-run after the test-only null-forgiving change (47/0, 10/0, 18/0)."
+    },
+    "round3c": {
+      "accent": "#2F3B33 (user choice)",
+      "palette_official": [
+        "#2F3B33",
+        "#F2EFE6",
+        "#D9C9A8",
+        "#A3B5A0",
+        "#5E7A62"
+      ],
+      "panels": "warm cream/sand tints (user choice)",
+      "app_build_warnings": 0,
+      "suites_passed": 34,
+      "checks_passed": 1902,
+      "checks_failed": 0,
+      "test_build_warnings": 0
+    }
+  },
+  "windows_claude_round4_20261126": {
+    "node": "v24.22.1",
+    "playwright": "1.64.1 ({playwright-tools}, existing install)",
+    "chromium": "headless shell 156.0.8078.4 rev 1248",
+    "node_player_assertions": "22/22",
+    "browser_assertions": "30/30, 0 network requests",
+    "scorm_assertions": "106/106",
+    "dotnet": {
+      "suites_passed": 34,
+      "checks_passed": 1902,
+      "checks_failed": 0,
+      "warnings": 0
+    },
+    "player_runtime_sha256": "C662C85D4D9C58B232504EB3BA7A1767DB0DAA7F5E8D13BB28568D1291716583",
+    "player_runtime_bytes": 3573,
+    "changes": [
+      "Player follows post-load #slide-N fragment changes (hashchange), focusing the heading",
+      "browser-check initial-fragment case now performs a real initial load",
+      "New Node and browser assertions for fragment changes and Back"
+    ],
+    "corpus_hashes_unchanged": "30 of 30",
+    "open": [
+      "Integrated SCORM sequence in a real browser with a local synthetic API",
+      "Zoom, high contrast and assistive-technology checks",
+      "Native Storyline 360 round trip",
+      "Installer and signing"
+    ]
+  },
+  "windows_claude_round5_20261126": {
+    "core_sha256": "F3107CA150551FA068C9A6E89F12F9A788BC4219D29B2F09B4D0DA77C1C1DDF0",
+    "suites_passed": 34,
+    "checks_passed": 1903,
+    "checks_failed": 0,
+    "warnings": 0,
+    "node": {
+      "player": 22,
+      "browser": 30,
+      "scorm": 106
+    },
+    "storyline_360": {
+      "version": "3.130.39111.0",
+      "courses_passed": 9,
+      "courses_total": 9,
+      "unpatched": true,
+      "compare": "A 176 checks, only D5 text-size rows differ; B edited button exact; V14-V20 0 diffs"
+    },
+    "fixes": [
+      "Variables: num/text/bool with propPath, randomMin, randomMax",
+      "Triggers: native verG/edit/group and full data children; closed model accepts native defaults only",
+      "Conditions: shapeState child",
+      "Number readers accept num and number"
+    ],
+    "corpus_hashes_unchanged": "30 of 30",
+    "open": [
+      "D5 text-size rescale (UseNewFontScaling)",
+      "RGB state fill fixture",
+      "Storyline preview and publish",
+      "Installer and signing"
+    ]
+  },
+  "windows_claude_round6_20261126": {
+    "core_sha256": "E282BDFF098F676B5B8A892502688E16FC51FB8298B9E636911971172619BEDC",
+    "suites_passed": 34,
+    "checks_passed": 1904,
+    "checks_failed": 0,
+    "warnings": 0,
+    "node": {
+      "player": 22,
+      "browser": 30,
+      "scorm": 106
+    },
+    "font_scale": {
+      "modern": "4/3 (UseNewFontScaling=true)",
+      "legacy": "1",
+      "new_courses": "modern"
+    },
+    "corpus_hashes_unchanged": "30 of 30",
+    "open": [
+      "Storyline check of a course built with this Core (needs Screen 2)",
+      "Legacy 16/9 anomaly in StoryCanvas courses created before round 6",
+      "RGB state fill",
+      "Storyline preview and publish",
+      "Installer and signing"
+    ]
+  },
+  "windows_claude_round7_20261126": {
+    "suites_passed": 34,
+    "checks_passed": 1904,
+    "checks_failed": 0,
+    "warnings": 0,
+    "node": {
+      "player": 22,
+      "browser_player": 30,
+      "scorm": 106,
+      "browser_scorm_synthetic_lms": 25
+    },
+    "harness": "tests/scorm12-runtime/browser-sco-check.mjs with tests/scorm12-runtime/output-generator",
+    "corpus_hashes_unchanged": "30 of 30",
+    "open": [
+      "Real LMS / LMS test suite",
+      "SCORM 1.2 XSD/PIF validation",
+      "Assistive technology, zoom and high contrast on the completion control",
+      "Storyline check of a round 6 course (needs Screen 2)",
+      "Installer and signing"
+    ]
+  },
+  "windows_claude_round8_20261126": {
+    "core_sha256": "E8176A839983448BEA8CF58C43B9C41EE3B19F09CED5C327A1A4CEBD572EC1B5",
+    "suites_passed": 34,
+    "checks_passed": 1904,
+    "checks_failed": 0,
+    "warnings": 0,
+    "node": {
+      "player": 22,
+      "browser_player": 30,
+      "browser_accessibility": 128,
+      "scorm": 106,
+      "browser_scorm_synthetic_lms": 25
+    },
+    "fixes": [
+      "Export CSS: text boxes never hide text; slides reflow to one column at <=900px",
+      "Export CSS: slide navigation markers inside flex items (no overlap)"
+    ],
+    "corpus_hashes_unchanged": "30 of 30",
+    "open": [
+      "Exported text uses one size, not authored run sizes",
+      "Screen reader announcements",
+      "Real LMS / XSD validation",
+      "Storyline check of a round 6 course (needs Screen 2)",
+      "Installer and signing"
+    ]
+  },
+  "windows_claude_round9_20261126": {
+    "core_sha256": "BFC7DB259AA0B32B9F39D281C00AB7CCE69106AAB1D3EB07A296A974739180D8",
+    "suites_passed": 34,
+    "checks_passed": 1905,
+    "checks_failed": 0,
+    "warnings": 0,
+    "node": {
+      "player": 22,
+      "browser_player": 30,
+      "browser_accessibility": 164,
+      "scorm": 106,
+      "browser_scorm_synthetic_lms": 25
+    },
+    "fixes": [
+      "Exported text keeps each run's authored size, family, emphasis, alignment and readable color; sizes scale with the slide and clamp in the reading column"
+    ],
+    "corpus_hashes_unchanged": "30 of 30",
+    "open": [
+      "Exported bullets, sub/superscript and line spacing",
+      "Fonts not embedded",
+      "Screen reader announcements",
+      "Real LMS / XSD validation",
+      "Storyline check of a round 6 course (needs Screen 2)",
+      "Installer and signing"
+    ]
+  },
+  "windows_claude_round10_20261126": {
+    "core_sha256": "3E1232D8062D05979F0205BFB29C30328637AE2976FBDCAE5CC4FF7AC4D86585",
+    "suites_passed": 34,
+    "checks_passed": 1906,
+    "checks_failed": 0,
+    "warnings": 0,
+    "node": {
+      "player": 22,
+      "browser_player": 30,
+      "browser_accessibility": 218,
+      "scorm": 106,
+      "browser_scorm_synthetic_lms": 25
+    },
+    "fixes": [
+      "Exported bullets/numbering as real ul/ol lists without marker text",
+      "Exported sub/superscript as sub/sup",
+      "Exported paragraph spacing before/after"
+    ],
+    "corpus_hashes_unchanged": "30 of 30",
+    "open": [
+      "Line spacing, list nesting, lettered/roman numbering",
+      "Fonts not embedded",
+      "Screen reader announcements",
+      "Real LMS / XSD validation",
+      "Storyline check of a round 6 course (needs Screen 2)",
+      "Installer and signing"
+    ]
+  },
+  "windows_claude_round11_20261126": {
+    "core_sha256": "3E1232D8062D05979F0205BFB29C30328637AE2976FBDCAE5CC4FF7AC4D86585",
+    "core_changed": false,
+    "node": {
+      "browser_accessibility": 218,
+      "browser_accessibility_tree": 46,
+      "scripts_passed": 10
+    },
+    "result": "No announcement defects found; harness added. Negative control (round 8 output) fails 4 on lists/subscript.",
+    "open": [
+      "Real screen readers (NVDA/JAWS/Narrator)",
+      "Real LMS / XSD validation",
+      "Storyline check of a round 6 course (needs Screen 2)",
+      "RGB state fill fixture (needs Storyline)",
+      "Installer and signing"
+    ]
+  },
+  "windows_claude_round12_20261126": {
+    "core_sha256": "AFE47172556E7F78506F907A9D84338C17B604197FD35EAAB08DA8E80AAAEE35",
+    "app_sha256": "EA8D34BA6DDCABAC85229ACEC1BED7AC3F81E51B3431EDF1469FA8D16AFEDC2D",
+    "suites_passed": 34,
+    "checks_passed": 1909,
+    "checks_failed": 0,
+    "warnings": 0,
+    "fixes": [
+      "Raise UI Automation LiveRegionChanged for status, validation and error text (LiveTextBlock)",
+      "Live messages keep their text as their accessible name",
+      "Find/replace fields labelled; match list named; Find all default",
+      "Crop dialog testable; whole-image crop explained; invariant parsing"
+    ],
+    "checklist_items_marked_tested": 41,
+    "live_uia_check": "passed: pass — open course: status bar announces the result; pass — find/replace: the match count is announced by its own text",
+    "corpus_hashes_unchanged": "30 of 30",
+    "open": [
+      "Real screen readers (NVDA/JAWS/Narrator)",
+      "Focus return after modal dialogs in a shown window",
+      "Real LMS / XSD validation",
+      "Storyline check of a round 6 course (needs Screen 2)",
+      "Installer and signing"
+    ]
+  },
+  "windows_claude_round13_20261126": {
+    "core_sha256": "42F3E7ABF9F8FA770BF224F60BAD4EEFFC260DC9AF27089B1B23222EF5F97478",
+    "app_sha256": "BC13096B410AD0E842AF7F1AFC84F44B67FE00E97EBB3AFCE5965887E4CA049A",
+    "suites_passed": 34,
+    "checks_passed": 1917,
+    "checks_failed": 0,
+    "warnings": 0,
+    "fixes": [
+      "Singular/plural count messages via Counted.Of"
+    ],
+    "new_tests": {
+      "core": 6,
+      "wpf": 2
+    },
+    "checklist_items_marked_tested": 10,
+    "corpus_hashes_unchanged": "30 of 30",
+    "open": [
+      "Storyline check of a round 6 course (paused by user)",
+      "Real screen readers",
+      "Real LMS / XSD validation",
+      "Installer and signing",
+      "TramaRamo rename scope"
+    ]
+  },
+  "windows_claude_round14_20261127": {
+    "core_sha256": "A9F88AFB27FD4D1F48A469A5C6A256FE19BA32C8E7CA2D54F716363CBCEEA86A",
+    "app_sha256": "9F352BA070E2251DC229B65CBB70FF504AA45AC902C9FE4953200BFB2DF734CE",
+    "suites_passed": 34,
+    "checks_passed": 1918,
+    "checks_failed": 0,
+    "warnings": 0,
+    "fixes": [],
+    "new_tests": {
+      "core": 0,
+      "wpf": 1
+    },
+    "checklist_items_marked_tested": 2,
+    "corpus_hashes_unchanged": "30 of 30",
+    "open": [
+      "Storyline check of a round 6 course (paused by user)",
+      "Real screen readers",
+      "Real LMS / XSD validation",
+      "Installer and signing",
+      "TramaRamo rename scope",
+      "Keyboard focus in an activated window (live UIA)"
+    ]
+  },
+  "windows_claude_round15_20261127": {
+    "core_sha256": "00F8B2E341CAEA3CAA1E8B8AAA7D403720C386416733092E75B8313D210C91EB",
+    "app_sha256": "36E6EC44232D4EFA93A296B2CF1209A61FCB98A9D0AF1A2AF4583DB653917073",
+    "suites_passed": 34,
+    "checks_passed": 1921,
+    "checks_failed": 0,
+    "warnings": 0,
+    "fixes": [
+      "Pixel transforms require PNG signature bytes",
+      "One bounded PNG codec (MainWindow.PngCodec.cs) for import, JPEG normalization, crop, rotate and flip"
+    ],
+    "new_tests": {
+      "core": 1,
+      "wpf": 2
+    },
+    "checklist_items_marked_tested": 3,
+    "corpus_hashes_unchanged": "30 of 30",
+    "open": [
+      "Storyline check of a round 6 course (paused by user)",
+      "Real screen readers",
+      "Real LMS / XSD validation",
+      "Installer and signing",
+      "TramaRamo rename scope",
+      "Keyboard focus in an activated window (live UIA)"
+    ]
+  },
+  "windows_claude_round16_20261127": {
+    "core_sha256": "87DDFC709D19AC109355FAEDE6B694FA041C5181A4DFE6B296DFEADDADD1870A",
+    "app_sha256": "7FE18BEEEDD693F2226E6488F7BE1B4A313B3E3AA087E335F54C2550CCA6C147",
+    "suites_passed": 34,
+    "checks_passed": 1923,
+    "checks_failed": 0,
+    "warnings": 0,
+    "fixes": [
+      "Preview list rows are not extra Tab stops",
+      "Preview window opens focused on the timeline"
+    ],
+    "new_tests": {
+      "core": 0,
+      "wpf": 2
+    },
+    "checklist_items_marked_tested": 1,
+    "corpus_hashes_unchanged": "30 of 30",
+    "open": [
+      "Storyline check of a round 6 course (paused by user)",
+      "Real screen readers",
+      "Real LMS / XSD validation",
+      "Installer and signing",
+      "TramaRamo rename scope",
+      "Keyboard focus in an activated window (live UIA)"
+    ]
+  },
+  "windows_claude_round17_20261127": {
+    "core_sha256": "B5F6A7552C5007EB72410D1F27E5B71F1D296A63F6E49167C1E4552DF724457E",
+    "app_sha256": "0E9C570F54B49255E90A8ED9FFC84B41003CC8A39E9CEB8824C4AD93B32E85A2",
+    "suites_passed": 34,
+    "checks_passed": 1924,
+    "checks_failed": 0,
+    "warnings": 0,
+    "fixes": [],
+    "new_tests": {
+      "core": 1,
+      "wpf": 0
+    },
+    "checklist_items_marked_tested": 9,
+    "corpus_hashes_unchanged": "30 of 30",
+    "open": [
+      "Storyline check of a round 6 course (paused by user)",
+      "Real screen readers",
+      "Real LMS / XSD validation",
+      "Installer and signing",
+      "TramaRamo rename scope",
+      "Keyboard focus and real input in an activated window (live UIA)"
+    ]
+  },
+  "windows_claude_round18_20261127": {
+    "core_sha256": "C28FC154829D6BF0E1FDFE671DAB1A81D813FA2655E6DB4400362E236B8900DA",
+    "app_sha256": "CDC9E6DDAE4D2FCA61CECB0413CC0DEB5A088FBF30F99FEB5721F7B7C617A4B7",
+    "suites_passed": 34,
+    "checks_passed": 1925,
+    "checks_failed": 0,
+    "warnings": 0,
+    "fixes": [
+      "Image decoder failures shown as one bounded line (DescribeImageFailure)"
+    ],
+    "new_tests": {
+      "core": 0,
+      "wpf": 1
+    },
+    "checklist_items_marked_tested": 15,
+    "corpus_hashes_unchanged": "30 of 30",
+    "open": [
+      "Storyline check of a round 6 course (paused by user)",
+      "Real screen readers",
+      "Real LMS / XSD validation",
+      "Installer and signing",
+      "TramaRamo rename scope",
+      "Keyboard focus and real input in an activated window (live UIA)"
+    ]
+  },
+  "windows_claude_round19_20261127": {
+    "core_sha256": "9CF54E3B2665299031C9D44CF04F2DB0905E9D91C66A97C41A44CD2DFE955095",
+    "app_sha256": "92D9C8AE5A96C4EB8730D767CC37D3BB2179ADD9BBA21118ACF0CE8B1003B306",
+    "suites_passed": 34,
+    "checks_passed": 1927,
+    "checks_failed": 0,
+    "warnings": 0,
+    "features": [
+      "Number conditions: noteq, lt, lte, gt, gte as well as eq, in editor, flow map and preview"
+    ],
+    "new_tests": {
+      "core": 1,
+      "wpf": 1
+    },
+    "corpus_hashes_unchanged": "30 of 30",
+    "open": [
+      "Storyline round trip of noteq/gt conditions (Storyline paused by user)",
+      "Real screen readers",
+      "Real LMS / XSD validation",
+      "Installer and signing",
+      "TramaRamo rename scope",
+      "Keyboard focus and real input in an activated window (live UIA)"
+    ]
+  },
+  "product_code_name": "TramaRamo (renamed from StoryCanvas in round 22)",
+  "windows_claude_round20_20261127": {
+    "core_sha256": "7FA1C6A82262540C7DC3F6B8854ED135411B653EEEFDC632C642D5CDC5B99601",
+    "app_sha256": "94CE7DC1E088C3BFFCFE4770A13F03E4C536C11DA1D7E3588587220D3C2EE7C2",
+    "app_assembly": "TramaRamo.dll",
+    "suites_passed": 34,
+    "checks_passed": 1928,
+    "checks_failed": 0,
+    "warnings": 0,
+    "rename": {
+      "visible_name": "TramaRamo",
+      "executable": "TramaRamo.exe",
+      "unchanged": [
+        "namespaces",
+        "StoryCanvas.Core.dll",
+        "app-data folders",
+        "clipboard formats",
+        "export script globals",
+        "course identifier",
+        "installer family"
+      ]
+    },
+    "release_inspect_on_published_payload": "passed (5 files: TramaRamo.exe, TramaRamo.dll, StoryCanvas.Core.dll, deps and runtimeconfig; security review, dependencies, SBOM with TramaRamo 0.24.0 and StoryCanvas.Core 0.24.0, PE architecture and native-absence all pass)",
+    "new_tests": {
+      "wpf": 1
+    },
+    "corpus_hashes_unchanged": "30 of 30",
+    "open": [
+      "Installer family rename (user decision)",
+      "Storyline round trip of noteq/gt conditions (Storyline paused)",
+      "Real screen readers",
+      "Real LMS / XSD validation",
+      "Installer and signing"
+    ]
+  },
+  "windows_claude_round21_20261127": {
+    "core_sha256": "7F50A9D0B7D637BA45CBB89F6E62BC5A91304BAB1A878297113E58B7252BD11E",
+    "app_sha256": "48BAE17226635A74D774BC1B3724C5D9ACA67C6B597AB25A12DD8396A184926E",
+    "suites_passed": 34,
+    "checks_passed": 1929,
+    "checks_failed": 0,
+    "warnings": 0,
+    "installer_rename": {
+      "product_name": "TramaRamo",
+      "install_directory": "Programs/TramaRamo",
+      "upgrade_code": "e6d17f93-2b57-4426-943d-3bb7775fdf60 (unchanged)",
+      "user_data_root": "LocalAppDataFolder/StoryCanvas (unchanged)"
+    },
+    "release_inspect_on_published_payload": "ReleaseInventoryChecks --inspect on the freshly published dist/v0.24/app passed (5 files; the installer policy reads TramaRamo, Programs/TramaRamo, UpgradeCode e6d17f93-2b57-4426-943d-3bb7775fdf60, user data LocalAppDataFolder/StoryCanvas)",
+    "new_tests": {
+      "release": 1
+    },
+    "corpus_hashes_unchanged": "30 of 30",
+    "open": [
+      "Storyline round trip of noteq/gt conditions (Storyline paused)",
+      "Real screen readers",
+      "Real LMS / XSD validation",
+      "Installer authoring and signing"
+    ]
+  },
+  "windows_claude_round22_20261127": {
+    "core_sha256": "49E70588FC9569EA284866B0FFA22BA4932F026892D04E3488EBB871511AF9F0",
+    "core_assembly": "TramaRamo.Core.dll",
+    "app_sha256": "7D8B0257F0D0C5848EA6B4DC8DB4A93602AC16B1B961860884E8275E01B3A709",
+    "suites_passed": 34,
+    "checks_passed": 1929,
+    "checks_failed": 0,
+    "warnings": 0,
+    "code_rename": {
+      "replacements": 577,
+      "files": 344,
+      "renames": 34,
+      "unchanged": [
+        "working folder C:\\Dev\\StoryCanvas-295",
+        "stored identifiers",
+        "history and evidence files"
+      ]
+    },
+    "pre_rename_snapshot": "C:\\Dev\\StoryCanvas-validation\\2026-11-25-checkpoint-295\\round22-pre-rename-snapshot",
+    "release_inspect_on_published_payload": "ReleaseInventoryChecks --inspect on the freshly published dist/v0.24/app passed (5 files: TramaRamo.exe, TramaRamo.dll, TramaRamo.Core.dll, deps and runtimeconfig; SBOM TramaRamo 0.24.0 and TramaRamo.Core 0.24.0)",
+    "corpus_hashes_unchanged": "30 of 30",
+    "open": [
+      "Storyline round trip of noteq/gt conditions (Storyline paused)",
+      "Real screen readers",
+      "Real LMS / XSD validation",
+      "Installer authoring and signing"
+    ]
+  },
+  "windows_claude_round23_20261127": {
+    "core_sha256": "34ECB49F20F38950BF26D1E64AE727989885BC133C7FC206055900A155699C0F",
+    "app_sha256": "1F9B76F70C4CF62AB83A69D6EBA435D5090B42BB5AA93186891F4EB379DA7716",
+    "suites_passed": 34,
+    "checks_passed": 1931,
+    "checks_failed": 0,
+    "warnings": 0,
+    "feature": "Preview runs stored object OnClick Number Subtract (minus) and Set (ass) literal actions as well as Add",
+    "corpus_evidence": {
+      "add": 150,
+      "minus": 21,
+      "ass": 15,
+      "readable_courses": 27
+    },
+    "new_tests": {
+      "core": 1,
+      "wpf": 1
+    },
+    "corpus_hashes_unchanged": "30 of 30",
+    "open": [
+      "Authoring UI for Number actions",
+      "Stored timeline-event Number actions",
+      "Storyline round trip (Storyline paused)",
+      "Real screen readers",
+      "Real LMS / XSD validation",
+      "Installer authoring and signing"
+    ]
+  },
+  "windows_claude_round24_20261128": {
+    "core_sha256": "F04ECE9F8744C8E05CC9BE42D3D1FFE4D01E60673EE84C43DA51B1CEF7AEEEA2",
+    "app_sha256": "AF9E80D8765AFA37796C05218F2AECD5C96A93C6A303C9C050A78CABAB1323E8",
+    "suites_passed": 34,
+    "checks_passed": 1934,
+    "checks_failed": 0,
+    "warnings": 0,
+    "feature": "Preview runs stored slide-owned OnStart Number Add, Subtract and Set literal actions behind an explicit opt-in; stored Number discovery accepts Storyline's native trigger spelling",
+    "corpus_evidence": {
+      "onstart_number_slide_owned": {
+        "add": 40,
+        "ass": 7
+      },
+      "onstart_number_layer_owned": {
+        "add": 20,
+        "minus": 8
+      },
+      "slide_start_candidates_found": 47,
+      "object_onclick_candidates_found": 0
+    },
+    "new_tests": {
+      "core": 2,
+      "wpf": 1
+    },
+    "corpus_hashes_unchanged": "30 of 30",
+    "open": [
+      "Layer OnStart Number actions",
+      "Object owners with states (0 corpus OnClick candidates)",
+      "True/False and Text actions",
+      "Authoring UI for Number actions",
+      "Storyline round trip (Storyline paused)",
+      "Real screen readers",
+      "Real LMS / XSD validation",
+      "Installer authoring and signing"
+    ]
+  },
+  "windows_claude_round25_20261128": {
+    "core_sha256": "342CA2D4518EF14D5D9DA16FFA040E312210D8B31E434A0874CBF7AFDC1B8429",
+    "app_sha256": "6F2C3B55FF47A898335AC2B52CFB21A7117D348688B6B45C2F49DACC78CB586D",
+    "suites_passed": 34,
+    "checks_passed": 1935,
+    "checks_failed": 0,
+    "warnings": 0,
+    "feature": "Preview runs stored True/False Set literal actions on slide start and object click, with transient True/False values",
+    "corpus_evidence": {
+      "boolean_ass": {
+        "onclick": 25,
+        "onstart_slide_unconditional": 25,
+        "onstart_slide_conditional": 1,
+        "onstart_layer": 7
+      },
+      "slide_start_candidates_found": 25,
+      "object_click_candidates_found": 0
+    },
+    "new_tests": {
+      "core": 1,
+      "wpf_extended": 1
+    },
+    "corpus_hashes_unchanged": "30 of 30",
+    "open": [
+      "Text actions",
+      "Variable-to-variable copies (useVar=true)",
+      "Layer actions",
+      "Object owners with states (0 corpus click candidates)",
+      "Authoring UI for variable actions",
+      "Storyline round trip (Storyline paused)",
+      "Real screen readers",
+      "Real LMS / XSD validation",
+      "Installer authoring and signing"
+    ]
+  },
+  "windows_claude_round26_20261129": {
+    "core_sha256": "30098CC1283A3E8050CD8DC2956939E4B3022B26A6467D9CD20EAC344C3E009B",
+    "app_sha256": "73070E4AD2B29048200AF4789B16094A8F2C7DA937A2BF5CC6708EC45E904C6A",
+    "suites_passed": 34,
+    "checks_passed": 1937,
+    "checks_failed": 0,
+    "warnings": 0,
+    "feature": "Preview runs stored object click actions on owners with states, in Storyline's trigger order, and reports the click actions it does not run",
+    "corpus_evidence": {
+      "onclick_literal_actions": 135,
+      "base_slide_unconditional": 9,
+      "feedback_layer_buttons": 55,
+      "slide_owned_conditional_on_state": 71,
+      "object_click_candidates_found": {
+        "number": 8,
+        "boolean": 1
+      },
+      "owners": 1
+    },
+    "new_tests": {
+      "core": 1,
+      "wpf": 1
+    },
+    "corpus_hashes_unchanged": "30 of 30",
+    "open": [
+      "Layer actions (quiz feedback layers)",
+      "Object state tracking (state conditions, Visited/Selected)",
+      "Object click Jump to slide",
+      "Text actions",
+      "Variable-to-variable copies (useVar=true)",
+      "Authoring UI for variable actions",
+      "Storyline round trip (Storyline paused)",
+      "Real screen readers",
+      "Real LMS / XSD validation",
+      "Installer authoring and signing"
+    ]
+  },
+  "windows_claude_round27_20261129": {
+    "core_sha256": "19D97411651D4B9B606FB39EC234A8A5EF727A2EF5A3D3C2D62AF6FF74B11AA6",
+    "app_sha256": "96FE63B002137E6ABA3EE34384C07A9C6A9E86640E81EE85DCB5B3A00C098435",
+    "suites_passed": 34,
+    "checks_passed": 1938,
+    "checks_failed": 0,
+    "warnings": 0,
+    "feature": "Preview runs a stored object click's Jump to slide (Next/Previous in scene, named slide) after its variable actions; jump-only click owners; player-button slide triggers no longer block object clicks",
+    "corpus_evidence": {
+      "top_level_unconditional_click_jumps": {
+        "named": 47,
+        "next": 15,
+        "previous": 6
+      },
+      "slide_owned_player_previous_triggers": 377,
+      "click_owners_found": 20,
+      "jump_only_owners": 19
+    },
+    "new_tests": {
+      "core": 1,
+      "wpf_extended": 1
+    },
+    "corpus_hashes_unchanged": "30 of 30",
+    "open": [
+      "Jumps to scenes and conditional jumps",
+      "Layer actions (quiz feedback layers)",
+      "Object state tracking",
+      "Text actions",
+      "Variable-to-variable copies (useVar=true)",
+      "Authoring UI for variable actions",
+      "Storyline round trip (Storyline paused)",
+      "Real screen readers",
+      "Real LMS / XSD validation",
+      "Installer authoring and signing"
+    ]
+  },
+  "windows_claude_round28_20261129": {
+    "core_sha256": "442C2C7DC08E0DE150007A03592BBB15369A4D9F56C97042AA019724A9B6DF23",
+    "app_sha256": "16DB47400C6FFE70ACF8ED8CD855968AB09EA95E84E1FDF6A3E51A05B40B0004",
+    "suites_passed": 34,
+    "checks_passed": 1940,
+    "checks_failed": 0,
+    "warnings": 0,
+    "feature": "Preview runs Text Entry boxes' stored lost-focus Text binding from a typing field per bound box, with transient Text values",
+    "corpus_evidence": {
+      "text_adjustvar": {
+        "usevar_true_layer": 63,
+        "usevar_true_base": 3,
+        "usevar_false": 8
+      },
+      "usevar_false_are_text_entry_bindings": 8,
+      "literal_text_set": 0,
+      "bindings_found": 8
+    },
+    "new_tests": {
+      "core": 1,
+      "wpf": 1
+    },
+    "corpus_hashes_unchanged": "30 of 30",
+    "open": [
+      "Literal Text Set (no corpus spelling)",
+      "Text copies (useVar=true)",
+      "Text conditions",
+      "On-slide %variable% text references",
+      "Layer actions (quiz feedback layers)",
+      "Object state tracking",
+      "Authoring UI for variable actions",
+      "Storyline round trip (Storyline paused)",
+      "Real screen readers",
+      "Real LMS / XSD validation",
+      "Installer authoring and signing"
+    ]
+  },
+  "windows_claude_round29_20261129": {
+    "core_sha256": "31D9A93560614D8D048ECADE624792A4753BC5B1187F5F3465A3E99A0E72EB06",
+    "app_sha256": "B3D2133E1297DB1042C60364FD8904D26272B9480455D08B86966759AC537435",
+    "suites_passed": 34,
+    "checks_passed": 1941,
+    "checks_failed": 0,
+    "warnings": 0,
+    "feature": "Preview runs stored object click Text copies (useVar=true, var1G) with the click's other closed variable actions",
+    "corpus_evidence": {
+      "copies": 66,
+      "text_to_text": 66,
+      "layer": 63,
+      "base_slide": 3,
+      "base_slide_found": 3,
+      "click_owners": 23
+    },
+    "new_tests": {
+      "core": 1,
+      "wpf_extended": 1
+    },
+    "corpus_hashes_unchanged": "30 of 30",
+    "open": [
+      "Layer actions (63 layer copies, quiz feedback layers)",
+      "Text conditions",
+      "Literal Text Set (no corpus spelling)",
+      "Object state tracking",
+      "Authoring UI for variable actions",
+      "Storyline round trip (Storyline paused)",
+      "Real screen readers",
+      "Real LMS / XSD validation",
+      "Installer authoring and signing"
+    ]
+  },
+  "windows_claude_round30_20261129": {
+    "core_sha256": "01932D5B211B53F715507CBEC101D02CF4985574072DE454445D023B42C25776",
+    "app_sha256": "E2CB4EABE7D23C8F8E259F7BD11F9D1CD99092173B8D0C108CF4C1C241CE328D",
+    "suites_passed": 34,
+    "checks_passed": 1943,
+    "checks_failed": 0,
+    "warnings": 0,
+    "feature": "Preview layer visibility model for regular slide layers: click Show/Hide layer, layer start actions, layer-owned click owners, base blocking while a modal layer shows",
+    "corpus_evidence": {
+      "layers": {
+        "sldLayer": 278,
+        "feedBackLayer": 347,
+        "resultSldLayer": 2
+      },
+      "feedback_layer_adjustvar": {
+        "onclick": 115,
+        "onstart": 23
+      },
+      "regular_layer_adjustvar": {
+        "onstart": 12,
+        "onclick": 3
+      },
+      "regular_layers_found": 277,
+      "click_owners": 57,
+      "show_layer_buttons": 22,
+      "layer_buttons": 12,
+      "hide_buttons": 1
+    },
+    "new_tests": {
+      "core": 1,
+      "wpf": 1
+    },
+    "corpus_hashes_unchanged": "30 of 30",
+    "open": [
+      "Quiz submission and feedback layers",
+      "Grouped objects as click owners",
+      "Layer timelines (OnEnd hide/jump, late layer objects)",
+      "Conditional slide OnStart shows",
+      "Text conditions",
+      "Object state tracking",
+      "Authoring UI for variable actions",
+      "Storyline round trip (Storyline paused)",
+      "Real screen readers",
+      "Real LMS / XSD validation",
+      "Installer authoring and signing"
+    ]
+  },
+  "windows_claude_round31_20261129": {
+    "core_sha256": "C2AD08E277A9E71651F58818EDCCF3A06242625D2203A4FEF8585FC6DBC23284",
+    "app_sha256": "E81051782F866C12C5CF8D3EDA79751555B16BE70395C4F669C8451CBF2D6ECB",
+    "suites_passed": 34,
+    "checks_passed": 1944,
+    "checks_failed": 0,
+    "warnings": 0,
+    "feature": "Click owners with stale parentG and state-copied triggers; per-layer clock for layer objects",
+    "corpus_evidence": {
+      "parentg_onclick_owners": {
+        "quiz_choice": 120,
+        "inside_state_copies": 72,
+        "stale_parent_slide": 50,
+        "stale_parent_layer": 9,
+        "real_group": 1
+      },
+      "layer_text_copies": {
+        "feedback": 60,
+        "regular": 3
+      },
+      "click_owners": 71,
+      "text_copies_found": 6
+    },
+    "new_tests": {
+      "core": 1,
+      "wpf_extended": 1
+    },
+    "corpus_hashes_unchanged": "30 of 30",
+    "open": [
+      "Real group children and quiz choices",
+      "Objects inside states (state tracking)",
+      "Quiz submission and feedback layers",
+      "Layer timeline-end hides and jumps",
+      "Text conditions",
+      "Authoring UI for variable actions",
+      "Storyline round trip (Storyline paused)",
+      "Real screen readers",
+      "Real LMS / XSD validation",
+      "Installer authoring and signing"
+    ]
+  },
+  "windows_claude_round32_20261130": {
+    "core_sha256": "72CBB0FD169087737561FF4775E51EE3742C69488BE965F607FA68287D8FC710",
+    "app_sha256": "DFB936E5CBD596F3D661F50D82CBB6B8860021E288C91999532BF7AECDC167D0",
+    "suites_passed": 34,
+    "checks_passed": 1946,
+    "checks_failed": 0,
+    "warnings": 0,
+    "feature": "Preview quiz feedback layers on an explicit result choice (no grading), feedback start actions and Continue buttons; player Submit/older Previous triggers no longer block object clicks",
+    "corpus_evidence": {
+      "quiz_slides": 184,
+      "feedback_layers_found": 345,
+      "slide_onclick": {
+        "player_previous": 426,
+        "player_submit": 125,
+        "conditional_slide_clicks": 95
+      },
+      "click_owners": 247,
+      "number_click_candidates": 63
+    },
+    "new_tests": {
+      "core": 1,
+      "wpf": 1
+    },
+    "corpus_hashes_unchanged": "30 of 30",
+    "open": [
+      "Grading, attempts and quiz results",
+      "Base playhead freeze under pausing layers",
+      "Object state tracking (95 conditional slide clicks)",
+      "Layer timeline-end hides and jumps",
+      "Text conditions",
+      "Authoring UI for variable actions",
+      "Storyline round trip (Storyline paused)",
+      "Real screen readers",
+      "Real LMS / XSD validation",
+      "Installer authoring and signing"
+    ]
+  },
+  "windows_claude_round33_20261130": {
+    "core_sha256": "5B5A23FCC5A02C6895996D800BC451F1170EFE0DF809E991C2C9A6C218A431E1",
+    "app_sha256": "B2882785B0CF9B9C72EE53AE4E7BC23B4F48ECC74357AD06F8AA21C72B3B55FA",
+    "suites_passed": 34,
+    "checks_passed": 1947,
+    "checks_failed": 0,
+    "warnings": 0,
+    "feature": "Preview grades multiple-choice answers from the stored correct choice and shows the matching feedback layer",
+    "corpus_evidence": {
+      "gradable_questions": 129,
+      "click_owners_round32_final": 369,
+      "text_copies_found": 66
+    },
+    "new_tests": {
+      "core": 1,
+      "wpf_extended": 1
+    },
+    "corpus_hashes_unchanged": "30 of 30",
+    "open": [
+      "Other question types",
+      "Points, attempts, Try again and quiz results",
+      "Object state tracking (next round)",
+      "Base playhead freeze under pausing layers",
+      "Layer timeline-end hides and jumps",
+      "Authoring UI for variable actions",
+      "Storyline round trip (Storyline paused)",
+      "Real screen readers",
+      "Real LMS / XSD validation",
+      "Installer authoring and signing"
+    ]
+  },
+  "windows_claude_round34_20261130": {
+    "core_sha256": "DEF1E5FA47E8CFD3C784E0C4FD13BAA02BB4275725A85BB534898D565D27BF74",
+    "app_sha256": "13228684A16F79A9E355B9068FA4D5380773ED14C6D8805E6FAD4D59A26F90B0",
+    "suites_passed": 34,
+    "checks_passed": 1948,
+    "checks_failed": 0,
+    "warnings": 0,
+    "feature": "Submitted choice is Selected; slide Submit-bound actions conditioned on it run before the feedback",
+    "corpus_evidence": {
+      "submit_actions_found": 10,
+      "state_conditioned_slide_clicks_approx": 70
+    },
+    "new_tests": {
+      "core": 1,
+      "wpf": 0
+    },
+    "corpus_hashes_unchanged": "30 of 30",
+    "open": [
+      "Other state-conditioned triggers",
+      "Built-in Visited/Selected on clicked buttons, Change state",
+      "Other question types, points, attempts and quiz results",
+      "Base playhead freeze under pausing layers",
+      "Layer timeline-end hides and jumps",
+      "Authoring UI for variable actions",
+      "Storyline round trip (Storyline paused)",
+      "Real screen readers",
+      "Real LMS / XSD validation",
+      "Installer authoring and signing"
+    ]
+  },
+  "windows_claude_round35_20261130": {
+    "focused_only": true,
+    "suites": {
+      "PackageHistoryChecks": "145/0",
+      "TramaRamo.NewProjectChecks": "57/0"
+    },
+    "full_run": "not run (user request)",
+    "feature": "Preview object state tracking: built-in Visited/Selected on click, closed Change state click actions, Disabled/Hidden objects not clickable"
+  },
+  "windows_claude_round36_20261201": {
+    "focused_only": true,
+    "suites": {
+      "PackageHistoryChecks": "145/0"
+    },
+    "full_run": "not run (user request)",
+    "feature": "Stale feedback layer references mean no feedback; 153 gradable questions, 70 submit actions"
+  },
+  "windows_claude_round37_20261201": {
+    "focused_only": true,
+    "suites": {
+      "PackageHistoryChecks": "146/0"
+    },
+    "full_run": "not run (user request)",
+    "feature": "Core authoring of object click Number Adjust variable actions in native spelling"
+  },
+  "windows_claude_round38_20261201": {
+    "focused_only": true,
+    "suites": {
+      "PackageHistoryChecks": "146/0",
+      "TramaRamo.NewProjectChecks": "58/0",
+      "TramaRamo.ImageResourceChecks": "41/0"
+    },
+    "full_run": "not run (user request)",
+    "feature": "Editor Add click action button and dialog for Number Adjust variable click triggers"
+  },
+  "windows_claude_round39_20261201": {
+    "focused_only": true,
+    "suites": {
+      "PackageHistoryChecks": "146/0",
+      "TramaRamo.NewProjectChecks": "58/0"
+    },
+    "full_run": "not run (user request)",
+    "feature": "Editor lists and deletes an object's Number click actions"
+  },
+  "windows_claude_round40_20261201": {
+    "focused_only": true,
+    "suites": {
+      "PackageHistoryChecks": "146/0",
+      "TramaRamo.NewProjectChecks": "58/0"
+    },
+    "full_run": "not run (user request)",
+    "feature": "Edit an object's Number click action in place"
+  },
+  "windows_claude_round41_20261201": {
+    "focused_only": true,
+    "suites": {
+      "PackageHistoryChecks": "146/0",
+      "TramaRamo.NewProjectChecks": "58/0",
+      "TramaRamo.ImageResourceChecks": "41/0"
+    },
+    "full_run": "not run (user request)",
+    "feature": "Editor True/False Set click actions (add, list, delete)"
+  },
+  "windows_claude_round42_20261201": {
+    "focused_only": true,
+    "suites": {
+      "TramaRamo.NewProjectChecks": "58/0"
+    },
+    "full_run": "not run (user request)",
+    "feature": "WPF check for the True/False click action dialog"
+  },
+  "windows_claude_round43_20261201": {
+    "focused_only": true,
+    "suites": {
+      "PackageHistoryChecks": "146/0",
+      "TramaRamo.NewProjectChecks": "58/0"
+    },
+    "full_run": "not run (user request)",
+    "feature": "Reorder an object's click actions (Run earlier / Run later)"
+  },
+  "windows_claude_round44_20261201": {
+    "focused_only": true,
+    "suites": {
+      "PackageHistoryChecks": "147/0",
+      "TramaRamo.NewProjectChecks": "58/0",
+      "TramaRamo.ImageResourceChecks": "41/0"
+    },
+    "full_run": "not run (user request)",
+    "feature": "Text copy click actions in the editor"
+  },
+  "windows_claude_round45_20261201": {
+    "focused_only": true,
+    "suites": {
+      "PackageHistoryChecks": "148/0",
+      "TramaRamo.NewProjectChecks": "58/0",
+      "TramaRamo.ImageResourceChecks": "41/0"
+    },
+    "full_run": "not run (user request)",
+    "feature": "Jump to slide click actions in the editor"
+  },
+  "windows_claude_round46_20261201": {
+    "focused_only": true,
+    "suites": {
+      "PackageHistoryChecks": "149/0",
+      "TramaRamo.NewProjectChecks": "58/0",
+      "ProjectCreationChecks": "24/0"
+    },
+    "full_run": "not run (user request)",
+    "feature": "Security review M1: closed theme colours and inline-style verification in the HTML export"
+  },
+  "windows_claude_round47_20261201": {
+    "focused_only": true,
+    "suites": {
+      "PackageHistoryChecks": "149/0"
+    },
+    "full_run": "not run (user request)",
+    "feature": "Security recheck N1/N2: verifier rejects <style> elements and unquoted style attributes; summary placement"
+  },
+  "windows_claude_round48_20261201": {
+    "focused_only": true,
+    "suites": {
+      "PackageHistoryChecks": "149/0",
+      "TramaRamo.NewProjectChecks": "58/0"
+    },
+    "full_run": "not run (user request)",
+    "feature": "Security recheck N3: slash-separated style and event attributes"
+  },
+  "windows_claude_round49_20261201": {
+    "focused_only": true,
+    "suites": {
+      "PackageHistoryChecks": "150/0",
+      "TramaRamo.NewProjectChecks": "58/0",
+      "TramaRamo.ImageResourceChecks": "41/0"
+    },
+    "full_run": "not run (user request)",
+    "feature": "Show layer click actions in the editor"
+  },
+  "windows_claude_round50_20261201": {
+    "focused_only": true,
+    "suites": {
+      "PackageHistoryChecks": "151/0",
+      "TramaRamo.NewProjectChecks": "58/0"
+    },
+    "full_run": "not run (user request)",
+    "feature": "Click actions on layer objects, and Hide this layer"
+  },
+  "windows_claude_round51_20261201": {
+    "focused_only": true,
+    "suites": {
+      "PackageHistoryChecks": "151/0",
+      "TramaRamo.NewProjectChecks": "58/0"
+    },
+    "full_run": "not run (user request)",
+    "feature": "Edit True/False and Text copy click actions in place"
+  },
+  "windows_claude_round52_20261201": {
+    "focused_only": true,
+    "suites": {
+      "PackageHistoryChecks": "152/0",
+      "TramaRamo.NewProjectChecks": "58/0",
+      "TramaRamo.ImageResourceChecks": "41/0"
+    },
+    "full_run": "not run (user request)",
+    "feature": "Change state click actions targeting stored states"
+  },
+  "windows_claude_round53_20261201": {
+    "focused_only": true,
+    "suites": {
+      "PackageHistoryChecks": "153/0",
+      "TramaRamo.NewProjectChecks": "58/0"
+    },
+    "full_run": "not run (user request)",
+    "feature": "Core slide-start Number and True/False actions"
+  },
+  "windows_claude_round54_20261201": {
+    "focused_only": true,
+    "suites": {
+      "TramaRamo.NewProjectChecks": "58/0",
+      "TramaRamo.ImageResourceChecks": "41/0"
+    },
+    "full_run": "not run (user request)",
+    "feature": "Editor start action controls"
+  },
+  "windows_claude_round55_20261201": {
+    "focused_only": true,
+    "suites": {
+      "PackageHistoryChecks": "153/0",
+      "TramaRamo.NewProjectChecks": "58/0"
+    },
+    "full_run": "not run (user request)",
+    "feature": "Edit and reorder start actions"
+  },
+  "windows_claude_round56_20261201": {
+    "focused_only": true,
+    "suites": {
+      "PackageHistoryChecks": "153/0",
+      "TramaRamo.NewProjectChecks": "58/0"
+    },
+    "full_run": "not run (user request)",
+    "feature": "Slide trigger ordering beside start actions"
+  },
+  "windows_claude_round57_20261201": {
+    "focused_only": true,
+    "suites": {
+      "PackageHistoryChecks": "153/0",
+      "TramaRamo.NewProjectChecks": "58/0"
+    },
+    "full_run": "not run (user request)",
+    "feature": "Edit jump, Show layer and Change state click actions in place"
+  },
+  "windows_claude_round58_20261201": {
+    "focused_only": true,
+    "suites": {
+      "PackageHistoryChecks": "154/0",
+      "TramaRamo.NewProjectChecks": "58/0"
+    },
+    "full_run": "not run (user request)",
+    "feature": "Slide-start Text copies (preview, Core, editor)"
+  },
+  "windows_claude_round59_20261201": {
+    "focused_only": true,
+    "suites": {
+      "PackageHistoryChecks": "155/0",
+      "TramaRamo.NewProjectChecks": "58/0"
+    },
+    "full_run": "not run (user request)",
+    "feature": "Start actions on layers"
+  },
+  "windows_claude_round60_20261202": {
+    "focused_only": true,
+    "suites": {
+      "PackageHistoryChecks": "156/0",
+      "TramaRamo.NewProjectChecks": "59/0",
+      "TramaRamo.ImageResourceChecks": "41/0"
+    },
+    "full_run": "not run (user request)",
+    "feature": "Security review T-M1 (iterative group walk, depth cap) and T-M2 (bounded, signature-checked picture decoding)"
+  },
+  "windows_claude_round61_20261202": {
+    "focused_only": true,
+    "suites": {
+      "PackageHistoryChecks": "157/0",
+      "LegacyOleChecks": "8/0",
+      "TramaRamo.NewProjectChecks": "59/0"
+    },
+    "full_run": "not run (user request)",
+    "feature": "Security review N1 (budget before decoding), T-L1 (iterative OLE walk), T-L3 (exports refuse only their own attribute values)"
+  },
+  "windows_claude_round62_20261202": {
+    "focused_only": true,
+    "suites": {
+      "PackageHistoryChecks": "157/0",
+      "TramaRamo.NewProjectChecks": "59/0",
+      "ProjectCreationChecks": "24/0"
+    },
+    "full_run": "not run (user request)",
+    "feature": "Export Content-Security-Policy and tag-scoped verifier checks"
+  },
+  "windows_claude_round63_20261202": {
+    "focused_only": true,
+    "suites": {
+      "PackageHistoryChecks": "157/0",
+      "TramaRamo.NewProjectChecks": "59/0",
+      "ProjectCreationChecks": "24/0"
+    },
+    "full_run": "not run (user request)",
+    "feature": "Security recheck N2 (tag residue and unquoted values) and standalone CSP checks in package verifiers"
+  },
+  "windows_claude_round64_20261202": {
+    "focused_only": true,
+    "suites": {
+      "ReleaseInventoryChecks": "30/0"
+    },
+    "full_run": "not run (user request)",
+    "feature": "Security review T-L5: Test-ReleaseGate.ps1 and gated packaging scripts"
+  },
+  "windows_claude_round65_20261202": {
+    "focused_only": true,
+    "suites": {},
+    "scenario": "test-package-gate.py 9/9 in a throwaway repository",
+    "full_run": "not run (user request)",
+    "feature": "Security recheck N3: packaging end gate before the summary, deleting a refused zip"
+  },
+  "windows_claude_round66_20261202": {
+    "focused_only": true,
+    "suites": {
+      "PackageHistoryChecks": "157/0",
+      "GroupChecks": "45/0",
+      "TramaRamo.NewProjectChecks": "59/0"
+    },
+    "full_run": "not run (user request)",
+    "feature": "Security review T-L2: 256 MiB opening XML budget, 20,000-shape list cap, lookup-based group walks"
+  },
+  "windows_claude_round67_20261202": {
+    "focused_only": true,
+    "suites": {},
+    "browser": {
+      "scorm_runtime_assertions": "25/0",
+      "csp_violations": 0,
+      "console_errors": 0,
+      "player_next": "worked",
+      "negative_control": "failed as expected"
+    },
+    "full_run": "not run (user request)",
+    "feature": "Real-browser (Chromium) check of static, player and SCORM exports under the CSP"
+  },
+  "windows_claude_round68_20261203": {
+    "focused_only": false,
+    "full_run": "33 of 34 suites passed, 1,962 checks passed and 1 failed; The one failure, TramaRamo.ArrangementChecks \"Native-course picture clipboard ... renders after slide transfer\" (Transferred picture has no rendered image), fails the same way on an unchanged copy of 6a771ce with identical per-suite counts, so it predates this round and is still open",
+    "corpus": "30/30 unchanged",
+    "feature": "Security review T-L4: private folders only in git-ignored docs/local/corpus-paths.json; {label} paths in tracked files; shared tests/Shared/CorpusPaths.cs lookup; result writers redact"
+  },
+  "windows_claude_round69_20261203": {
+    "focused_only": false,
+    "focused_run": "8 of 8 focused suites passed, 367 checks passed and 0 failed",
+    "corpus": "30/30 unchanged",
+    "feature": "Asset-library pictures (asset: references) preview again: StoryProject.MediaPartName resolves the media file the preview name rule judges; fixes the round 60 regression in TramaRamo.ArrangementChecks",
+    "full_run": "34 of 34 suites passed, 1,964 checks passed and 0 failed; app build 0 warnings, 0 errors"
+  },
+  "windows_claude_round70_20261203": {
+    "focused_only": true,
+    "focused_run": "9 of 9 focused suites passed, 427 checks passed and 0 failed",
+    "corpus": "30/30 unchanged",
+    "feature": "Click actions on objects inside groups: the preview runs click owners that are members of supported groups (IsClickableGroupMember); Core and WPF checks on synthetic and Call Center groups"
+  },
+  "windows_claude_round71_20261203": {
+    "focused_only": true,
+    "focused_run": "4 of 4 focused suites passed, 262 checks passed and 0 failed, plus NavigationChecks by hand (3,344 assertions passed)",
+    "corpus": "30/30 unchanged",
+    "feature": "Compound AND Number conditions: up to 8 per trigger in Storyline's native condLst form; editor Add AND condition; preview evaluates all; flow map joins with AND. OR and Else not built (no corpus spelling)"
+  },
+  "windows_claude_round72_20261204": {
+    "focused_only": true,
+    "focused_run": "7 of 7 focused suites passed, 410 checks passed and 0 failed, 0 warnings and 0 errors, plus NavigationChecks by hand (3,345 assertions passed)",
+    "corpus": "30/30 unchanged",
+    "storyline": "a course written by TramaRamo with an OR group, an Else jump and three hides (two named-layer, one this-layer) opened in Storyline 360 3.130, whose trigger panel read all of them as written; Storyline's own Save As kept every spelling unchanged, and a copy of that save reopened (storyline-roundtrip/r72rt/R72RT-RESULTS.md).",
+    "feature": "OR groups of Number conditions, Else jumps on conditional slide triggers, and Hide layer click actions on a named layer, in the forms Storyline's own save wrote (round 72 capture); preview, flow map and editor"
+  },
+  "windows_claude_round72_full_20261204": {
+    "full_run": "34/34 suites, 1,969 checks passed, 0 failed; app build 0 warnings",
+    "corpus": "30/30 unchanged"
+  },
+  "windows_claude_round73_20261204": {
+    "focused_only": true,
+    "focused_run": "12 suites on fresh scratch copies, all passed (ArrangementChecks run after its ObjectArrangementChecks and GroupChecks fixtures)",
+    "corpus": "30/30 unchanged",
+    "feature": "Checklist L28: a live UI Automation sweep of the editor; fixed screen-reader names (slide tree, lists, panes, splitters, zoom buttons, stage and objects), the recovery checkbox tab order, Save copy help text and Story View card tooltips"
+  },
+  "windows_claude_round73_full_20261204": {
+    "full_run": "34/34 suites, 1,970 checks passed, 0 failed",
+    "corpus": "30/30 unchanged"
+  },
+  "windows_claude_round74_20261204": {
+    "full_run": "34/34 suites, 1,971 checks passed, 0 failed; app build 0 warnings",
+    "corpus": "30/30 unchanged",
+    "feature": "Dialog screen-reader check (34 dialogs and windows); list items of 12 types read as display text; course-organization suite deletes its temp run folder on success"
+  },
+  "windows_claude_round75_20261204": {
+    "focused_only": true,
+    "focused_run": "PackageHistoryChecks 160/0, TramaRamo.NewProjectChecks 66/0",
+    "corpus": "30/30 unchanged",
+    "feature": "True/False variable conditions on base-slide navigation triggers: native form, add, edit, delete, AND/OR groups with Number conditions, preview evaluation and editor routes"
+  },
+  "windows_claude_round76_20261205": {
+    "focused_only": true,
+    "focused_run": "PackageHistoryChecks 161/0, TramaRamo.NewProjectChecks 66/0",
+    "corpus": "30/30 unchanged",
+    "storyline": "3.130 round trips on Screen 2: True/False conditions kept; Storyline's own save edited by TramaRamo and re-saved",
+    "feature": "Triggers, conditions, Else and variable creation accept Storyline 3.130's own saved form (copiedG, navigation intent, SeekTimeline, built-in localizedValue)"
+  },
+  "windows_claude_round77_20261205": {
+    "focused_only": true,
+    "focused_run": "PackageHistoryChecks 162/0, TramaRamo.NewProjectChecks 67/0, TramaRamo.FlowChecks 18/0",
+    "corpus": "30/30 unchanged",
+    "storyline": "3.130 on Screen 2: capture of the four Text operators; round trip of TramaRamo-written Text conditions kept unchanged; Storyline's own save edited by TramaRamo, re-saved and reopened",
+    "feature": "Text variable conditions (eq, eqIgnore, noteq, noteqIgnore) with add, edit, delete, AND/OR groups, preview evaluation, flow map and editor dialog; Storyline's empty localizedValue1 on Text conditions accepted and written"
+  },
+  "windows_claude_round78_20261205": {
+    "focused_only": true,
+    "focused_run": "PackageHistoryChecks 163/0, TramaRamo.NewProjectChecks 68/0, TramaRamo.FlowChecks 18/0",
+    "full_run_before": "34/34 suites, 1,976/0",
+    "corpus": "30/30 unchanged",
+    "storyline": "3.130 on Screen 2: capture of value-to-variable switches (dataType var, varG2); round trip of TramaRamo-written comparisons kept unchanged; Storyline's own save edited by TramaRamo, re-saved and reopened",
+    "feature": "Conditions comparing a variable with another variable of the same type (Number, True/False, Text) with add, switch to and from value tests, AND/OR groups, preview evaluation, flow map and editor dialog"
+  },
+  "windows_claude_round79_20261205": {
+    "focused_only": true,
+    "focused_run": "PackageHistoryChecks 164/0, NewProjectChecks 69/0, FlowChecks 18/0",
+    "corpus": "30/30 unchanged",
+    "storyline": "checked both ways (storyline-roundtrip/r79rt, R79RT-RESULTS.md). Storyline 3.130 opened a TramaRamo course whose Details layer holds four conditional timeline-end jumps, an Else and a start action (courses/R79-layer-triggers.story, 2BCA20C5...), drew the layer's jumps in the story view, listed every layer trigger, condition, join and the Else in the Triggers panel (the disabled Previous struck through), and its Save As kept all of them (only its known normalizations: copiedG = layer g, NavigationIntent/State, a no-op SeekTimeline, setstateop, and four operand attributes). That save showed the Core read the layer's start action in 3.130's spelling as unmapped, which made the layer list read-only; fixed (below). TramaRamo then edited Storyline's own save (an OR Roll >= 4, Roll <= Target, a new layer jump to Welcome if Done = False); Storyline opened it, drew the new link, listed the edits, and saved them unchanged; the Core reads that second save fully. Earlier in the round one foreground switch sent keystrokes from another app into an open work copy (logs/INCIDENT-focus.md; never saved); the scripts now refuse to take the foreground unless input has been idle for 15 s.",
+    "feature": "Trigger lists on regular slide layers (timeline-end Jump to slide) with conditions, Else, ordering, enable, rename and delete through the existing editors; list edits on lists with mapped conditions",
+    "focused_run_after_3130_fix": "PackageHistoryChecks 165/0, NewProjectChecks 69/0, FlowChecks 18/0",
+    "storyline_3130_action_form": "adjust-variable start actions in Storyline 3.130's save spelling read as native"
+  },
+  "windows_claude_round80_20261205": {
+    "focused_only": true,
+    "focused_run": "PackageHistoryChecks 166/0 (round12-r80b-20261205-164754, no warnings), NewProjectChecks 69/0 and FlowChecks 18/0 (round12-r80-20261205-164125)",
+    "corpus": "30/30 unchanged",
+    "storyline": "Storyline 3.130's own saves (43, read-only on copies): click jumps read 0 -> 52, layer actions 0 -> 6, unrun 0",
+    "feature": "Object click Jump to slide and Show/Hide layer actions in Storyline 3.130's save spelling read as native"
+  },
+  "windows_claude_round81_20261205": {
+    "focused_only": true,
+    "focused_run": "PackageHistoryChecks 167/0, NewProjectChecks 69/0 and FlowChecks 18/0 (round12-r81c-20261205-183156, no warnings)",
+    "corpus": "30/30 unchanged",
+    "corpus_survey": "199 of 199 corpus Change state actions name the target object in setStateG (survey-r81)",
+    "storyline": "3.130 upgrade save of multiple_dots captured (R81-md-upgrade-save): its 40 Change state clicks read and run; Save As incident (user typing reached the dialog), Storyline paused until the user is away",
+    "feature": "Change state click actions read, offered and written with setStateG = target object id; built-in Normal on objects without states",
+    "focused_run_part2": "PackageHistoryChecks 167/0, TramaRamo.NewProjectChecks 69/0 and TramaRamo.FlowChecks 18/0 (round12-r81d-20261205-190006)"
+  },
+  "windows_claude_round82_20261205": {
+    "focused_only": false,
+    "full_run": "full run 34/34 suites, 1,983 checks passed, 0 failed, app build 0 warnings",
+    "corpus": "30/30 unchanged",
+    "feature": "New courses authored entirely in StoryNewCourseParts.cs; BlankCourse.template.zip (Storyline 3.20 save) removed",
+    "storyline": "acceptance pending (runs only when Jason is away)",
+    "supersedes": "packaging_follow_up: the embedded BlankCourse.template.zip no longer exists"
+  },
+  "windows_claude_round83_20261205": {
+    "focused_only": true,
+    "focused": "focused: PackageHistoryChecks 168/0, TextAuthoringChecks 44/0, TramaRamo.AuthoringChecks 8/0, TramaRamo.DesktopChecks 24/0, TramaRamo.FlowChecks 18/0, TramaRamo.ImageResourceChecks passed, 0 compiler warnings",
+    "corpus": "30/30 unchanged",
+    "feature": "Preview runs layer timeline-end actions (Hide this layer, conditional jumps); StoryPreviewLayerEnd.cs",
+    "corpus_read": "dice game: 6 layers x (1 hide + 47 conditional jumps) read, 0 unrun",
+    "storyline": "pending: whether time on a jump operand is ignored (runs only when Jason is away)"
+  }
+}

@@ -1,0 +1,58 @@
+=== InitialStateChecks  passed=52 failed=2
+--- One complete mapped state duplicates with fresh local identities and shared resources
+System.IO.InvalidDataException: Duplicate name was not normalized
+   at Program.<<Main>$>g__Require|0_2(Boolean ok, String error) in <tree>\tests\initial-state\Program.cs:line 11
+   at Program.<>c__DisplayClass0_0.<<Main>$>b__21() in <tree>\tests\initial-state\Program.cs:line 114
+   at Program.<>c__DisplayClass0_0.<<Main>$>g__Check|4(String name, Action action) in <tree>\tests\initial-state\Program.cs:line 13
+--- One closed custom state renames without rewriting artwork, identities or sibling states
+System.IO.InvalidDataException: Custom-state rename did not refresh exact state models
+   at Program.<<Main>$>g__Require|0_2(Boolean ok, String error) in <tree>\tests\initial-state\Program.cs:line 11
+   at Program.<>c__DisplayClass0_0.<<Main>$>b__25() in <tree>\tests\initial-state\Program.cs:line 146
+   at Program.<>c__DisplayClass0_0.<<Main>$>g__Check|4(String name, Action action) in <tree>\tests\initial-state\Program.cs:line 13
+=== StoryCanvas.InitialStateChecks  passed=8 failed=2
+--- Stored-state Delete control removes one exact unreferenced block and clears its preview
+System.InvalidOperationException: Sequence contains more than one matching element
+   at System.Linq.ThrowHelper.ThrowMoreThanOneMatchException()
+   at System.Linq.Enumerable.TryGetSingle[TSource](IEnumerable`1 source, Func`2 predicate, Boolean& found)
+   at System.Linq.Enumerable.Single[TSource](IEnumerable`1 source, Func`2 predicate)
+   at InitialStateUIChecks.<>c__DisplayClass2_0.<Main>g__CustomStateful|8() in <tree>\tests\StoryCanvas.InitialStateChecks\Program.cs:line 45
+   at InitialStateUIChecks.<>c__DisplayClass2_0.<Main>b__15() in <tree>\tests\StoryCanvas.InitialStateChecks\Program.cs:line 81
+   at InitialStateUIChecks.Check(String n, Action a) in <tree>\tests\StoryCanvas.InitialStateChecks\Program.cs:line 110
+--- Custom-state Rename control updates the exact name and retains its authoring preview
+System.InvalidOperationException: Sequence contains more than one matching element
+   at System.Linq.ThrowHelper.ThrowMoreThanOneMatchException()
+   at System.Linq.Enumerable.TryGetSingle[TSource](IEnumerable`1 source, Func`2 predicate, Boolean& found)
+   at System.Linq.Enumerable.Single[TSource](IEnumerable`1 source, Func`2 predicate)
+   at InitialStateUIChecks.<>c__DisplayClass2_0.<Main>g__CustomStateful|8() in <tree>\tests\StoryCanvas.InitialStateChecks\Program.cs:line 45
+   at InitialStateUIChecks.<>c__DisplayClass2_0.<Main>b__16() in <tree>\tests\StoryCanvas.InitialStateChecks\Program.cs:line 85
+   at InitialStateUIChecks.Check(String n, Action a) in <tree>\tests\StoryCanvas.InitialStateChecks\Program.cs:line 110
+=== StoryCanvas.NewProjectChecks  passed=36 failed=5
+--- Independent preview runs stored Number equality navigation only after explicit opt-in
+System.InvalidOperationException: Cannot set Owner property to a Window that has not been shown previously.
+   at System.Windows.Window.set_Owner(Window value)
+   at NewProjectUIChecks.<>c__DisplayClass3_0.<Main>b__35() in <tree>\tests\StoryCanvas.NewProjectChecks\Program.cs:line 225
+   at NewProjectUIChecks.Check(String n, Action a) in <tree>\tests\StoryCanvas.NewProjectChecks\Program.cs:line 331
+--- Independent preview runs stored automatic advance only after explicit opt-in
+System.InvalidOperationException: Sequence contains more than one element
+   at System.Linq.ThrowHelper.ThrowMoreThanOneElementException()
+   at System.Linq.Enumerable.Single[TSource](IEnumerable`1 source)
+   at NewProjectUIChecks.<>c__DisplayClass3_0.<Main>b__36() in <tree>\tests\StoryCanvas.NewProjectChecks\Program.cs:line 229
+   at NewProjectUIChecks.Check(String n, Action a) in <tree>\tests\StoryCanvas.NewProjectChecks\Program.cs:line 331
+--- Independent preview routes only explicit accessible mapped object Number actions
+System.InvalidOperationException: Sequence contains more than one element
+   at System.Linq.ThrowHelper.ThrowMoreThanOneElementException()
+   at System.Linq.Enumerable.Single[TSource](IEnumerable`1 source)
+   at NewProjectUIChecks.<>c__DisplayClass3_0.<Main>b__37() in <tree>\tests\StoryCanvas.NewProjectChecks\Program.cs:line 237
+   at NewProjectUIChecks.Check(String n, Action a) in <tree>\tests\StoryCanvas.NewProjectChecks\Program.cs:line 331
+--- Accessible HTML export route writes and independently verifies only fresh explicit local folders
+System.InvalidOperationException: Sequence contains more than one element
+   at System.Linq.ThrowHelper.ThrowMoreThanOneElementException()
+   at System.Linq.Enumerable.Single[TSource](IEnumerable`1 source)
+   at NewProjectUIChecks.<>c__DisplayClass3_0.<Main>b__38() in <tree>\tests\StoryCanvas.NewProjectChecks\Program.cs:line 251
+   at NewProjectUIChecks.Check(String n, Action a) in <tree>\tests\StoryCanvas.NewProjectChecks\Program.cs:line 331
+--- Independent preview opt-in dispatches only the closed relative subset and surfaces rejection
+System.InvalidOperationException: Sequence contains more than one element
+   at System.Linq.ThrowHelper.ThrowMoreThanOneElementException()
+   at System.Linq.Enumerable.Single[TSource](IEnumerable`1 source)
+   at NewProjectUIChecks.<>c__DisplayClass3_0.<Main>b__39() in <tree>\tests\StoryCanvas.NewProjectChecks\Program.cs:line 264
+   at NewProjectUIChecks.Check(String n, Action a) in <tree>\tests\StoryCanvas.NewProjectChecks\Program.cs:line 331

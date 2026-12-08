@@ -1,0 +1,103 @@
+{
+  "timestamp_utc": "2026-11-25T16:19:25.126907+00:00",
+  "scope": "Independent Pillow fixture checks only; Core preflight, WPF pixel normalization and package authoring are not executed. Negative fixtures retain expected refusal labels only.",
+  "input_vector_file_sha256": "4E456AC4CC04DDB0801FFE7D081B7C65348817444297EABA10AF1AD92D0463E2",
+  "vectors": 43,
+  "positive_decodes": [
+    {
+      "name": "minimal-gray-8x8",
+      "width": 8,
+      "height": 8,
+      "mode": "L",
+      "sha256": "FD2C176146EE2CDA21C03380770ED0AD0E74AFB66B9400A124E59A7503D3571B",
+      "preflight_only": false
+    },
+    {
+      "name": "pillow-L-9x17-sampling0",
+      "width": 9,
+      "height": 17,
+      "mode": "L",
+      "sha256": "5A4E75648D7200E037C5B77CB2DA4A3C95173E21BB07AC96A674504176012CB5",
+      "preflight_only": false
+    },
+    {
+      "name": "pillow-RGB-17x9-sampling0",
+      "width": 17,
+      "height": 9,
+      "mode": "RGB",
+      "sha256": "2B84066135E59E70F523F19620DD71647FED7EE28A1C1257BA1A38357BF2539E",
+      "preflight_only": false
+    },
+    {
+      "name": "pillow-RGB-17x9-sampling1",
+      "width": 17,
+      "height": 9,
+      "mode": "RGB",
+      "sha256": "69257EB707111CE0341299EFD9B187C972BF97B9D3256C7766A5351B58832257",
+      "preflight_only": false
+    },
+    {
+      "name": "pillow-RGB-17x9-sampling2",
+      "width": 17,
+      "height": 9,
+      "mode": "RGB",
+      "sha256": "7ECF570FB70737BF806A06DAEC4304DF4EDDF56E17BB0812327E7F4A92A7F02D",
+      "preflight_only": false
+    },
+    {
+      "name": "opaque-comment-normalized",
+      "width": 8,
+      "height": 8,
+      "mode": "L",
+      "sha256": "5CBFC5449588053BAAB4746CE6C752333A3137B04CBEC58F794FE4FB05CDF3F3",
+      "preflight_only": false
+    },
+    {
+      "name": "dc-predictor-at-bound",
+      "width": 16,
+      "height": 8,
+      "mode": "L",
+      "sha256": "991C75FB160437FE38094874ECA3C043280E0236ADC9DD716BEA04D7CC0969E8",
+      "preflight_only": true
+    },
+    {
+      "name": "bounded-opaque-comment",
+      "width": 8,
+      "height": 8,
+      "mode": "L",
+      "sha256": "64BB33A2F6668102B37092F6F5BC9CC1F7D7FFDD1C485BD407BB78CC7CA828A2",
+      "preflight_only": false
+    },
+    {
+      "name": "exact-header-segment-bound",
+      "width": 8,
+      "height": 8,
+      "mode": "L",
+      "sha256": "BAB1784381EF4FA55793D37B3236CA1EB632E3D73F525C8688807ED075E5891D",
+      "preflight_only": false
+    }
+  ],
+  "negative_expected_refusals": 34,
+  "retained_template_decodes": [
+    {
+      "part": "docProps/thumbnail.jpg",
+      "width": 720,
+      "height": 540,
+      "sha256": "00BC63A225B63FDEE3D101C7D9B17E36532FA896DA1B6F8C2AC0F2463EF6C89D",
+      "bytes": 6747
+    },
+    {
+      "part": "story/media/R5yCcQegbvAP.jpg",
+      "width": 300,
+      "height": 225,
+      "sha256": "6D640B681C29BF824756CA6B2D97BC4B6C5C3A9B8CCF9428168BF72EAC615310",
+      "bytes": 1767
+    }
+  ],
+  "encoded_output_bound": {
+    "jpeg_bytes": 293832,
+    "pillow_png_bytes": 3542188,
+    "jpeg_sha256": "39AECE63EE22393C03B10E3E754A5C79D67D9BA0AAF044E4E86284BEC29B9906",
+    "windows_encoder_verified": false
+  }
+}

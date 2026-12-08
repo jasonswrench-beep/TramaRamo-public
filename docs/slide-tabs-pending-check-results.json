@@ -1,0 +1,54 @@
+{
+  "timestamp_utc": "2026-11-23T12:31:09.5349972+00:00",
+  "app_sha256": "EFDC336228034284370F8904EB4306CDD5E5D30D9D8D3437FC1EB382F70065AE",
+  "core_sha256": "05AADFABAF18FEF5BB2F9A12FB2BD77D2E144224D077E401BD595E6CBAAE9978",
+  "passed": 11,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "Story View opening keeps independent tabs and does not create project history",
+      "passed": true
+    },
+    {
+      "name": "Scene-strip navigation replaces active tab and selecting an existing tab does not duplicate it",
+      "passed": true
+    },
+    {
+      "name": "Tab activation restores owned layer and selected object after model refresh",
+      "passed": true
+    },
+    {
+      "name": "Closing inactive and final tabs preserves applied edits and one-step history",
+      "passed": true
+    },
+    {
+      "name": "Close Other Tabs keeps the requested tab and focuses it when the old active tab closes",
+      "passed": true
+    },
+    {
+      "name": "Unapplied draft Cancel prevents tab activation and closing without losing input",
+      "passed": true
+    },
+    {
+      "name": "Draft Apply on closing commits exactly once while draft Discard does not change source",
+      "passed": true
+    },
+    {
+      "name": "Busy and active pointer guards block navigation and close, with accessible controls",
+      "passed": true
+    },
+    {
+      "name": "Source rename and Undo refresh open labels without adding duplicate tabs",
+      "passed": true
+    },
+    {
+      "name": "Project replacement clears open tabs even when part paths and source IDs match",
+      "passed": true
+    },
+    {
+      "name": "Routed tab buttons select and close the intended source; minimum window layout renders",
+      "passed": true
+    }
+  ],
+  "approach": "Actual WPF slide-tab buttons, queued navigation, view restoration, draft Apply/Discard/Cancel, close/close-others, source/history/save independence, accessible names and minimum-window client render. OS pointer/key injection and native Storyline acceptance are separate gates."
+}

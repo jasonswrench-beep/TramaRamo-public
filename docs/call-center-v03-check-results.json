@@ -1,0 +1,64 @@
+{
+  "timestamp_utc": "2026-11-21T21:45:06.7996307+00:00",
+  "inputs": 1,
+  "passed": 1,
+  "unsupported_rejected": 0,
+  "edited_projects": 1,
+  "geometry_and_rename_roundtrip": true,
+  "failures": 0,
+  "suite_errors": [],
+  "native_storyline_reopen": "not verified by this harness; an independent native-app gate is required",
+  "run_directory": "{chatgpt-workspace}\\{project}\\StoryCanvas\\check-results\\call-center-v03\\run-365cb56f0bcf41f8977caea6769bf23a",
+  "cases": [
+    {
+      "File": "{chatgpt-workspace}\\{project}\\work\\storycanvas-v03\\call-center-source.story",
+      "Status": "passed",
+      "Version": "3.83.31444.0",
+      "Slides": 46,
+      "EntryCount": 275,
+      "OriginalSha256": "A6E32AA862A3DA1522C8963BE2C8AD408623BE62B63B677BFE746264BD908909",
+      "EditedPart": "story/slides/slide.xml",
+      "SourceUnchanged": true,
+      "Checks": [
+        "Open and byte-identical no-change SaveCopy",
+        "Source overwrite refused",
+        "Text edit, escaping, reopening, and unrelated decoded/raw ZIP preservation",
+        "Undo restores original bytes; redo reproduces edited content",
+        "Slide rename and object geometry survive a separate round trip"
+      ],
+      "Error": null
+    }
+  ],
+  "malformed": [
+    {
+      "kind": "not-zip",
+      "status": "passed"
+    },
+    {
+      "kind": "missing-story",
+      "status": "passed"
+    },
+    {
+      "kind": "malformed-xml",
+      "status": "passed"
+    },
+    {
+      "kind": "duplicate-part",
+      "status": "passed"
+    },
+    {
+      "kind": "unsafe-path",
+      "status": "passed"
+    },
+    {
+      "kind": "dtd",
+      "status": "passed"
+    }
+  ],
+  "regressions": [
+    {
+      "kind": "cp437-plain-label-incomplete-bounds",
+      "status": "passed"
+    }
+  ]
+}

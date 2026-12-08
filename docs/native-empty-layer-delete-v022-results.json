@@ -1,0 +1,89 @@
+{
+  "timestamp_utc": "2026-11-23T05:09:19.794164+00:00",
+  "core_sha256": "41E1EEDB2C73DEAF3FA8DD0C9EDCB73440164C3C4C8BF8122A3AB2305C9455A1",
+  "authored_sha256": "B5E788058DBDA63D0759FB56AF050922868F06ED1D6321DFCB02CA4AE034D936",
+  "native_copy_sha256": "EEC78B435634F739118A411C15AF94944AC3454DF00654E7D6895B9F25CB0EF0",
+  "passed": true,
+  "native_version": "Articulate Storyline 360 x64 3.130.39111.0",
+  "observed_ui": [
+    "Generated course after deletion opened; Summary, Updated details, Base remained; Practice was absent",
+    "Updated details displayed its text and hid base content",
+    "Layer timeline displayed 00:08.50",
+    "Saved separately, closed, reopened, and selected Updated details again",
+    "Reopened course retained Summary/Updated details/Base, absent Practice and the selected layer text, hidden base and00:08.50"
+  ],
+  "inventory_equal": true,
+  "inventory": [
+    {
+      "part": "story/slides/slide.xml",
+      "id": "722d052b-8973-40a6-9058-d3cde12d5b4d",
+      "name": "Updated details",
+      "settings": {
+        "layoutG": "eba1aaff-dc15-4380-a6e2-073f7f994c2e",
+        "hideAllInheritable": "true",
+        "stop": "false",
+        "hideEnd": "true",
+        "pause": "true",
+        "modal": "true",
+        "seek": "auto",
+        "resetMode": "auto",
+        "presentAs": "Layer"
+      },
+      "timeline": {
+        "g": "f32951d0-7470-4692-ad6b-2917a1aecc7b",
+        "verG": "1eb04c8a-a5bc-487c-8bf6-44e21297dd54",
+        "min": "8500",
+        "visible": "true",
+        "hideAll": "true"
+      },
+      "objects": [
+        {
+          "id": "a129c2bd-ef05-44df-b8de-6ac8dd92d790",
+          "text": "Content on the new Details layer",
+          "bounds": {
+            "l": "100",
+            "t": "180",
+            "r": "1100",
+            "b": "280"
+          },
+          "timing": {
+            "start": "0",
+            "dur": "8500",
+            "untilEnd": "true"
+          }
+        }
+      ],
+      "base_text": [
+        "Base slide content"
+      ]
+    }
+  ],
+  "deleted_layer_absent": true,
+  "deleted_layer_id": "3f5bffb2-d6af-4a3e-bc3f-9c32c6ba26e4",
+  "source_layer_order": [
+    [
+      "722d052b-8973-40a6-9058-d3cde12d5b4d",
+      "Updated details"
+    ],
+    [
+      "1d8b2b0f-b0d4-4c1c-b704-0bf82394b60f",
+      "Summary"
+    ]
+  ],
+  "native_layer_order": [
+    [
+      "722d052b-8973-40a6-9058-d3cde12d5b4d",
+      "Updated details"
+    ],
+    [
+      "1d8b2b0f-b0d4-4c1c-b704-0bf82394b60f",
+      "Summary"
+    ]
+  ],
+  "observed_native_top_to_bottom": [
+    "Summary",
+    "Updated details",
+    "Base slide"
+  ],
+  "limits": "One generated empty-layer deletion workflow. Native adds caches/defaults and rewrites rich font units. No exact font-size, general rendering, playback, triggers, assessment or publishing equivalence."
+}

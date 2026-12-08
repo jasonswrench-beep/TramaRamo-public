@@ -1,0 +1,9 @@
+# Manual recovery-selection dialog and route — UNTESTED SOURCE
+
+The toolbar and welcome-screen **Recovery…** commands are the only entry points. Activation reads the app-owned `LocalApplicationData/StoryCanvas/Recovery` root, passes that explicit scan to the current selection-session controller and shows no dialog when there are no valid candidates. Nothing scans during application startup, project open, idle time or background work.
+
+The accessible dialog starts with no selection. Each newest-first row shows capture UTC, source filename and current Matching/Changed/Missing state. Selecting one row announces a visible source-state warning and exposes the full original path/size/SHA-256 plus recovery directory/package size/SHA-256. The action remains disabled until one row is selected. Invalid catalog entries are counted but cannot be selected.
+
+After explicit acceptance, a Save dialog requests a new `.story` filename. The existing controller and attested restore plan/writer enforce current evidence, destination freshness and atomic no-overwrite copy. Success reports the exact output path but deliberately does not open it or replace/change the current editor project. Cancel, missing roots, rejected evidence and write failures retain the current workspace, original source and recovery pair.
+
+The route never prompts at startup, auto-selects, auto-restores, auto-opens, overwrites, deletes, moves, expires or applies retention cleanup. The routed WPF source fixture injects one disposable recovery and verifies accessible no-selection state, full evidence/warning display, explicit destination, exact independently reopenable bytes, unchanged active project/source/recovery evidence and no automatic open. C# compilation, actual keyboard/screen-reader inspection, minimum-width layout and Windows filesystem behavior remain pending.

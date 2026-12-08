@@ -1,0 +1,439 @@
+﻿{
+  "timestamp_utc": "2026-11-23T12:36:11.0895967+00:00",
+  "core_sha256": "05AADFABAF18FEF5BB2F9A12FB2BD77D2E144224D077E401BD595E6CBAAE9978",
+  "passed": 42,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "Top-level and nested group ownership map to complete visible and hidden leaf identities",
+      "passed": true
+    },
+    {
+      "name": "One movement translates every group/member bound once while preserving local state artwork",
+      "passed": true
+    },
+    {
+      "name": "Absolute group position resolves stale models and mixed selections remain one transaction",
+      "passed": true
+    },
+    {
+      "name": "Primitive shapes and feedback/input controls retain their local payload while translating",
+      "passed": true
+    },
+    {
+      "name": "Geometry edits set explicit native ownership flags without losing other bits or state-local data",
+      "passed": true
+    },
+    {
+      "name": "Incomplete, foreign, duplicate, cross-layer and out-of-range groups cannot partly mutate",
+      "passed": true
+    },
+    {
+      "name": "Ambiguous references, missing/repeated children and cycles remain read-only",
+      "passed": true
+    },
+    {
+      "name": "Unmapped transforms, embedded/composite children and unsupported coordinates are preserved",
+      "passed": true
+    },
+    {
+      "name": "No-op movement and failed transactions retain clean history and prior redo",
+      "passed": true
+    },
+    {
+      "name": "Layer groups move without touching base-group geometry or unknown ZIP content",
+      "passed": true
+    },
+    {
+      "name": "Corpus groups: call-center-source.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus groups: e-learning-battleship-game.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus groups: GetTheBananas-JeanetteBrooks.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus groups: multiplechoice - SL2 Backup.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus groups: multiplechoice.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus groups: multiple_dots.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus groups: PirateWars-Saglam.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus groups: RandomDiceGameDownload-DianaMyers.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus groups: scoreboard-results-template.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus groups: shootout - SL2 Backup.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus groups: shootout.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus groups: SL360-JEOPARDY.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus groups: Module 1 - CA.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus groups: Sample Quiz Module 1.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus groups: Module 2 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus groups: Sample Quiz Module 2.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus groups: Module 3 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus groups: Sample Quiz Module 3.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus groups: Module 4 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus groups: Sample Quiz Module 4.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus groups: Module 5 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus groups: Sample Quiz Module 5.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus groups: Module 6 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus groups: Sample Quiz Module 6.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus groups: Module 7 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus groups: Sample Quiz Module 7.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus groups: Module 8 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus groups: Sample Quiz Module 8.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus groups: Coronavirus Presentation - backup.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus groups: T\u0026D Skill Assessment - SL2 Backup.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus groups: T\u0026D Skill Assessment.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus groups: Understanding the 7th Edition of APA Style.story",
+      "passed": true
+    }
+  ],
+  "corpus": [
+    {
+      "file": "{chatgpt-workspace}\\{project}\\work\\storycanvas-v03\\call-center-source.story",
+      "root_groups": 20,
+      "movable_groups": 20,
+      "moved": 3,
+      "unsupported": {},
+      "source_sha256": "A6E32AA862A3DA1522C8963BE2C8AD408623BE62B63B677BFE746264BD908909"
+    },
+    {
+      "file": "{cmm125-2017}\\Graphics\\Games\\e-learning-battleship-game.story",
+      "root_groups": 10,
+      "movable_groups": 9,
+      "moved": 3,
+      "unsupported": {
+        "Mirrored, rotated, stateful or embedded group transforms are not mapped yet.": 1
+      },
+      "source_sha256": "7327B6A5D6C46F3E085070A5482DD2849E50AF4337F4101A21F1565201268746"
+    },
+    {
+      "file": "{cmm125-2017}\\Graphics\\Games\\GetBananas-JeanetteBrooks\\GetTheBananas-JeanetteBrooks.story",
+      "root_groups": 0,
+      "movable_groups": 0,
+      "moved": 0,
+      "unsupported": {},
+      "source_sha256": "AB9346B4E16C70938806AA261E6EE17FDA4EE9CF5E126014E378252BC68C0562"
+    },
+    {
+      "file": "{cmm125-2017}\\Graphics\\Games\\multiplechoice - SL2 Backup.story",
+      "root_groups": 16,
+      "movable_groups": 16,
+      "moved": 3,
+      "unsupported": {},
+      "source_sha256": "EA734C525EC0E08B41CE4C7C30A3757F5032105516437D39BC5A0ED1FFE1FC4F"
+    },
+    {
+      "file": "{cmm125-2017}\\Graphics\\Games\\multiplechoice.story",
+      "root_groups": 16,
+      "movable_groups": 16,
+      "moved": 3,
+      "unsupported": {},
+      "source_sha256": "02BA60FFD7FCC2AC0435B0C2C62BB9EE2501D81854A95B2CE62568F42BD35E43"
+    },
+    {
+      "file": "{cmm125-2017}\\Graphics\\Games\\multiple_dots.story",
+      "root_groups": 0,
+      "movable_groups": 0,
+      "moved": 0,
+      "unsupported": {},
+      "source_sha256": "A69A24884C4B8C9A1D5C2288D3ACF4FBCEB65C86E2BFFC1C7D5DD955654BCEA9"
+    },
+    {
+      "file": "{cmm125-2017}\\Graphics\\Games\\PirateWars-Saglam.story",
+      "root_groups": 0,
+      "movable_groups": 0,
+      "moved": 0,
+      "unsupported": {},
+      "source_sha256": "0008747C5F49467EFDEBCFB5BC53C6A7F43CF3CFE5A702097CAC98CB04D1B9C9"
+    },
+    {
+      "file": "{cmm125-2017}\\Graphics\\Games\\RandomDiceGameDownload-DianaMyers.story",
+      "root_groups": 0,
+      "movable_groups": 0,
+      "moved": 0,
+      "unsupported": {},
+      "source_sha256": "5CD216D5CA39DC4614CFA272EBDAB91B0357A76262CA924E30C7792656C137A6"
+    },
+    {
+      "file": "{cmm125-2017}\\Graphics\\Games\\scoreboard-results-template.story",
+      "root_groups": 1,
+      "movable_groups": 1,
+      "moved": 1,
+      "unsupported": {},
+      "source_sha256": "AC14E8F0262FC74AE1CF3F803611AFFF51ADA91DF4E0D21D51B4969B2BDEC129"
+    },
+    {
+      "file": "{cmm125-2017}\\Graphics\\Games\\shootout - SL2 Backup.story",
+      "root_groups": 10,
+      "movable_groups": 10,
+      "moved": 3,
+      "unsupported": {},
+      "source_sha256": "1E9EA8E01D291A95DE4FE3967AA9FCBF12E958AC271D3ED1300BD49BBD9A68F6"
+    },
+    {
+      "file": "{cmm125-2017}\\Graphics\\Games\\shootout.story",
+      "root_groups": 10,
+      "movable_groups": 10,
+      "moved": 3,
+      "unsupported": {},
+      "source_sha256": "B7E5543DCA1DA460A7D3F6989A846E57B25F4C52ABA377B59FC30E88C4218BF6"
+    },
+    {
+      "file": "{cmm125-2017}\\Graphics\\Games\\SL360-JEOPARDY.story",
+      "root_groups": 0,
+      "movable_groups": 0,
+      "moved": 0,
+      "unsupported": {},
+      "source_sha256": "EAB786CD861815FCDBFCA87A61B888C964FEC23C7322799441BDB8BD662B7880"
+    },
+    {
+      "file": "{cmm125-2017}\\M1\\Module 1 - CA.story",
+      "root_groups": 0,
+      "movable_groups": 0,
+      "moved": 0,
+      "unsupported": {},
+      "source_sha256": "72F3876B3A1E899A1EB8BE5A3C59091A54BB0D0C192E9279EC4F5CFF6AAF95E2"
+    },
+    {
+      "file": "{cmm125-2017}\\M1\\Sample Quiz Module 1.story",
+      "root_groups": 30,
+      "movable_groups": 6,
+      "moved": 3,
+      "unsupported": {
+        "The group needs unique explicit child references.": 24
+      },
+      "source_sha256": "778804E586D4A6EB7EE94987D96BC92B2DA819688F42419E6B5C241AB5CB1AFB"
+    },
+    {
+      "file": "{cmm125-2017}\\M2\\Module 2 Storyline.story",
+      "root_groups": 0,
+      "movable_groups": 0,
+      "moved": 0,
+      "unsupported": {},
+      "source_sha256": "4FF165AAB66B75DB010D2C49D81D3A3ADAD2E0FB32782FD86508D5809C3D9FB7"
+    },
+    {
+      "file": "{cmm125-2017}\\M2\\Sample Quiz Module 2.story",
+      "root_groups": 0,
+      "movable_groups": 0,
+      "moved": 0,
+      "unsupported": {},
+      "source_sha256": "57B35D96F81D7ED8CEA816A8F521474398100E8DA90FAB9DEE6F1CBED5620631"
+    },
+    {
+      "file": "{cmm125-2017}\\M3\\Module 3 Storyline.story",
+      "root_groups": 0,
+      "movable_groups": 0,
+      "moved": 0,
+      "unsupported": {},
+      "source_sha256": "9E808AA47198D49ACF13EF9192BCC8A2D237ED7AC9C2DD4CE3E33745064AEB21"
+    },
+    {
+      "file": "{cmm125-2017}\\M3\\Sample Quiz Module 3.story",
+      "root_groups": 10,
+      "movable_groups": 10,
+      "moved": 3,
+      "unsupported": {},
+      "source_sha256": "6BAA542B52E5962C4002982907B81A736B9D2A0A012E85161109653160AB3AD4"
+    },
+    {
+      "file": "{cmm125-2017}\\M4\\Module 4 Storyline.story",
+      "root_groups": 0,
+      "movable_groups": 0,
+      "moved": 0,
+      "unsupported": {},
+      "source_sha256": "E403FF2DF4540F2AA751BCF762E84A0BC365DEF2A20EB26CB1B553871915D4F8"
+    },
+    {
+      "file": "{cmm125-2017}\\M4\\Sample Quiz Module 4.story",
+      "root_groups": 0,
+      "movable_groups": 0,
+      "moved": 0,
+      "unsupported": {},
+      "source_sha256": "3442402736003A1AF6418BF5C9CE7E8F4C00002CEC8EF754FB7BAC0F1F7BF8D1"
+    },
+    {
+      "file": "{cmm125-2017}\\M5\\Module 5 Storyline.story",
+      "root_groups": 0,
+      "movable_groups": 0,
+      "moved": 0,
+      "unsupported": {},
+      "source_sha256": "DD2E974279F7A51F731E2ADEF67DCA9A0B2C32D3BBEB450F9BEAFC4509127501"
+    },
+    {
+      "file": "{cmm125-2017}\\M5\\Sample Quiz Module 5.story",
+      "root_groups": 0,
+      "movable_groups": 0,
+      "moved": 0,
+      "unsupported": {},
+      "source_sha256": "45E66FA9EA77D051E786AA5B5ADC42992A70D4690CD2811D167F1B60BE97AB54"
+    },
+    {
+      "file": "{cmm125-2017}\\M6\\Module 6 Storyline.story",
+      "root_groups": 0,
+      "movable_groups": 0,
+      "moved": 0,
+      "unsupported": {},
+      "source_sha256": "69384BED30958E704BD714B21EBCFBC7B9D02FB6A1404A51BB57C721F26FC7B6"
+    },
+    {
+      "file": "{cmm125-2017}\\M6\\Sample Quiz Module 6.story",
+      "root_groups": 31,
+      "movable_groups": 31,
+      "moved": 3,
+      "unsupported": {},
+      "source_sha256": "E9CEA9B0C0077E74428D6CD74A17855C8CDC2318F657CCC63EB9441A1BA88FC4"
+    },
+    {
+      "file": "{cmm125-2017}\\M7\\Module 7 Storyline.story",
+      "root_groups": 0,
+      "movable_groups": 0,
+      "moved": 0,
+      "unsupported": {},
+      "source_sha256": "EB39E255B8830FD241B7BEDCC7F34BCA6D1F401D2CCB106E1BD267E8F1796986"
+    },
+    {
+      "file": "{cmm125-2017}\\M7\\Sample Quiz Module 7.story",
+      "root_groups": 16,
+      "movable_groups": 16,
+      "moved": 3,
+      "unsupported": {},
+      "source_sha256": "E7103A68E70B1E38E2156646B3B31614E07BFB5502F1022E3810858119DB3307"
+    },
+    {
+      "file": "{cmm125-2017}\\M8\\Module 8 Storyline.story",
+      "root_groups": 0,
+      "movable_groups": 0,
+      "moved": 0,
+      "unsupported": {},
+      "source_sha256": "30475EC34920E172DA7A5DAD012DE573A908A95F7FA11DE565624446FDC9C32A"
+    },
+    {
+      "file": "{cmm125-2017}\\M8\\Sample Quiz Module 8.story",
+      "root_groups": 0,
+      "movable_groups": 0,
+      "moved": 0,
+      "unsupported": {},
+      "source_sha256": "A32EDC14E2DF582DCC34D6264DDE13B2F22F38EA2E14B8E959BD1BE0D3631574"
+    },
+    {
+      "file": "{articulate-projects}\\Coronavirus Presentation - backup.story",
+      "root_groups": 0,
+      "movable_groups": 0,
+      "moved": 0,
+      "unsupported": {},
+      "source_sha256": "BB58D94D9972ADED8DD0304DC43E473440EE13BE45184312ACB3AC69E7F6B1B2"
+    },
+    {
+      "file": "{articulate-projects}\\T\u0026D Skill Assessment - SL2 Backup.story",
+      "root_groups": 0,
+      "movable_groups": 0,
+      "moved": 0,
+      "unsupported": {},
+      "source_sha256": "262D9A87911E7DDCF647A3FC6DC977283BAAA48666E354FF7648C3A70C23A8A2"
+    },
+    {
+      "file": "{articulate-projects}\\T\u0026D Skill Assessment.story",
+      "root_groups": 0,
+      "movable_groups": 0,
+      "moved": 0,
+      "unsupported": {},
+      "source_sha256": "72808ADF04EAC08CC7EF953767C58D18873B6BCA5600A9EE23E3F73FA80CA477"
+    },
+    {
+      "file": "{articulate-projects}\\Understanding the 7th Edition of APA Style.story",
+      "root_groups": 6,
+      "movable_groups": 6,
+      "moved": 3,
+      "unsupported": {},
+      "source_sha256": "55128FD344665915753FF38BB23CFE9BAD19DF4DD4562AD0184549BB6D75DDAC"
+    }
+  ],
+  "limitations": "Existing top-level source groups with unique matching child/parent references and supported slide-coordinate bounds only. Translation preserves local state artwork; group resize, grouping/ungrouping, native acceptance and OS input remain separate work."
+}

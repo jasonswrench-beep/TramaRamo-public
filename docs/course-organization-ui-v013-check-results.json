@@ -1,0 +1,42 @@
+{
+  "timestamp_utc": "2026-11-23T12:33:38.283681+00:00",
+  "app_sha256": "EFDC336228034284370F8904EB4306CDD5E5D30D9D8D3437FC1EB382F70065AE",
+  "core_sha256": "05AADFABAF18FEF5BB2F9A12FB2BD77D2E144224D077E401BD595E6CBAAE9978",
+  "passed": 8,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "Actual toolbar action respects project, busy and active-drag guards",
+      "passed": true
+    },
+    {
+      "name": "Routed rename refreshes editor navigation and supports editor Undo/Redo",
+      "passed": true
+    },
+    {
+      "name": "Invalid scene-name drafts remain visible and can be corrected once",
+      "passed": true
+    },
+    {
+      "name": "Scene and slide order controls retain selection and change source order",
+      "passed": true
+    },
+    {
+      "name": "Starting scene and cross-scene movement use actual dialog commands",
+      "passed": true
+    },
+    {
+      "name": "New-scene command refreshes counts and selects the moved source slide",
+      "passed": true
+    },
+    {
+      "name": "Empty-scene deletion and close-without-change preserve source history",
+      "passed": true
+    },
+    {
+      "name": "Dialog fields expose accessible names and full layout at minimum width",
+      "passed": true
+    }
+  ],
+  "approach": "Actual routed WPF toolbar/dialog commands, navigation/count refresh, selection/history/save/reopen, accessible field names and arranged-client renders. OS pointer/key injection and native Storyline acceptance are separate gates."
+}

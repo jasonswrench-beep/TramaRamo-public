@@ -1,0 +1,11 @@
+# Independent-layer revisit/seek source-evidence contract (isolated 0.24 source, untested)
+
+`GetLayerRevisitSeekEvidence()` returns a detached record only for one uniquely owned current independent `sldLayer`/`feedBackLayer` under one direct same-namespace `sldLayerLst`. The layer must have exactly one direct unqualified `resetMode` attribute and exactly one direct unqualified `seek` attribute. Each token uses the same closed 1–32-character ASCII letter/digit/underscore/hyphen grammar as slide revisit evidence.
+
+The record retains slide part/identity, layer identity/name and both exact case-sensitive tokens. It deliberately does not assign a user-facing revisit or seeking semantic. Observed `auto` remains a source token rather than being labeled Automatically Decide, Resume, Reset, Allow Seeking, Inherit or any other native choice without exact comparison evidence. The existing Layer Properties dialog now receives the detached record after reacquiring the current layer and displays both tokens through accessible explicitly uninterpreted read-only text; unsupported source shows an unavailable boundary message.
+
+Missing either token, empty/whitespace-bearing tokens, qualified/duplicate-local attributes, ambiguous layer/list ownership, foreign/stale slides and base-slide selection return no evidence. Reading the record changes no layer model, project/package bytes, stored source or Undo/Redo history.
+
+This increment does not edit layer properties, execute reset/resume/seeking, affect base-timeline pause, hide/show timing, layer states, navigation or publication. Guide printed 152–154/PDF 170–172 separates layer seeking and revisit settings from the already-mapped visibility/interaction fields. Retained native default-layer evidence contains `resetMode=auto` and `seek=auto`, but does not prove the full token-to-choice mapping.
+
+Focused PackageHistory source covers exact dual-token ownership, missing/invalid/qualified/duplicate/foreign rejection and package/history purity. Focused LayerCreation WPF source covers accessible dialog evidence while leaving edits limited to the prior mapped fields. Windows compilation, retained-corpus token inventory, actual dialog inspection and disposable native choice/source comparison remain pending.

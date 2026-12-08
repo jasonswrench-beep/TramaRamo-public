@@ -1,0 +1,81 @@
+﻿{
+  "timestamp_utc": "2026-11-23T03:17:10.5452778+00:00",
+  "core_sha256": "30F75E6614C2B445954B0A1654FA9C830798DF7628571568A6539E044D9A200D",
+  "passed": 18,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "Four dependency-free factories cross sessions, preserve explicit content and save/reopen",
+      "passed": true
+    },
+    {
+      "name": "Mixed portable batches remap six owned GUIDs, numeric IDs and case-insensitive names",
+      "passed": true
+    },
+    {
+      "name": "A captured snapshot pastes after source file removal or reopening",
+      "passed": true
+    },
+    {
+      "name": "Destination layer and UTF-16 source encoding survive portable insertion",
+      "passed": true
+    },
+    {
+      "name": "Unknown/global/embedded dependencies cannot be silently dropped by portable conversion",
+      "passed": true
+    },
+    {
+      "name": "Theme/URI/custom font data and altered appearance reject instead of using target defaults",
+      "passed": true
+    },
+    {
+      "name": "Foreign cut retains source independence and cannot create a partial target batch",
+      "passed": true
+    },
+    {
+      "name": "Invalid geometry, foreign targets and outer rollback retain target Redo",
+      "passed": true
+    },
+    {
+      "name": "Decorative empty shapes retain accessibility choice without importing course parts",
+      "passed": true
+    },
+    {
+      "name": "Payload remains bounded and stale/forged resource bindings cannot turn into portable content",
+      "passed": true
+    },
+    {
+      "name": "Actual styled runs retain fonts, decorations, alpha colors and source snapshots across projects",
+      "passed": true
+    },
+    {
+      "name": "Whole-object editing can produce portable mixed-style spans without flattening them",
+      "passed": true
+    },
+    {
+      "name": "Unicode, empty paragraphs, CRLF plain mirrors and explicit alignment remain portable",
+      "passed": true
+    },
+    {
+      "name": "Known optional defaults become explicit on the recipient without rewriting source",
+      "passed": true
+    },
+    {
+      "name": "Every rich-text run rejects unknown dependencies and invalid styles, including later spans",
+      "passed": true
+    },
+    {
+      "name": "Mismatched rich mirrors or plain text preserve target Redo and source bytes",
+      "passed": true
+    },
+    {
+      "name": "Aggregate embedded rich-text records have their own limit inside the payload byte cap",
+      "passed": true
+    },
+    {
+      "name": "Immutable formatted snapshots retain old styles after donor and recipient edits",
+      "passed": true
+    }
+  ],
+  "limitations": "Closed canonical factory objects only. No media/font registry import, native OS clipboard or native acceptance claim."
+}

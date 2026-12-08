@@ -1,0 +1,31 @@
+# Stored course title and author editing
+
+Status: `[~]` isolated source; C# compilation and Windows/native checks queued. The exact checkpoint-264 archive was verified before this continuation; Windows build/test outputs and original courses were not accessed or modified.
+
+## Ownership and edit
+
+The blank-course factory already writes the mapped stored title and paired author fields. This action admits one exact root OPC core-properties relationship with a unique ID, no external mode or unknown relationship attributes/content, and one canonical case-unique existing `.psmdcp` part under `package/services/metadata/core-properties/`. It requires the effective exact standard core-properties content type, declared by one matching Override or one matching Default.
+
+The target must have the standard core-properties root and one direct attribute-free plain `dc:title` and `dc:creator`. CDATA, comments, rich content, same-local-name foreign fields and duplicate or missing fields reject. Story XML must have one direct `propLst` with one plain `prop id="18"` whose value equals the metadata creator. Another internal root relationship resolving to the same target rejects, including relative/encoded aliases; content-type aliases are resolved before requiring the exact canonical declaration. This is a closed editing contract, not a claim that other native forms are invalid.
+
+`GetProjectMetadata` returns detached values and the resolved part name. `CanEditProjectMetadata` fails closed. `UpdateProjectMetadata` uses the creation form's input rules: trimmed required title and optional author, up to 255 characters each with XML/control-character validation. It patches only title and creator text and, when needed, the paired author property. Self-closing fields expand through the existing lexical primitive. Both replacements commit in one package-history transaction; no-op input preserves Undo/Redo. Unknown parts, sibling elements, XML lexical forms, timestamps, identifier, revision, last-modifier and the original file retain their existing values/bytes. Clearing author clears both owned fields.
+
+Metadata editing additionally bounds raw input at 1,024 UTF-16 characters per field before trimming. The existing and resulting core-properties part must each be at most 256 KiB; a growing edit that would cross the bound rejects before either owned part changes. Root relationships are capped at 256 KiB and content-type control XML at 4 MiB before this capability loads them. Oversized parts remain preserved and usable by other supported workflows. Capability results reuse the existing model-version cache and invalidate with package edits/Undo/Redo; applying always resolves the current ownership contract again.
+
+Stored package title is distinct from the filename-derived `StoryProject.Title`, publishing title and player title. The editor explicitly labels that boundary. No publish, upload or original-file write is performed.
+
+## Editor
+
+**Course metadata…** is enabled only for the mapped contract and an idle editor. Title and author controls have accessible names/help, keyboard labels, an initial title focus, a default Apply command, Cancel/Escape and polite named validation. Cancelling does not resolve another pending editor draft. Applying validates values, resolves pending drafts, rejects a changed project or stale metadata, performs the transaction, refreshes selection and uses existing Save Copy/Undo routes.
+
+## Evidence and pending validation
+
+Twelve metadata Core cases are authored in `tests/project-creation/Program.cs`: paired edit/save/reopen/one-step exact Undo; title-only/no-op Redo; clearing and unknown-lexeme retention; self-closing Unicode fields/exact content-type Override; UTF-16 LE/BE and alternate namespace prefixes; invalid-input history retention; missing/duplicate/rich/foreign/mismatched fields; external/duplicate/noncanonical/shared relationship ownership; missing/duplicate/incorrect/aliased effective content types; oversized metadata/raw-input boundaries; oversized control parts; exact byte-bound growth rejection/shrinking/Undo. Six new routed/dialog cases are authored in `StoryCanvas.NewProjectChecks` for accessibility/validation, edit/Undo/no-op, cancellation with an unresolved draft, stale results, disabled ambiguous metadata/export fallback and detached export-title validation. A thirteenth Core case covers the export-title plan and the original two-argument method-group contract. The Core suite now has 24 authored cases and the WPF suite 47; these cases have not run here. Successful Core checks remove their disposable authored-course directory after releasing fixture handles.
+
+## Export-title continuation
+
+The accessible HTML export dialog now presents a separately editable, named course title. It starts with mapped nonblank stored metadata, or the filename when metadata is unavailable. Explicit input is validated before choosing a directory. The Core export-plan API adds a bounded/trimmed course-title overload (1,024 raw/255 trimmed characters), retaining the original two-argument signature, method-group compatibility and filename default. The title enters the attested plan and existing static/player/portable/resume-aware SCORM chain; it does not edit project metadata, filenames or native player settings. The existing full local-output WPF fixture now verifies the explicit title in independent static/player verifiers. All output remains a separate explicit local export action, with no launch, upload or publication.
+
+Run them on an isolated Windows copy, then the full 34-suite regression and actual editor inspection. Check keyboard/focus, 1080px wrapped command bar, high contrast and AT announcements, Save Copy and independently inventoried disposable native Storyline open/separate-save/reopen. Existing Windows reports remain unchanged and do not validate these additions.
+
+Book workflow reviewed: *E-Learning Uncovered: Articulate Storyline 360, 2025 Edition*, Chapter 16 Project Information (printed 339; PDF 357), alongside the existing Chapter 2 project/template roadmap. The book describes user workflows; existing factory/template source establishes this narrow stored-package mapping. Publish-title/description/author synchronization and other optional project-information fields require separate source mapping.

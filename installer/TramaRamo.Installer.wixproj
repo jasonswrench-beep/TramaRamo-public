@@ -1,0 +1,21 @@
+<!--
+  TramaRamo MSI project. Build it only through Build-Installer.ps1, which passes PayloadDir, ProductVersion and
+  ProductCode and runs the release gate around the build.
+  The WiX SDK version is pinned below. Restoring it downloads the WixToolset.Sdk package from NuGet, which needs the
+  owner's explicit yes (and acceptance of the WiX license terms where that version requires it).
+-->
+<Project Sdk="WixToolset.Sdk/6.0.2">
+  <PropertyGroup>
+    <OutputType>Package</OutputType>
+    <InstallerPlatform>x64</InstallerPlatform>
+    <OutputName>TramaRamo-$(ProductVersion)-x64</OutputName>
+    <!-- ICE91 only notes that per-user folders do not follow ALLUSERS; this package is per-user only by policy. -->
+    <SuppressIces>ICE91</SuppressIces>
+    <DefineConstants>PayloadDir=$(PayloadDir);ProductVersion=$(ProductVersion);ProductCode=$(ProductCode)</DefineConstants>
+  </PropertyGroup>
+  <Target Name="RequireTramaRamoInstallerInputs" BeforeTargets="Build">
+    <Error Condition="'$(PayloadDir)' == '' Or !Exists('$(PayloadDir)\TramaRamo.exe')" Text="Set PayloadDir to the published TramaRamo folder (Build-Installer.ps1 does this)." />
+    <Error Condition="'$(ProductVersion)' == ''" Text="Set ProductVersion (Build-Installer.ps1 does this)." />
+    <Error Condition="'$(ProductCode)' == ''" Text="Set a fresh ProductCode (Build-Installer.ps1 does this)." />
+  </Target>
+</Project>

@@ -1,0 +1,50 @@
+﻿{
+  "timestamp_utc": "2026-11-22T19:10:40.9810158+00:00",
+  "core_sha256": "30282BC9792E158DEE36EFF6F0785CCEC40366F1E37B435D81E2D21167F0C529",
+  "passed": 10,
+  "failed": 0,
+  "windows_sharing_executed": true,
+  "cases": [
+    {
+      "name": "Empty extended change plans preserve every original archive byte",
+      "passed": true
+    },
+    {
+      "name": "Combined additions, replacement and removal preserve unknown records, gaps and metadata",
+      "passed": true
+    },
+    {
+      "name": "Removing first, middle, last and all entries preserves unrelated bytes without orphan payload",
+      "passed": true
+    },
+    {
+      "name": "Directory removal is exact and never recursively removes contained files",
+      "passed": true
+    },
+    {
+      "name": "Empty archives accept deterministic added parts including Unicode and empty payloads",
+      "passed": true
+    },
+    {
+      "name": "Invalid new names and conflicting plans retain existing source and destination bytes",
+      "passed": true
+    },
+    {
+      "name": "New ZIP32 count and part-size limits reject before destination promotion",
+      "passed": true
+    },
+    {
+      "name": "Source protection, unconfirmed replacement and unsupported source formats still apply",
+      "passed": true
+    },
+    {
+      "name": "Real Windows sharing rejection keeps a structural plan retryable",
+      "passed": true
+    },
+    {
+      "name": "Supplied slide relationships and added XML parts reopen through the real project loader",
+      "passed": true
+    }
+  ],
+  "limitations": "ZIP-level part plans only. Callers supply relationship/content-type changes. In-memory structural snapshots/model identity/Undo are checked separately by package-history; no creation controls or native compatibility are claimed here."
+}

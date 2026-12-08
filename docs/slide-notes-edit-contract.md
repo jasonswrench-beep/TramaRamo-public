@@ -1,0 +1,17 @@
+# Guarded plain slide-notes editing
+
+`CanEditSlideNotes()` and `UpdateSlideNotes()` edit only one existing direct `note` or `notes` element on a current same-project slide. The notes element must share the slide root namespace and have no attributes or child elements/comments/CDATA. This now includes a self-closing empty element, including the current blank-slide template's `<note />`; missing, nested, attributed and duplicate notes remain read-only.
+
+For an existing self-closing element, first text entry reuses the lexical XML append operation with XML-escaped plain text. It replaces only the closing `/>` delimiter with the content and matching original tag name, preserving the source prefix, surrounding whitespace and all unrelated bytes. Empty-to-empty remains a no-op; clearing text retains the existing explicit opening/closing tags. Undo restores the exact original self-closing bytes. Neither a new notes element nor a rich payload is synthesized.
+
+A focused case also exercises a note inheriting a qualified prefix from its slide root and requires the exact original prefix in the generated closing tag. A note in a foreign namespace remains rejected without history mutation.
+
+Input is limited to 32,768 characters and 128 KiB of UTF-8 and must contain valid XML characters. A successful action replaces only the mapped element content with escaped text while preserving its tag, surrounding lexical source, unknown data and every other package part. It refreshes the slide model and is one exact Undo/Redo step. Exact same text is a no-op that preserves Redo.
+
+The editor keeps the Notes tab read-only and enables an accessible **Edit notes...** command only when `CanEditSlideNotes()` succeeds. Its modal field loads the exact current notes, states the plain-notes boundary, enforces the same character, UTF-8 and XML constraints, and commits only after explicit Apply. Cancel and validation failure do not mutate the project; acceptance routes one Core action, refreshes the selected slide, keeps the Notes tab selected and reports the no-op or Undo boundary.
+
+The dialog's Apply button has an explicit accessible name, and validation has a named polite live region so an invalid value can be announced without moving focus away from the text field. Actual Windows/assistive-technology review remains pending.
+
+This slice does not create a notes element, interpret or author rich notes, expose notes as a player transcript, generate captions, change note styling, emit output or publish. Guide printed 49/PDF 67 was reread for the distinction between internal development notes and learner-visible notes/player content.
+
+Focused PackageHistory source cases cover `<note/>`, `<note />` and `<notes   />` expansion, entity/CR/LF escaping, refreshed model, Save Copy/reopen, exact Undo/Redo, no-op/Redo retention and clearing, plus retained missing/attributed/nested/duplicate/CDATA/foreign rejection and input bounds. A NewProject WPF case authors the first notes directly on a newly created slide through the existing accessible dialog; the existing injected-note case now expects the empty source to remain editable after cleanup. These changes are uncompiled because this runtime has no .NET/Windows toolchain. Windows promotion must compile serially with shared compilation disabled, inspect keyboard/focus/layout and perform disposable native separate-save/reopen before creating missing or rich notes. Guide PDF page 67/printed 49 was reread for this increment.

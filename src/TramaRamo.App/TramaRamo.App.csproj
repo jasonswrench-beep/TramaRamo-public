@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <!-- WPF owns DPI through app.manifest. Forms is referenced only for the Windows metafile codec. -->
+    <NoWarn>$(NoWarn);WFO0003</NoWarn>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>TramaRamo</AssemblyName>
+    <Product>TramaRamo</Product>
+    <AssemblyTitle>TramaRamo</AssemblyTitle>
+    <RootNamespace>TramaRamo.App</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets/StoryCanvas.ico</ApplicationIcon>
+    <Version>1.0.0</Version>
+    <Description>Independent desktop editor for Storyline project files</Description>
+  </PropertyGroup>
+  <ItemGroup><ProjectReference Include="..\TramaRamo.Core\TramaRamo.Core.csproj" /></ItemGroup>
+  <ItemGroup><Using Remove="System.Drawing" /><Using Remove="System.Windows.Forms" /></ItemGroup>
+</Project>

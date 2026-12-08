@@ -1,0 +1,46 @@
+{
+  "timestamp_utc": "2026-11-23T12:32:36.0802528+00:00",
+  "app_sha256": "EFDC336228034284370F8904EB4306CDD5E5D30D9D8D3437FC1EB382F70065AE",
+  "core_sha256": "05AADFABAF18FEF5BB2F9A12FB2BD77D2E144224D077E401BD595E6CBAAE9978",
+  "passed": 9,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "New-slide/scene toolbar commands honor project, busy and active-drag guards",
+      "passed": true
+    },
+    {
+      "name": "Routed slide insertion opens selected editable blank content with refreshed counts",
+      "passed": true
+    },
+    {
+      "name": "New-scene action from Story View creates and selects its first slide atomically",
+      "passed": true
+    },
+    {
+      "name": "Invalid insertion drafts retain fields and retry without duplicate creation",
+      "passed": true
+    },
+    {
+      "name": "Destination scene and insertion position are applied to the selected source",
+      "passed": true
+    },
+    {
+      "name": "Cancel preserves existing Redo and package contents",
+      "passed": true
+    },
+    {
+      "name": "Unsupported layouts show an explanation and cannot mutate source",
+      "passed": true
+    },
+    {
+      "name": "Insertion fields expose accessible names and toolbar fits the minimum editor width",
+      "passed": true
+    },
+    {
+      "name": "New slide can render real authored content in the editor",
+      "passed": true
+    }
+  ],
+  "approach": "Actual WPF toolbar/dialog controls, invalid drafts, destination/position selection, source creation, object authoring, save/reopen, history, accessibility names, minimum-width layout and arranged-client captures. OS pointer injection and native Storyline acceptance remain separate."
+}

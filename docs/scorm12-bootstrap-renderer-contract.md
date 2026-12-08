@@ -1,0 +1,13 @@
+# SCORM 1.2 course bootstrap renderer — UNTESTED C# / NODE-TESTED JAVASCRIPT
+
+`StoryScorm12Packaging.RenderScoBootstrap()` accepts only the original process-attested SCO export plan and exact current static-package/runtime attestations. It freshly reverifies the complete source folder, launch evidence, source-file list, runtime size/SHA-256, fixed control/status identities, explicit completion/no-score/no-resume policy and prospective `sco` target before returning a new attested no-BOM UTF-8 JavaScript document with exact byte count and SHA-256.
+
+The exact embedded `storycanvas-scorm12-course.js` resource registers local DOM lifecycle handlers but makes no runtime or LMS call while the document is still loading. At DOM-ready it requires the planned **Finish course** button, polite status region and local `StoryCanvasScorm12` adapter before explicitly initializing. Missing controls/runtime or initialization failure disables completion and stays local.
+
+Only an explicit Finish-course click calls `setCompletion("completed")`, `commit()` and `finish()` in that order. Each failed stage stops the sequence, exposes the adapter message in the status region and permits a bounded retry when the session remains open. A successful sequence disables repeat activation and reports that completion was committed and the session finished.
+
+The separate `pagehide` route never calls `setCompletion`. It does nothing before successful initialization or after finish; otherwise it commits only already-dirty state and then attempts finish. Browser page-hide delivery is not guaranteed, so this is a best-effort session-termination boundary rather than a persistence claim. It cannot make an uncompleted visit complete.
+
+Rendering writes and executes nothing. The bootstrap is not yet copied, referenced by HTML, recorded in integrity metadata or included in a manifest/ZIP. The original static plan remains `asset`. No learner data is invented, no score/resume state is reported, and no course is launched, uploaded or published.
+
+`tests/scorm12-runtime/bootstrap-check.mjs` executes the exact resource in isolated Node VM DOM/runtime harnesses. Its current 21 assertions cover no-call load, lifecycle registration, DOM-ready initialization, exact explicit completion/commit/finish order, repeat suppression, non-completing clean and dirty page-hide behavior, initialization/completion/commit/finish failures, missing control/status/runtime boundaries and already-ready documents. The PackageHistory source fixture separately covers C# bytes/hash/provenance, forged-plan rejection and no-write/static-asset preservation. C# compilation and real browser/LMS behavior remain deferred until Windows returns.

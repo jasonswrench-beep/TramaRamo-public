@@ -1,0 +1,133 @@
+{
+  "date": "2026-11-21",
+  "version": "0.2.0",
+  "status": "passed",
+  "build": {
+    "configuration": "Release",
+    "output": "src/StoryCanvas.App/bin/Next2/StoryCanvas.exe",
+    "warnings": 0,
+    "errors": 0,
+    "note": "A subsequent one-line source change dismisses a validation error after successfully discarding drafts; the final publish is performed by the parent agent."
+  },
+  "fixtures": [
+    "{articulate-projects}\\Understanding the 7th Edition of APA Style.story",
+    "{articulate-projects}\\Coronavirus Presentation - backup.story"
+  ],
+  "component_method": "A Windows STA console harness loads the built application assemblies, uses the application's real XAML resources with a plain Application, creates unshown MainWindow instances, arranges the real controls, pumps the dispatcher, invokes editor actions, and renders the real Stage Canvas to RenderTargetBitmap. It performs no OS automation and writes no changes to the source projects.",
+  "checks": [
+    {
+      "name": "EMF preview decode",
+      "status": "passed",
+      "part": "story/media/R5ZjlR4OvNfJ.emf",
+      "pixel_width": 4096,
+      "pixel_height": 2430,
+      "frozen": true
+    },
+    {
+      "name": "PNG preview decode",
+      "status": "passed",
+      "part": "story/media/R5vnt5zCcdWG.png",
+      "pixel_width": 287,
+      "pixel_height": 332,
+      "frozen": true
+    },
+    {
+      "name": "Detect simultaneous text, geometry, and slide-name drafts",
+      "status": "passed"
+    },
+    {
+      "name": "Apply geometry while retaining text and name drafts",
+      "status": "passed"
+    },
+    {
+      "name": "Apply text while retaining the name draft",
+      "status": "passed"
+    },
+    {
+      "name": "Apply slide name and mark project dirty with no remaining drafts",
+      "status": "passed"
+    },
+    {
+      "name": "Reject zero width and retain invalid geometry plus name draft",
+      "status": "passed"
+    },
+    {
+      "name": "Discard drafts without discarding applied project edits",
+      "status": "passed"
+    },
+    {
+      "name": "Corona filtered navigation",
+      "status": "passed",
+      "query": "stigma",
+      "matching_slides": 1,
+      "total_slides": 105,
+      "target_part": "story/slides/slideb.xml",
+      "heading": "11 / Separating Stigma From Fact",
+      "stage_children": 10,
+      "selected_tree_container_preserved": true
+    },
+    {
+      "name": "Question-bank count label",
+      "status": "passed",
+      "label": "14 scenes | 105 slides\n1 question bank"
+    },
+    {
+      "name": "APA screen-capture slide",
+      "status": "passed",
+      "part": "story/slides/slide42.xml",
+      "inherited_objects": 3,
+      "objects": 4
+    },
+    {
+      "name": "APA vector-art composition",
+      "status": "passed",
+      "part": "story/slides/slide40.xml",
+      "inherited_objects": 0,
+      "objects": 79
+    }
+  ],
+  "component_captures": [
+    {
+      "path": "work/storycanvas-v02/corona-opening.png",
+      "width": 720,
+      "height": 540
+    },
+    {
+      "path": "work/storycanvas-v02/corona-stigma.png",
+      "width": 720,
+      "height": 540
+    },
+    {
+      "path": "work/storycanvas-v02/apa-slide42.png",
+      "width": 720,
+      "height": 405
+    },
+    {
+      "path": "work/storycanvas-v02/apa-slide40.png",
+      "width": 720,
+      "height": 405
+    }
+  ],
+  "native_application_checks": {
+    "source": "Parent agent's native Windows UI review, reported during this session",
+    "corona_opening_layout": "passed",
+    "search_stigma_and_navigate_to_slide_11": "passed",
+    "invalid_geometry_retained_with_readable_validation": "passed",
+    "discard_restores_original_x_49_5_and_clean_source_state": "passed",
+    "apa_project_opens_with_7_scenes_and_195_slides": "passed",
+    "apa_filtered_navigation_to_slide_66_capture_background_renders": "passed"
+  },
+  "limitations": [
+    "Rendering is approximate, with font metrics and automatic text fitting still incomplete. Long APA note text can clip within its native object bounds.",
+    "These checks exercise StoryCanvas components and the StoryCanvas application. Native Storyline acceptance of edited project copies remains unverified.",
+    "Interaction playback, trigger editing, independent publishing, and pixel-identical native rendering are not implemented.",
+    "Save/open/close confirmation dialogs are implemented, but this component harness does not drive those modal dialogs."
+  ],
+  "final_publish": {
+    "status": "succeeded",
+    "version": "0.2.0",
+    "app_sha256": "e3d06608abc7f466b799f66db46251330f147ddd4a56da440b12ee4ffa5ca021",
+    "core_sha256": "5f9d4dfb6285528d044a0fd096fb4c71a3fe044dc419ee8d97a448cfae812c55",
+    "note": "Final publish includes validation banner dismissal after discarding drafts; no compiler diagnostics."
+  }
+}

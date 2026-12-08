@@ -1,0 +1,38 @@
+{
+  "timestamp_utc": "2026-11-23T12:39:54.9767821+00:00",
+  "app_sha256": "EFDC336228034284370F8904EB4306CDD5E5D30D9D8D3437FC1EB382F70065AE",
+  "core_sha256": "05AADFABAF18FEF5BB2F9A12FB2BD77D2E144224D077E401BD595E6CBAAE9978",
+  "passed": 7,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "Empty slide permits creation without object selection and disables it during busy/story view",
+      "passed": true
+    },
+    {
+      "name": "Routed new-text action commits selected editable object and one Undo",
+      "passed": true
+    },
+    {
+      "name": "Creation dialog retains invalid drafts, retries once and does not duplicate on repeated acceptance",
+      "passed": true
+    },
+    {
+      "name": "Cancel and active input guards leave all source content unchanged",
+      "passed": true
+    },
+    {
+      "name": "Real shape actions create all supported geometry with explicit decorative choice",
+      "passed": true
+    },
+    {
+      "name": "Creation honors the selected layer and dialog layout exposes accessible labels",
+      "passed": true
+    },
+    {
+      "name": "Cross-project factory clipboard routes through actual editor controls with isolated transport",
+      "passed": true
+    }
+  ],
+  "approach": "Actual WPF creation controls, dialog validation callback, source selection/layers/history/save/reopen and arranged client captures. OS pointer/key injection and native course acceptance remain separate."
+}

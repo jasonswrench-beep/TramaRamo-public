@@ -1,0 +1,13 @@
+# SCORM 1.2 package plan — UNTESTED SOURCE
+
+`StoryScorm12Packaging.CreatePlan()` begins the SCORM workflow with a pure detached plan only. It first runs the closed read-only StoryCanvas HTML-folder verifier against the supplied local static output; callers cannot substitute a forged verification record. It then retains the verified source directory/title, a caller-supplied course identifier/title, unique manifest/organization/item/resource identifiers, one `index.html` launch reference and the exact ordinal file size/SHA-256 evidence.
+
+The course identifier is 1–128 ASCII letters, digits, periods, underscores or hyphens and begins with a letter or underscore. The course title is 1–255 legal XML characters with no leading/trailing whitespace. Derived identifiers use distinct `MANIFEST-`, `ORG-`, `ITEM-` and `RESOURCE-` prefixes. Every retained content path must remain relative, forward-slash separated, control-character free, nonempty by segment and unique without case collisions.
+
+The detached metadata explicitly identifies `ADL SCORM` version `1.2`, one `webcontent` resource with SCORM type `asset`, and `index.html` as the launch file. The static HTML is not labeled a SCO: primary ADL guidance requires a SCO to locate the LMS API and initialize/terminate communication, while this slice explicitly has no LMS API adapter and does not report completion, score or resume state. A later runtime increment must satisfy that contract before changing `adlcp:scormtype` to `sco`.
+
+This slice writes no `imsmanifest.xml`, ZIP or other file. It does not change the verified folder, inspect or alter a `.story` package, execute the course, find an LMS API, send learner data, infer a completion method, upload or publish anything. Manifest XML generation, package writing, completion/score/resume runtime, LMS validation and browser/assistive-technology checks remain separate increments.
+
+The workflow follows the guide's local-drive publishing and safe-filename cautions at printed pages 338–339/PDF 356–357, plus its explicit LMS-standard, identifier, reporting-status and completion-method choices at printed pages 347–351/PDF 365–369. A caller or LMS administrator must still choose a compatible standard and reporting policy; the plan does not guess one from course content.
+
+The focused disposable PackageHistory fixture verifies the valid identity/launch/file evidence, correct static `asset` classification, all four false runtime capabilities, unsafe identifier/title/XML rejection, damaged or active-content folder rejection, absence of `imsmanifest.xml`, and unchanged source package/history. C# remains uncompiled until Windows returns.

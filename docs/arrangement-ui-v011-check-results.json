@@ -1,0 +1,118 @@
+{
+  "timestamp_utc": "2026-11-22T19:11:14.4978192+00:00",
+  "app_sha256": "6B34E9A11CA9D2631D724323DE821760D9245A98931AE7D0FD0A957D74AD7850",
+  "core_sha256": "30282BC9792E158DEE36EFF6F0785CCEC40366F1E37B435D81E2D21167F0C529",
+  "passed": 27,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "Stage Ctrl/Shift selection toggles items and safely disables individual editing",
+      "passed": true
+    },
+    {
+      "name": "Native extended object-list events retain selection and latest queued state",
+      "passed": true
+    },
+    {
+      "name": "Timeline Shift range selection uses a stable anchor and highlights every selected track",
+      "passed": true
+    },
+    {
+      "name": "Selection alignment commits one action and retains selected identities through undo/redo",
+      "passed": true
+    },
+    {
+      "name": "Slide reference, distribution and last-selected size matching are wired to real commands",
+      "passed": true
+    },
+    {
+      "name": "Stacking commands update stage and list order and preserve the selected block",
+      "passed": true
+    },
+    {
+      "name": "Multiple outlines are shown and resize handles stay limited to one object",
+      "passed": true
+    },
+    {
+      "name": "Read-only members disable arrangement and layer changes cannot retain foreign selection",
+      "passed": true
+    },
+    {
+      "name": "Marquee geometry selects fully contained objects and selection controls do not mutate source",
+      "passed": true
+    },
+    {
+      "name": "Copy and repeated Paste buttons preserve source and select independent new objects",
+      "passed": true
+    },
+    {
+      "name": "Cut rolls back on clipboard write failure and successful cut/paste each undo once",
+      "passed": true
+    },
+    {
+      "name": "Object clipboard pastes into an empty selected slide and the real text editor can edit it",
+      "passed": true
+    },
+    {
+      "name": "Referenced Cut leaves both source and the prior clipboard intact",
+      "passed": true
+    },
+    {
+      "name": "Clipboard keys leave text focus alone and reject stale or malformed external data",
+      "passed": true
+    },
+    {
+      "name": "Duplicate and Delete buttons use real source actions with selected new identities",
+      "passed": true
+    },
+    {
+      "name": "Referenced deletion retains the editor selection, Redo branch and an actionable error",
+      "passed": true
+    },
+    {
+      "name": "Object structural shortcuts respect editing focus, modifiers and busy state",
+      "passed": true
+    },
+    {
+      "name": "Unsupported interaction ownership disables structural object controls",
+      "passed": true
+    },
+    {
+      "name": "Structural insertion refreshes stage, selection and the existing Undo/Redo controls",
+      "passed": true
+    },
+    {
+      "name": "Removing a selected object clears stale editor ownership and Undo restores it",
+      "passed": true
+    },
+    {
+      "name": "Added slide selection falls back safely when the editor undoes its package transaction",
+      "passed": true
+    },
+    {
+      "name": "Existing groups expose whole-group selection including hidden nested members",
+      "passed": true
+    },
+    {
+      "name": "Group movement refreshes actual stage frames and retains selection through Undo/Redo",
+      "passed": true
+    },
+    {
+      "name": "Layer changes discard prior group selection and unrelated objects hide group controls",
+      "passed": true
+    },
+    {
+      "name": "Group position dialog retains invalid values and atomically applies valid X/Y",
+      "passed": true
+    },
+    {
+      "name": "Canceling numeric group positioning leaves project and undo history untouched",
+      "passed": true
+    },
+    {
+      "name": "Real Call Center source groups select and move with original project bytes preserved",
+      "passed": true
+    }
+  ],
+  "approach": "Actual WPF selection controls, modifiers, queued selection handlers, arrangement actions, stage/list ordering, source-backed package reopen and arranged client capture. OS pointer/keyboard injection and native Storyline are separate checks."
+}

@@ -1,0 +1,252 @@
+{
+  "timestamp_utc": "2026-11-23T12:30:10.2115761+00:00",
+  "core_sha256": "05AADFABAF18FEF5BB2F9A12FB2BD77D2E144224D077E401BD595E6CBAAE9978",
+  "passed": 60,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "Default layer has a registered empty feedback layout and four independent owned identities",
+      "passed": true
+    },
+    {
+      "name": "Layer settings synchronize base visibility flags and preserve independent duration",
+      "passed": true
+    },
+    {
+      "name": "A new layer accepts real text and shapes and preserves original bytes through complete Undo",
+      "passed": true
+    },
+    {
+      "name": "Multiple new layers receive independent numeric/GUID identities and reject duplicate names atomically",
+      "passed": true
+    },
+    {
+      "name": "Invalid options, foreign slides and unknown layouts reject before history or source changes",
+      "passed": true
+    },
+    {
+      "name": "Missing empty feedback ownership disables layer creation without disabling blank content slides",
+      "passed": true
+    },
+    {
+      "name": "Ambiguous existing layer IDs and repeated containers reject without rewriting unknown source",
+      "passed": true
+    },
+    {
+      "name": "Outer transaction failure preserves an existing Redo branch and all layer bytes",
+      "passed": true
+    },
+    {
+      "name": "Qualified project namespaces are preserved for new layer and child source",
+      "passed": true
+    },
+    {
+      "name": "Existing layer name and visibility properties survive save/reopen as one exact Undo",
+      "passed": true
+    },
+    {
+      "name": "Unchanged layer properties create no history and preserve a Redo branch",
+      "passed": true
+    },
+    {
+      "name": "Property edit preserves unknown layer content, timeline, comments and other XML bytes",
+      "passed": true
+    },
+    {
+      "name": "Invalid/duplicate names and foreign/stale layer targets reject atomically",
+      "passed": true
+    },
+    {
+      "name": "Unmapped missing flags, conflicting visibility, localized names and Dialog types remain read-only",
+      "passed": true
+    },
+    {
+      "name": "Property failure in an outer transaction restores exact bytes and the old Redo branch",
+      "passed": true
+    },
+    {
+      "name": "Layer ordering retains identities, objects, settings and saved source through one exact Undo",
+      "passed": true
+    },
+    {
+      "name": "No-op layer order preserves Redo and out-of-range/foreign/base targets reject without mutations",
+      "passed": true
+    },
+    {
+      "name": "Layer order rejects unknown list children, explicit ordering fields and duplicate source identities",
+      "passed": true
+    },
+    {
+      "name": "Failed outer layer ordering restores every source byte and pre-existing Redo",
+      "passed": true
+    },
+    {
+      "name": "Deleting an empty layer retains siblings and every shared part with exact Undo/Redo",
+      "passed": true
+    },
+    {
+      "name": "Nonempty, base, foreign and stale layers cannot be deleted",
+      "passed": true
+    },
+    {
+      "name": "References to layer or timeline identities in attributes and embedded text block deletion atomically",
+      "passed": true
+    },
+    {
+      "name": "Empty-layer deletion rollback retains old Redo and ambiguous/triggered/unknown layers stay read-only",
+      "passed": true
+    },
+    {
+      "name": "Independent layer duplication preserves content, geometry, timing and settings with fresh IDs and one Undo",
+      "passed": true
+    },
+    {
+      "name": "Empty layer copies have collision-safe Unicode names and reject foreign/base/stale ownership",
+      "passed": true
+    },
+    {
+      "name": "Unmapped layer behavior, backgrounds, markers, transitions, metadata and object ownership reject before cloning",
+      "passed": true
+    },
+    {
+      "name": "Layer duplication rollback preserves source, original objects and the old Redo branch",
+      "passed": true
+    },
+    {
+      "name": "Mapped native image content duplicates between same-project layers without changing media bytes or original source",
+      "passed": true
+    },
+    {
+      "name": "Original-course layer creation/preservation: call-center-source.story",
+      "passed": true
+    },
+    {
+      "name": "Original-course layer creation/preservation: e-learning-battleship-game.story",
+      "passed": true
+    },
+    {
+      "name": "Original-course layer creation/preservation: GetTheBananas-JeanetteBrooks.story",
+      "passed": true
+    },
+    {
+      "name": "Original-course layer creation/preservation: multiplechoice - SL2 Backup.story",
+      "passed": true
+    },
+    {
+      "name": "Original-course layer creation/preservation: multiplechoice.story",
+      "passed": true
+    },
+    {
+      "name": "Original-course layer creation/preservation: multiple_dots.story",
+      "passed": true
+    },
+    {
+      "name": "Original-course layer creation/preservation: PirateWars-Saglam.story",
+      "passed": true
+    },
+    {
+      "name": "Original-course layer creation/preservation: RandomDiceGameDownload-DianaMyers.story",
+      "passed": true
+    },
+    {
+      "name": "Original-course layer creation/preservation: scoreboard-results-template.story",
+      "passed": true
+    },
+    {
+      "name": "Original-course layer creation/preservation: shootout - SL2 Backup.story",
+      "passed": true
+    },
+    {
+      "name": "Original-course layer creation/preservation: shootout.story",
+      "passed": true
+    },
+    {
+      "name": "Original-course layer creation/preservation: SL360-JEOPARDY.story",
+      "passed": true
+    },
+    {
+      "name": "Original-course layer creation/preservation: Module 1 - CA.story",
+      "passed": true
+    },
+    {
+      "name": "Original-course layer creation/preservation: Sample Quiz Module 1.story",
+      "passed": true
+    },
+    {
+      "name": "Original-course layer creation/preservation: Module 2 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Original-course layer creation/preservation: Sample Quiz Module 2.story",
+      "passed": true
+    },
+    {
+      "name": "Original-course layer creation/preservation: Module 3 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Original-course layer creation/preservation: Sample Quiz Module 3.story",
+      "passed": true
+    },
+    {
+      "name": "Original-course layer creation/preservation: Module 4 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Original-course layer creation/preservation: Sample Quiz Module 4.story",
+      "passed": true
+    },
+    {
+      "name": "Original-course layer creation/preservation: Module 5 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Original-course layer creation/preservation: Sample Quiz Module 5.story",
+      "passed": true
+    },
+    {
+      "name": "Original-course layer creation/preservation: Module 6 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Original-course layer creation/preservation: Sample Quiz Module 6.story",
+      "passed": true
+    },
+    {
+      "name": "Original-course layer creation/preservation: Module 7 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Original-course layer creation/preservation: Sample Quiz Module 7.story",
+      "passed": true
+    },
+    {
+      "name": "Original-course layer creation/preservation: Module 8 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Original-course layer creation/preservation: Sample Quiz Module 8.story",
+      "passed": true
+    },
+    {
+      "name": "Original-course layer creation/preservation: Coronavirus Presentation - backup.story",
+      "passed": true
+    },
+    {
+      "name": "Original-course layer creation/preservation: T\u0026D Skill Assessment - SL2 Backup.story",
+      "passed": true
+    },
+    {
+      "name": "Original-course layer creation/preservation: T\u0026D Skill Assessment.story",
+      "passed": true
+    },
+    {
+      "name": "Original-course layer creation/preservation: Understanding the 7th Edition of APA Style.story",
+      "passed": true
+    }
+  ],
+  "corpus_supported": 32,
+  "corpus_guarded": 0,
+  "original_layer_order_samples": 23,
+  "scope": "Independent layer factory/source ownership, settings, actual object authoring, save/reopen, original-byte Undo, rollback and namespaces. Native and editor behavior require separate checks."
+}

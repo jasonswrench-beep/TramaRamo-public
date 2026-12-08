@@ -1,0 +1,70 @@
+{
+  "timestamp_utc": "2026-11-23T12:31:01.2945349+00:00",
+  "app_sha256": "EFDC336228034284370F8904EB4306CDD5E5D30D9D8D3437FC1EB382F70065AE",
+  "core_sha256": "05AADFABAF18FEF5BB2F9A12FB2BD77D2E144224D077E401BD595E6CBAAE9978",
+  "passed": 15,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "Actual Copy captures selected PNG bytes and Media import uses them in another open project",
+      "passed": true
+    },
+    {
+      "name": "Media import saves/reopens and Undo/Redo refresh the real media list and counts",
+      "passed": true
+    },
+    {
+      "name": "Routed foreign picture Paste creates a selected rendered object and its resource in one Undo",
+      "passed": true
+    },
+    {
+      "name": "Action-boundary clipboard replacement does not import stale cached bytes",
+      "passed": true
+    },
+    {
+      "name": "Busy, drag and marquee guards prevent imports through direct and routed commands",
+      "passed": true
+    },
+    {
+      "name": "Draft Cancel retains input and prevents import; Discard permits one resource action",
+      "passed": true
+    },
+    {
+      "name": "Media panel command is visible and arranged at minimum editor size",
+      "passed": true
+    },
+    {
+      "name": "Routed standalone PNG import decodes the file and preloads selected media with one Undo",
+      "passed": true
+    },
+    {
+      "name": "Cancelled file picker preserves invalid pending drafts and project state",
+      "passed": true
+    },
+    {
+      "name": "Oversized and corrupt PNG files fail before any package change",
+      "passed": true
+    },
+    {
+      "name": "Independent PNG stream vectors preserve valid palette, 16-bit and Adam7 data and reject invalid zlib/filter/length",
+      "passed": true
+    },
+    {
+      "name": "Standalone import respects busy and active pointer guards before choosing a file",
+      "passed": true
+    },
+    {
+      "name": "Media selection lists mapped locations and the real Open location command selects its object",
+      "passed": true
+    },
+    {
+      "name": "Media location navigation honors draft cancellation and active pointer guards",
+      "passed": true
+    },
+    {
+      "name": "Empty mapped-use lists disable navigation after opening a project without selected media",
+      "passed": true
+    }
+  ],
+  "approach": "Actual WPF Copy and Media import controls using isolated clipboard transport, destination/session ownership, action-boundary reads, busy/pointer/draft guards, media list/history/save refresh and client render. OS pointer/key injection and native Storyline acceptance are separate gates."
+}

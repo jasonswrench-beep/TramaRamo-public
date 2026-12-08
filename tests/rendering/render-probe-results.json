@@ -1,0 +1,34 @@
+[
+  {
+    "check": "Big Note overflow",
+    "sourceMode": "none",
+    "boxHeight": 81.0469,
+    "textHeight": 148.06000000000003,
+    "overflowInk": 3082
+  },
+  {
+    "check": "Superscript",
+    "FontSize": 9.75,
+    "baseline": "Superscript"
+  },
+  {
+    "check": "Source opt-in fitting",
+    "Height": 81.0469,
+    "textHeight": 81.14000000000001,
+    "shrinkOverflowInk": 0
+  },
+  {
+    "check": "Bottom anchoring",
+    "y": -67.01310000000004
+  },
+  {
+    "check": "Matched formatted styles",
+    "TextFitMode": "shrink",
+    "FontFamily": "Articulate Extrabold",
+    "FontSize": 24
+  },
+  {
+    "check": "Explicit no-wrap rendering mode",
+    "note": "Mode applied to the real long-note content for an independent overflow case"
+  }
+]

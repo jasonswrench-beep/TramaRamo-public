@@ -1,0 +1,62 @@
+{
+  "timestamp_utc": "2026-11-23T04:45:22.110156+00:00",
+  "core_sha256": "C4E945465E8BE3C27A25F848D52950DFA70542F457DE057311A526D3151539AE",
+  "authored_sha256": "56EA1EBAB882957DE88E849F52D467DB623A3A6BCE5FF47D34429B0A697E8783",
+  "native_copy_sha256": "CCA913B7E26E72732DB24FD1EFAD9B7131D603784FA19E9890125E7111717E91",
+  "passed": true,
+  "native_version": "Articulate Storyline 360 x64 3.130.39111.0",
+  "observed_ui": [
+    "Generated course opened",
+    "Updated details displayed its text and hid base content; native Properties showed HideOthers=false, HideBase/HideEnd/Pause/PreventClicks=true",
+    "Layer timeline displayed 00:08.50",
+    "Saved separately, closed, reopened, and selected Updated details again",
+    "Reopened layer displayed text, hid base content, retained 00:08.50 and all five property checkboxes"
+  ],
+  "inventory_equal": true,
+  "inventory": [
+    {
+      "part": "story/slides/slide.xml",
+      "id": "92afaceb-279e-4287-be39-729f4171a032",
+      "name": "Updated details",
+      "settings": {
+        "layoutG": "eba1aaff-dc15-4380-a6e2-073f7f994c2e",
+        "hideAllInheritable": "true",
+        "stop": "false",
+        "hideEnd": "true",
+        "pause": "true",
+        "modal": "true",
+        "seek": "auto",
+        "resetMode": "auto",
+        "presentAs": "Layer"
+      },
+      "timeline": {
+        "g": "ce66c29d-818c-466a-a34b-1d6fdfe6eceb",
+        "verG": "59105f9f-9645-4230-b4e9-d86c7391572c",
+        "min": "8500",
+        "visible": "true",
+        "hideAll": "true"
+      },
+      "objects": [
+        {
+          "id": "8de0f606-8789-4d66-bd74-53c5c032b0df",
+          "text": "Content on the new Details layer",
+          "bounds": {
+            "l": "100",
+            "t": "180",
+            "r": "1100",
+            "b": "280"
+          },
+          "timing": {
+            "start": "0",
+            "dur": "8500",
+            "untilEnd": "true"
+          }
+        }
+      ],
+      "base_text": [
+        "Base slide content"
+      ]
+    }
+  ],
+  "limits": "One generated layer property-edit workflow. Native adds caches/defaults and rewrites rich font units. No exact font-size, general rendering, playback, triggers, assessment or publishing equivalence."
+}

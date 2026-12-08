@@ -1,0 +1,22 @@
+param(
+    [Parameter(Mandatory = $true)][string]$PublishedDirectory,
+    [Parameter(Mandatory = $true)][string]$Version
+)
+$ErrorActionPreference = 'Stop'
+if ([System.Environment]::OSVersion.Platform -ne [System.PlatformID]::Win32NT) { throw 'StoryCanvas release inspection must run on Windows.' }
+if ($Version -notmatch '^(0|[1-9][0-9]{0,4})\.(0|[1-9][0-9]{0,4})\.(0|[1-9][0-9]{0,4})$') { throw 'Use a canonical three-part numeric version.' }
+$releaseRoot = [System.IO.Path]::GetFullPath($PublishedDirectory)
+if (-not [System.IO.Directory]::Exists($releaseRoot)) { throw 'The published directory does not exist.' }
+
+$env:DOTNET_CLI_HOME = Join-Path $PSScriptRoot '.dotnet-cli'
+$env:NUGET_PACKAGES = Join-Path $PSScriptRoot '.nuget-packages'
+$env:DOTNET_SKIP_FIRST_TIME_EXPERIENCE = '1'
+$env:DOTNET_CLI_TELEMETRY_OPTOUT = '1'
+$env:DOTNET_GENERATE_ASPNET_CERTIFICATE = 'false'
+$env:DOTNET_ADD_GLOBAL_TOOLS_TO_PATH = 'false'
+$project = Join-Path $PSScriptRoot 'tests\release-inventory\ReleaseInventoryChecks.csproj'
+& dotnet build $project -c Release -m:1 -nr:false -p:BuildInParallel=false -p:UseSharedCompilation=false
+if ($LASTEXITCODE -ne 0) { throw 'StoryCanvas release inspection build failed.' }
+$checker = Join-Path $PSScriptRoot 'tests\release-inventory\bin\Release\net10.0\ReleaseInventoryChecks.dll'
+& dotnet $checker --inspect $releaseRoot $Version
+if ($LASTEXITCODE -ne 0) { throw 'StoryCanvas release payload did not pass the closed inspection.' }

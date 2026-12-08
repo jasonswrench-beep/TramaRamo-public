@@ -1,0 +1,53 @@
+{
+    "base_archive":  "StoryCanvas_0.24_EMPTY_NOTES_UNTESTED_SOURCE.zip",
+    "base_archive_sha256":  "BCDB7F154682972857066872B45584DD5E4647AD21B103771DBDE5445053005B",
+    "changed":  [
+                    {
+                        "path":  "tests/initial-state/Program.cs",
+                        "before_sha256":  "7DAB7D49DD01E0082696D4D26CF7C7E12E5BDF9BF51854EB4449878EC588C805",
+                        "after_sha256":  "AE0138889E7FAE9D31E83E3E84E61845DED9502262812C3DD35FBA5189A98777",
+                        "size":  45430
+                    },
+                    {
+                        "path":  "tests/StoryCanvas.InitialStateChecks/Program.cs",
+                        "before_sha256":  "0A0DBB40A4C4BD5CB6198A9AB1DAA6316C6E592EDC59076A984AA628B109AA14",
+                        "after_sha256":  "937B62D1336ACE7E1AC1561009D54A956E93C046AF0ED1FC2B9BFB87BC2E220F",
+                        "size":  28122
+                    },
+                    {
+                        "path":  "tests/StoryCanvas.NewProjectChecks/Program.cs",
+                        "before_sha256":  "A1EEDD8BF481F15DB4EF86A2801707D582E3A67AFAAE6C4889D25E2E7D3729ED",
+                        "after_sha256":  "94670323079D1C41246B1E145DFE125D74E426B56972761A1AB72689F5F47583",
+                        "size":  117140
+                    },
+                    {
+                        "path":  "src/StoryCanvas.Core/StoryHtmlPlayerVerifier.cs",
+                        "before_sha256":  "2018A5AF3697EA383AA2A4C8914C530C128C26B07057402115A53E8551D1E204",
+                        "after_sha256":  "D4F03DD9F5DCEB7A5363181451EA206C5614ED56348E35E284ADB2E76E5AB020",
+                        "size":  17167
+                    },
+                    {
+                        "path":  "src/StoryCanvas.Core/StoryScorm12ResumeOutputVerifier.cs",
+                        "before_sha256":  "4779FD67C256F81CF98A0A7166F6E78DDE8C5CBAA3B857CA76AD69E83C142869",
+                        "after_sha256":  "6977A1DE044D22B4AD4B68091558E92B7A1A46E35E7A04D8559371A74E2993AA",
+                        "size":  12505
+                    },
+                    {
+                        "path":  "src/StoryCanvas.Core/StoryScorm12ScoExportVerifier.cs",
+                        "before_sha256":  "9CD8CAEC2DB2658762615DF37959FF5C595F362CA1992207C29B448E45BED910",
+                        "after_sha256":  "2CE31866F816E85E814450A0D9484662A8527689ECD9C6725422B8A299B0877B",
+                        "size":  20066
+                    },
+                    {
+                        "path":  "tests/package-history/Program.cs",
+                        "before_sha256":  "7FC3AE563DA17F48925FEFCCF10648BBAF88C5AD4F8C570409772492405D64A8",
+                        "after_sha256":  "365532D41B272515E73891181A5379E6E13085B87CFE3FF20FD3460329C6176D",
+                        "size":  306167
+                    }
+                ],
+    "unchanged_files":  789,
+    "deleted":  [
+
+                ],
+    "scope":  "Windows-verified edits on top of the received archive; see HANDOFF-FOR-CHATGPT.md"
+}

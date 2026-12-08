@@ -1,0 +1,3 @@
+# Object creation checks
+
+Run from the project root with `dotnet run --project tests/object-creation/ObjectCreationChecks.csproj -c Release -- .`. Build serially with `-m:1 -nr:false -p:UseSharedCompilation=false` when building explicitly. The suite tests independent source factories, defaults/identities, text/shape editing, accessibility flags, target namespaces/layers/timing, validation rollback, saved-state history and original-byte preservation. The corpus pass adds text plus an oval to a mapped slide in each supported project, saves/reopens, and undoes to exact originals. Owned OS temporary outputs are cleaned only after success. No native Storyline or published accessibility equivalence is claimed.

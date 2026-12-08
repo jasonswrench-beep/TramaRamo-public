@@ -1,0 +1,909 @@
+{
+  "timestamp_utc": "2026-11-21T23:42:36.5652413+00:00",
+  "source": "{cmm125-2017}\\M5\\Sample Quiz Module 5.story",
+  "app_sha256": "D98B91B57238FC72CEEE251C3D4BFB618583D175FF376D1798C7F7BD37EAC125",
+  "core_sha256": "F2B88CA9925EDDE2DC5718E54E5922F5A8D0F0C09BC31028E924DD775BC5E559",
+  "passed": 38,
+  "failed": 0,
+  "inspected_owners": 35,
+  "image_objects": 26,
+  "video_posters": 3,
+  "choice_controls": 40,
+  "logical_containers": 10,
+  "approach": "Independent ZIP/XML inventory, reverse resource-stem decoding, byte hashes, real WPF image decoding, rendered object/label/glyph inspection and actual stage captures. Plain Application; unshown MainWindow; no native OS or vendor-app automation.",
+  "cases": [
+    {
+      "Name": "Independent source inventory matches 13 slides, authored scene order, and every layer",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Slide 01 base: images, choice labels, glyphs and stage",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Slide 02 base: images, choice labels, glyphs and stage",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Slide 03 base: images, choice labels, glyphs and stage",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Slide 03 / Correct: images, choice labels, glyphs and stage",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Slide 03 / Incorrect: images, choice labels, glyphs and stage",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Slide 04 base: images, choice labels, glyphs and stage",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Slide 04 / Correct: images, choice labels, glyphs and stage",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Slide 04 / Incorrect: images, choice labels, glyphs and stage",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Slide 05 base: images, choice labels, glyphs and stage",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Slide 05 / Correct: images, choice labels, glyphs and stage",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Slide 05 / Incorrect: images, choice labels, glyphs and stage",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Slide 06 base: images, choice labels, glyphs and stage",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Slide 06 / Correct: images, choice labels, glyphs and stage",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Slide 06 / Incorrect: images, choice labels, glyphs and stage",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Slide 07 base: images, choice labels, glyphs and stage",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Slide 07 / Correct: images, choice labels, glyphs and stage",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Slide 07 / Incorrect: images, choice labels, glyphs and stage",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Slide 08 base: images, choice labels, glyphs and stage",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Slide 08 / Correct: images, choice labels, glyphs and stage",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Slide 08 / Incorrect: images, choice labels, glyphs and stage",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Slide 09 base: images, choice labels, glyphs and stage",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Slide 09 / Correct: images, choice labels, glyphs and stage",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Slide 09 / Incorrect: images, choice labels, glyphs and stage",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Slide 10 base: images, choice labels, glyphs and stage",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Slide 10 / Correct: images, choice labels, glyphs and stage",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Slide 10 / Incorrect: images, choice labels, glyphs and stage",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Slide 11 base: images, choice labels, glyphs and stage",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Slide 11 / Correct: images, choice labels, glyphs and stage",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Slide 11 / Incorrect: images, choice labels, glyphs and stage",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Slide 12 base: images, choice labels, glyphs and stage",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Slide 12 / Correct: images, choice labels, glyphs and stage",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Slide 12 / Incorrect: images, choice labels, glyphs and stage",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Slide 13 base: images, choice labels, glyphs and stage",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Slide 13 / Success: images, choice labels, glyphs and stage",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Slide 13 / Failure: images, choice labels, glyphs and stage",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "All base slides have nonempty 720 by 540 stage captures",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Inspection and rendering preserve the original project bytes and clean edit state",
+      "Passed": true,
+      "Detail": "Passed"
+    }
+  ],
+  "owners": [
+    {
+      "slide": 1,
+      "part": "story/slides/slide.xml",
+      "layer": "",
+      "raw_objects": 5,
+      "model_objects": 5,
+      "images": 2,
+      "choices": 0,
+      "logical_containers": 0,
+      "capture": "m5-slide-01.png"
+    },
+    {
+      "slide": 2,
+      "part": "story/slides/slide2.xml",
+      "layer": "",
+      "raw_objects": 6,
+      "model_objects": 6,
+      "images": 2,
+      "choices": 0,
+      "logical_containers": 0,
+      "capture": "m5-slide-02.png"
+    },
+    {
+      "slide": 3,
+      "part": "story/slides/slide3.xml",
+      "layer": "",
+      "raw_objects": 8,
+      "model_objects": 8,
+      "images": 2,
+      "choices": 4,
+      "logical_containers": 1,
+      "capture": "m5-slide-03.png"
+    },
+    {
+      "slide": 3,
+      "part": "story/slides/slide3.xml",
+      "layer": "9ec3489b-a0ca-498c-8a0c-5256df81f3e6",
+      "raw_objects": 3,
+      "model_objects": 3,
+      "images": 0,
+      "choices": 0,
+      "logical_containers": 0,
+      "capture": "m5-slide-03-layer-01.png"
+    },
+    {
+      "slide": 3,
+      "part": "story/slides/slide3.xml",
+      "layer": "34ac1340-595c-495e-8272-ec8c6f91cc92",
+      "raw_objects": 3,
+      "model_objects": 3,
+      "images": 0,
+      "choices": 0,
+      "logical_containers": 0,
+      "capture": "m5-slide-03-layer-02.png"
+    },
+    {
+      "slide": 4,
+      "part": "story/slides/slide4.xml",
+      "layer": "",
+      "raw_objects": 8,
+      "model_objects": 8,
+      "images": 2,
+      "choices": 4,
+      "logical_containers": 1,
+      "capture": "m5-slide-04.png"
+    },
+    {
+      "slide": 4,
+      "part": "story/slides/slide4.xml",
+      "layer": "cee88199-1f4c-4bc0-a958-8ec37ad27055",
+      "raw_objects": 3,
+      "model_objects": 3,
+      "images": 0,
+      "choices": 0,
+      "logical_containers": 0,
+      "capture": "m5-slide-04-layer-01.png"
+    },
+    {
+      "slide": 4,
+      "part": "story/slides/slide4.xml",
+      "layer": "3ff309d1-8972-4340-a520-b6b3dcd94a68",
+      "raw_objects": 3,
+      "model_objects": 3,
+      "images": 0,
+      "choices": 0,
+      "logical_containers": 0,
+      "capture": "m5-slide-04-layer-02.png"
+    },
+    {
+      "slide": 5,
+      "part": "story/slides/slide5.xml",
+      "layer": "",
+      "raw_objects": 8,
+      "model_objects": 8,
+      "images": 2,
+      "choices": 4,
+      "logical_containers": 1,
+      "capture": "m5-slide-05.png"
+    },
+    {
+      "slide": 5,
+      "part": "story/slides/slide5.xml",
+      "layer": "fe4cab59-e013-48a9-b5fc-8974075ccdfb",
+      "raw_objects": 3,
+      "model_objects": 3,
+      "images": 0,
+      "choices": 0,
+      "logical_containers": 0,
+      "capture": "m5-slide-05-layer-01.png"
+    },
+    {
+      "slide": 5,
+      "part": "story/slides/slide5.xml",
+      "layer": "6a6a60ee-37f5-45d9-bb91-47a1fd012973",
+      "raw_objects": 3,
+      "model_objects": 3,
+      "images": 0,
+      "choices": 0,
+      "logical_containers": 0,
+      "capture": "m5-slide-05-layer-02.png"
+    },
+    {
+      "slide": 6,
+      "part": "story/slides/slide6.xml",
+      "layer": "",
+      "raw_objects": 8,
+      "model_objects": 8,
+      "images": 2,
+      "choices": 4,
+      "logical_containers": 1,
+      "capture": "m5-slide-06.png"
+    },
+    {
+      "slide": 6,
+      "part": "story/slides/slide6.xml",
+      "layer": "3fe25de0-60a6-4a9a-8b36-d20f1bca80ac",
+      "raw_objects": 3,
+      "model_objects": 3,
+      "images": 0,
+      "choices": 0,
+      "logical_containers": 0,
+      "capture": "m5-slide-06-layer-01.png"
+    },
+    {
+      "slide": 6,
+      "part": "story/slides/slide6.xml",
+      "layer": "81aaaa4b-0398-43e8-8815-6de8cca19764",
+      "raw_objects": 3,
+      "model_objects": 3,
+      "images": 0,
+      "choices": 0,
+      "logical_containers": 0,
+      "capture": "m5-slide-06-layer-02.png"
+    },
+    {
+      "slide": 7,
+      "part": "story/slides/slide7.xml",
+      "layer": "",
+      "raw_objects": 8,
+      "model_objects": 8,
+      "images": 2,
+      "choices": 4,
+      "logical_containers": 1,
+      "capture": "m5-slide-07.png"
+    },
+    {
+      "slide": 7,
+      "part": "story/slides/slide7.xml",
+      "layer": "7b00c375-6e64-4b92-bfa9-41085641fbf2",
+      "raw_objects": 3,
+      "model_objects": 3,
+      "images": 0,
+      "choices": 0,
+      "logical_containers": 0,
+      "capture": "m5-slide-07-layer-01.png"
+    },
+    {
+      "slide": 7,
+      "part": "story/slides/slide7.xml",
+      "layer": "fb0481a3-15af-4b78-9222-b1ec19027aba",
+      "raw_objects": 3,
+      "model_objects": 3,
+      "images": 0,
+      "choices": 0,
+      "logical_containers": 0,
+      "capture": "m5-slide-07-layer-02.png"
+    },
+    {
+      "slide": 8,
+      "part": "story/slides/slide8.xml",
+      "layer": "",
+      "raw_objects": 8,
+      "model_objects": 8,
+      "images": 2,
+      "choices": 4,
+      "logical_containers": 1,
+      "capture": "m5-slide-08.png"
+    },
+    {
+      "slide": 8,
+      "part": "story/slides/slide8.xml",
+      "layer": "97e8e917-b8e7-4918-9262-68df248a21cd",
+      "raw_objects": 3,
+      "model_objects": 3,
+      "images": 0,
+      "choices": 0,
+      "logical_containers": 0,
+      "capture": "m5-slide-08-layer-01.png"
+    },
+    {
+      "slide": 8,
+      "part": "story/slides/slide8.xml",
+      "layer": "b44b6688-5883-49fc-922f-52071e3c4165",
+      "raw_objects": 3,
+      "model_objects": 3,
+      "images": 0,
+      "choices": 0,
+      "logical_containers": 0,
+      "capture": "m5-slide-08-layer-02.png"
+    },
+    {
+      "slide": 9,
+      "part": "story/slides/slide9.xml",
+      "layer": "",
+      "raw_objects": 8,
+      "model_objects": 8,
+      "images": 2,
+      "choices": 4,
+      "logical_containers": 1,
+      "capture": "m5-slide-09.png"
+    },
+    {
+      "slide": 9,
+      "part": "story/slides/slide9.xml",
+      "layer": "7b2a6458-b11b-4332-b111-47fe6a121421",
+      "raw_objects": 3,
+      "model_objects": 3,
+      "images": 0,
+      "choices": 0,
+      "logical_containers": 0,
+      "capture": "m5-slide-09-layer-01.png"
+    },
+    {
+      "slide": 9,
+      "part": "story/slides/slide9.xml",
+      "layer": "89ea2f11-5d4d-4886-8068-9c08402a16a5",
+      "raw_objects": 3,
+      "model_objects": 3,
+      "images": 0,
+      "choices": 0,
+      "logical_containers": 0,
+      "capture": "m5-slide-09-layer-02.png"
+    },
+    {
+      "slide": 10,
+      "part": "story/slides/slidea.xml",
+      "layer": "",
+      "raw_objects": 8,
+      "model_objects": 8,
+      "images": 2,
+      "choices": 4,
+      "logical_containers": 1,
+      "capture": "m5-slide-10.png"
+    },
+    {
+      "slide": 10,
+      "part": "story/slides/slidea.xml",
+      "layer": "87fb37a8-168a-4bfa-9dd4-9b04ad123f25",
+      "raw_objects": 3,
+      "model_objects": 3,
+      "images": 0,
+      "choices": 0,
+      "logical_containers": 0,
+      "capture": "m5-slide-10-layer-01.png"
+    },
+    {
+      "slide": 10,
+      "part": "story/slides/slidea.xml",
+      "layer": "ea1136ec-1548-42a4-b90b-44eecbf19c1d",
+      "raw_objects": 3,
+      "model_objects": 3,
+      "images": 0,
+      "choices": 0,
+      "logical_containers": 0,
+      "capture": "m5-slide-10-layer-02.png"
+    },
+    {
+      "slide": 11,
+      "part": "story/slides/slideb.xml",
+      "layer": "",
+      "raw_objects": 8,
+      "model_objects": 8,
+      "images": 2,
+      "choices": 4,
+      "logical_containers": 1,
+      "capture": "m5-slide-11.png"
+    },
+    {
+      "slide": 11,
+      "part": "story/slides/slideb.xml",
+      "layer": "bcce5088-6a25-4aad-86ee-0704424cd650",
+      "raw_objects": 3,
+      "model_objects": 3,
+      "images": 0,
+      "choices": 0,
+      "logical_containers": 0,
+      "capture": "m5-slide-11-layer-01.png"
+    },
+    {
+      "slide": 11,
+      "part": "story/slides/slideb.xml",
+      "layer": "5e21dbd1-b60d-49e9-830c-6affcd3b3798",
+      "raw_objects": 3,
+      "model_objects": 3,
+      "images": 0,
+      "choices": 0,
+      "logical_containers": 0,
+      "capture": "m5-slide-11-layer-02.png"
+    },
+    {
+      "slide": 12,
+      "part": "story/slides/slidec.xml",
+      "layer": "",
+      "raw_objects": 8,
+      "model_objects": 8,
+      "images": 2,
+      "choices": 4,
+      "logical_containers": 1,
+      "capture": "m5-slide-12.png"
+    },
+    {
+      "slide": 12,
+      "part": "story/slides/slidec.xml",
+      "layer": "0f6af7ee-82f6-46ad-bc64-ce26269f8e79",
+      "raw_objects": 3,
+      "model_objects": 3,
+      "images": 0,
+      "choices": 0,
+      "logical_containers": 0,
+      "capture": "m5-slide-12-layer-01.png"
+    },
+    {
+      "slide": 12,
+      "part": "story/slides/slidec.xml",
+      "layer": "4343f1ad-8e45-4491-9a9f-ba36efa1bf7a",
+      "raw_objects": 3,
+      "model_objects": 3,
+      "images": 0,
+      "choices": 0,
+      "logical_containers": 0,
+      "capture": "m5-slide-12-layer-02.png"
+    },
+    {
+      "slide": 13,
+      "part": "story/slides/slided.xml",
+      "layer": "",
+      "raw_objects": 9,
+      "model_objects": 9,
+      "images": 0,
+      "choices": 0,
+      "logical_containers": 0,
+      "capture": "m5-slide-13.png"
+    },
+    {
+      "slide": 13,
+      "part": "story/slides/slided.xml",
+      "layer": "7dc5bbbf-e9c6-4a70-b156-2015d57100ca",
+      "raw_objects": 2,
+      "model_objects": 2,
+      "images": 1,
+      "choices": 0,
+      "logical_containers": 0,
+      "capture": "m5-slide-13-layer-01.png"
+    },
+    {
+      "slide": 13,
+      "part": "story/slides/slided.xml",
+      "layer": "6f5e941d-deeb-40f7-b9ff-e7e13a23ff0d",
+      "raw_objects": 4,
+      "model_objects": 4,
+      "images": 1,
+      "choices": 0,
+      "logical_containers": 0,
+      "capture": "m5-slide-13-layer-02.png"
+    }
+  ],
+  "images": [
+    {
+      "slide": 1,
+      "layer": "",
+      "object_id": "f6bf0122-0370-4ffe-ae05-40f8d83da9e6",
+      "asset_guid": "8b04ddee-f14d-453f-80c7-0ee309a21461",
+      "member": "story/media/R5wc7nLlr4d4.png",
+      "declared_original_bytes": "20240",
+      "member_bytes": 20240,
+      "sha256": "AFAC3873AE4D53FA45DC8E94ED660775D2A47C908E9596F91B0D6F3229EAF19A",
+      "width": 57,
+      "height": 1453
+    },
+    {
+      "slide": 1,
+      "layer": "",
+      "object_id": "1cd5fad4-0445-42e8-a29b-b7edb85d5a43",
+      "asset_guid": "824646f2-af6b-4ec3-a1c2-2a5aed4fcf14",
+      "member": "story/media/R6lGBOSYJshe.jpg",
+      "declared_original_bytes": "0",
+      "member_bytes": 11673,
+      "sha256": "4AE03F84CE2B2625271DBB325FC9B6105A4D9CDDCDDFD366A2AC622DFDD24F6E",
+      "width": 400,
+      "height": 220
+    },
+    {
+      "slide": 2,
+      "layer": "",
+      "object_id": "fde98a4a-8b65-4c62-b63d-09e161b17d57",
+      "asset_guid": "0f911a83-e068-4d45-affc-d62e33faacbe",
+      "member": "story/media/R6dJyGEu8FJj.png",
+      "declared_original_bytes": "195113",
+      "member_bytes": 195113,
+      "sha256": "10F89D3325DE92C43CFF57003F523C53B4D90DED8E21DD0B7A884874D29833E9",
+      "width": 467,
+      "height": 557
+    },
+    {
+      "slide": 2,
+      "layer": "",
+      "object_id": "2f4ca74f-d56e-4536-a106-7657397a276a",
+      "asset_guid": "97382b28-ab20-43b2-8311-9cfbe074aedb",
+      "member": "story/media/R5oLyXZhFPNQ.png",
+      "declared_original_bytes": "222084",
+      "member_bytes": 222084,
+      "sha256": "6D6ABEFAC52A5327041E2DE361273AA228362627AA74C577D25225781C35CD50",
+      "width": 470,
+      "height": 544
+    },
+    {
+      "slide": 3,
+      "layer": "",
+      "object_id": "8a006d13-7995-44db-ac6f-352e6e5dba66",
+      "asset_guid": "c3ca5f67-1431-4218-95db-32d3c99818c1",
+      "member": "story/media/R5fof0iQIcFT.png",
+      "declared_original_bytes": "447399",
+      "member_bytes": 447399,
+      "sha256": "1BE720DD12CD2309799AA34F23648FF142BF4B858F2F237B38C26171F432A5A5",
+      "width": 764,
+      "height": 1017
+    },
+    {
+      "slide": 3,
+      "layer": "",
+      "object_id": "f34a471f-b5ff-4d33-b173-757fb7a2d216",
+      "asset_guid": "54023ab7-fc64-497c-8688-404272505a1a",
+      "member": "story/media/R6JAuwQSVYk3.png",
+      "declared_original_bytes": "21469",
+      "member_bytes": 21469,
+      "sha256": "FD2E39090C9FEFE214250904FB1C7665701044FC8B45F5CE50A885D05299C8B9",
+      "width": 65,
+      "height": 1272
+    },
+    {
+      "slide": 4,
+      "layer": "",
+      "object_id": "1c2de13c-b47a-4025-84e0-37e5cb0cdd1c",
+      "asset_guid": "b5b4a301-87c7-4ca7-b2d7-1296eb3c23f8",
+      "member": "story/media/R6a1pzjU1DO5.png",
+      "declared_original_bytes": "24378",
+      "member_bytes": 11780,
+      "sha256": "C0540D4AF3EFF82828B9FB87D84BCD9F4DAD85E5A7A3671AD99129993BC0AC15",
+      "width": 52,
+      "height": 2048
+    },
+    {
+      "slide": 4,
+      "layer": "",
+      "object_id": "e88166ae-2601-4e30-854e-57ceb79f2a43",
+      "asset_guid": "d51ae60c-fd73-4f62-af04-56c5049c35b3",
+      "member": "story/media/R6oZYHQ7gW5s.png",
+      "declared_original_bytes": "316502",
+      "member_bytes": 316502,
+      "sha256": "3A3F62D99D293265C850A76E45356E5FB83AF95DD208F164BC324B04ECCB22AE",
+      "width": 491,
+      "height": 654
+    },
+    {
+      "slide": 5,
+      "layer": "",
+      "object_id": "81681631-6fdc-4aa7-bca4-99d517c0a794",
+      "asset_guid": "b5b4a301-87c7-4ca7-b2d7-1296eb3c23f8",
+      "member": "story/media/R6a1pzjU1DO5.png",
+      "declared_original_bytes": "24378",
+      "member_bytes": 11780,
+      "sha256": "C0540D4AF3EFF82828B9FB87D84BCD9F4DAD85E5A7A3671AD99129993BC0AC15",
+      "width": 52,
+      "height": 2048
+    },
+    {
+      "slide": 5,
+      "layer": "",
+      "object_id": "919db25c-8312-4779-9195-11605d77f64c",
+      "asset_guid": "0fbb4784-88d2-4e2c-8f9e-72ed3b928b0a",
+      "member": "story/media/R6i7KF1ZZDu8.png",
+      "declared_original_bytes": "422286",
+      "member_bytes": 422286,
+      "sha256": "30713828010F3829290E032FC0EF8416D7BFCA03277C003D2CE614C06F3010D6",
+      "width": 668,
+      "height": 668
+    },
+    {
+      "slide": 6,
+      "layer": "",
+      "object_id": "6b1aca60-51a0-401d-a1c6-24df61c55f44",
+      "asset_guid": "54023ab7-fc64-497c-8688-404272505a1a",
+      "member": "story/media/R6JAuwQSVYk3.png",
+      "declared_original_bytes": "21469",
+      "member_bytes": 21469,
+      "sha256": "FD2E39090C9FEFE214250904FB1C7665701044FC8B45F5CE50A885D05299C8B9",
+      "width": 65,
+      "height": 1272
+    },
+    {
+      "slide": 6,
+      "layer": "",
+      "object_id": "00347bb0-f101-4ebe-8ad8-113fdf619da5",
+      "asset_guid": "b0634282-84df-470d-aab5-6f5f0763eebf",
+      "member": "story/media/R66DAatV7kzi.png",
+      "declared_original_bytes": "485131",
+      "member_bytes": 485131,
+      "sha256": "67B5211C69E627CE307B0638B8CEE0FDB19B3748806BFA5B74B0D64D93717709",
+      "width": 579,
+      "height": 1364
+    },
+    {
+      "slide": 7,
+      "layer": "",
+      "object_id": "977d0db2-7f47-4557-bcc7-de1ceb38eb14",
+      "asset_guid": "c3ca5f67-1431-4218-95db-32d3c99818c1",
+      "member": "story/media/R5fof0iQIcFT.png",
+      "declared_original_bytes": "447399",
+      "member_bytes": 447399,
+      "sha256": "1BE720DD12CD2309799AA34F23648FF142BF4B858F2F237B38C26171F432A5A5",
+      "width": 764,
+      "height": 1017
+    },
+    {
+      "slide": 7,
+      "layer": "",
+      "object_id": "58f31a93-a1df-4c2a-a462-d3eeb92ddf00",
+      "asset_guid": "54023ab7-fc64-497c-8688-404272505a1a",
+      "member": "story/media/R6JAuwQSVYk3.png",
+      "declared_original_bytes": "21469",
+      "member_bytes": 21469,
+      "sha256": "FD2E39090C9FEFE214250904FB1C7665701044FC8B45F5CE50A885D05299C8B9",
+      "width": 65,
+      "height": 1272
+    },
+    {
+      "slide": 8,
+      "layer": "",
+      "object_id": "d2ae4ef2-f0bc-491a-8c05-85b664eec37b",
+      "asset_guid": "54023ab7-fc64-497c-8688-404272505a1a",
+      "member": "story/media/R6JAuwQSVYk3.png",
+      "declared_original_bytes": "21469",
+      "member_bytes": 21469,
+      "sha256": "FD2E39090C9FEFE214250904FB1C7665701044FC8B45F5CE50A885D05299C8B9",
+      "width": 65,
+      "height": 1272
+    },
+    {
+      "slide": 8,
+      "layer": "",
+      "object_id": "6a043b86-8d32-4297-a275-456c7efa6d9d",
+      "asset_guid": "b0634282-84df-470d-aab5-6f5f0763eebf",
+      "member": "story/media/R66DAatV7kzi.png",
+      "declared_original_bytes": "485131",
+      "member_bytes": 485131,
+      "sha256": "67B5211C69E627CE307B0638B8CEE0FDB19B3748806BFA5B74B0D64D93717709",
+      "width": 579,
+      "height": 1364
+    },
+    {
+      "slide": 9,
+      "layer": "",
+      "object_id": "0b07806a-295e-4460-aaa4-dd887e192135",
+      "asset_guid": "b5b4a301-87c7-4ca7-b2d7-1296eb3c23f8",
+      "member": "story/media/R6a1pzjU1DO5.png",
+      "declared_original_bytes": "24378",
+      "member_bytes": 11780,
+      "sha256": "C0540D4AF3EFF82828B9FB87D84BCD9F4DAD85E5A7A3671AD99129993BC0AC15",
+      "width": 52,
+      "height": 2048
+    },
+    {
+      "slide": 9,
+      "layer": "",
+      "object_id": "392008fd-5f96-4440-973b-626d3d2e8f81",
+      "asset_guid": "0fbb4784-88d2-4e2c-8f9e-72ed3b928b0a",
+      "member": "story/media/R6i7KF1ZZDu8.png",
+      "declared_original_bytes": "422286",
+      "member_bytes": 422286,
+      "sha256": "30713828010F3829290E032FC0EF8416D7BFCA03277C003D2CE614C06F3010D6",
+      "width": 668,
+      "height": 668
+    },
+    {
+      "slide": 10,
+      "layer": "",
+      "object_id": "595265ce-8d2b-44ce-adff-2915f376c2cf",
+      "asset_guid": "b5b4a301-87c7-4ca7-b2d7-1296eb3c23f8",
+      "member": "story/media/R6a1pzjU1DO5.png",
+      "declared_original_bytes": "24378",
+      "member_bytes": 11780,
+      "sha256": "C0540D4AF3EFF82828B9FB87D84BCD9F4DAD85E5A7A3671AD99129993BC0AC15",
+      "width": 52,
+      "height": 2048
+    },
+    {
+      "slide": 10,
+      "layer": "",
+      "object_id": "cf290d9b-a7a1-49fe-8c50-0bdd457934d8",
+      "asset_guid": "d51ae60c-fd73-4f62-af04-56c5049c35b3",
+      "member": "story/media/R6oZYHQ7gW5s.png",
+      "declared_original_bytes": "316502",
+      "member_bytes": 316502,
+      "sha256": "3A3F62D99D293265C850A76E45356E5FB83AF95DD208F164BC324B04ECCB22AE",
+      "width": 491,
+      "height": 654
+    },
+    {
+      "slide": 11,
+      "layer": "",
+      "object_id": "506ffce1-a9bb-4788-9adb-88cfba627935",
+      "asset_guid": "c3ca5f67-1431-4218-95db-32d3c99818c1",
+      "member": "story/media/R5fof0iQIcFT.png",
+      "declared_original_bytes": "447399",
+      "member_bytes": 447399,
+      "sha256": "1BE720DD12CD2309799AA34F23648FF142BF4B858F2F237B38C26171F432A5A5",
+      "width": 764,
+      "height": 1017
+    },
+    {
+      "slide": 11,
+      "layer": "",
+      "object_id": "efeb1565-71f7-42c7-9514-13f7d56a6188",
+      "asset_guid": "54023ab7-fc64-497c-8688-404272505a1a",
+      "member": "story/media/R6JAuwQSVYk3.png",
+      "declared_original_bytes": "21469",
+      "member_bytes": 21469,
+      "sha256": "FD2E39090C9FEFE214250904FB1C7665701044FC8B45F5CE50A885D05299C8B9",
+      "width": 65,
+      "height": 1272
+    },
+    {
+      "slide": 12,
+      "layer": "",
+      "object_id": "5ff28aa9-fde3-42c3-a980-3d105f8c6b54",
+      "asset_guid": "54023ab7-fc64-497c-8688-404272505a1a",
+      "member": "story/media/R6JAuwQSVYk3.png",
+      "declared_original_bytes": "21469",
+      "member_bytes": 21469,
+      "sha256": "FD2E39090C9FEFE214250904FB1C7665701044FC8B45F5CE50A885D05299C8B9",
+      "width": 65,
+      "height": 1272
+    },
+    {
+      "slide": 12,
+      "layer": "",
+      "object_id": "e91688be-ce79-4866-b183-47a8e6c104a6",
+      "asset_guid": "b0634282-84df-470d-aab5-6f5f0763eebf",
+      "member": "story/media/R66DAatV7kzi.png",
+      "declared_original_bytes": "485131",
+      "member_bytes": 485131,
+      "sha256": "67B5211C69E627CE307B0638B8CEE0FDB19B3748806BFA5B74B0D64D93717709",
+      "width": 579,
+      "height": 1364
+    },
+    {
+      "slide": 13,
+      "layer": "7dc5bbbf-e9c6-4a70-b156-2015d57100ca",
+      "object_id": "e8d6cc76-a0e8-4ad0-9fa2-267147ab6209",
+      "asset_guid": "ee6a4243-48ba-4529-9e49-1a3c4180ba11",
+      "member": "story/media/R5w8ukefvBS7.jpg",
+      "declared_original_bytes": "0",
+      "member_bytes": 18993,
+      "sha256": "EF519B2A95E41B3EA71E6EC300E8E73A489BCF640E183E8D7E07AEBDEDB7EFB8",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "slide": 13,
+      "layer": "6f5e941d-deeb-40f7-b9ff-e7e13a23ff0d",
+      "object_id": "011f405b-4efc-4eb1-9705-46a5b21ef1af",
+      "asset_guid": "2975c815-1233-4145-ace8-7a036be5b04c",
+      "member": "story/media/R5bQdcN3wRk5.jpg",
+      "declared_original_bytes": "0",
+      "member_bytes": 11203,
+      "sha256": "0B6922DAB3CB6CFD7B48A07EAB7FD5DF4676482C73A22F78CE40858AB9870240",
+      "width": 257,
+      "height": 338
+    }
+  ],
+  "internal_capture_directory": "{chatgpt-workspace}\\{project}\\work\\storycanvas-v031",
+  "limitations": "Checks establish that authored assets and initial quiz controls are present in StoryCanvas. They do not establish native pixel equivalence, interactive scoring, playback, all state transitions, or native acceptance of edited packages. A selected answer is rendered only when the source initial state requests it."
+}

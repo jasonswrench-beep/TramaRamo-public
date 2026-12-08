@@ -1,0 +1,240 @@
+{
+  "timestamp_utc": "2026-11-23T05:26:57.441186+00:00",
+  "core_sha256": "677ED4B6DB8177C794840C52932045F6EF9BB0D3A0B85571BDCABBBF1D9E5FCD",
+  "authored_sha256": "8C88D962094A067320F66172E34CD37D4C5F58C10CD0A2C5FB2EDDC661CB60D2",
+  "native_copy_sha256": "5E53B6BEA57E3F6E006594859FEDCA999E9E340DC7F7731E9CC83381ABB3D599",
+  "passed": true,
+  "native_version": "Articulate Storyline 360 x64 3.130.39111.0",
+  "observed_ui": [
+    "Generated course after duplication opened; Summary, Updated details copy, Updated details and Base remained",
+    "Updated details copy displayed the duplicated text, hid base content and showed00:08.50",
+    "Layer timeline displayed 00:08.50",
+    "Saved separately, closed, reopened, and selected Updated details again",
+    "Reopened course retained copy/original identities and order; selected copy retained duplicated text, hidden base and00:08.50"
+  ],
+  "inventory_equal": false,
+  "normalized_inventory_equal": true,
+  "inventory": [
+    {
+      "part": "story/slides/slide.xml",
+      "id": "b47fb0ca-2d21-4d30-a383-b54830f852fa",
+      "name": "Updated details",
+      "settings": {
+        "layoutG": "eba1aaff-dc15-4380-a6e2-073f7f994c2e",
+        "hideAllInheritable": "true",
+        "stop": "false",
+        "hideEnd": "true",
+        "pause": "true",
+        "modal": "true",
+        "seek": "auto",
+        "resetMode": "auto",
+        "presentAs": "Layer"
+      },
+      "timeline": {
+        "g": "456f8a03-95a0-4772-a7da-1505089f6f24",
+        "verG": "37be82c0-b86f-4f6e-8374-7a47255a35f5",
+        "min": "8500",
+        "visible": "true",
+        "hideAll": "true"
+      },
+      "objects": [
+        {
+          "id": "bd280ffd-f7f4-4fc2-8db8-26c8580caa6f",
+          "text": "Content on the new Details layer",
+          "bounds": {
+            "l": "100",
+            "t": "180",
+            "r": "1100",
+            "b": "280"
+          },
+          "timing": {
+            "start": "0",
+            "dur": "8500",
+            "untilEnd": "true"
+          }
+        }
+      ],
+      "base_text": [
+        "Base slide content"
+      ]
+    },
+    {
+      "part": "story/slides/slide.xml",
+      "id": "c3cc679f-0bbe-43a0-b460-490be0fded8f",
+      "name": "Updated details copy",
+      "settings": {
+        "layoutG": "eba1aaff-dc15-4380-a6e2-073f7f994c2e",
+        "hideAllInheritable": "true",
+        "stop": "false",
+        "hideEnd": "true",
+        "pause": "true",
+        "modal": "true",
+        "seek": "auto",
+        "resetMode": "auto",
+        "presentAs": "Layer"
+      },
+      "timeline": {
+        "g": "fa8a7912-cd64-4c8c-9e0a-bb8997fe74b2",
+        "verG": "ac29e5fc-8de6-482c-9e8a-174ec994ab00",
+        "min": "8500",
+        "visible": "true",
+        "hideAll": "true"
+      },
+      "objects": [
+        {
+          "id": "a0f9ab9a-6004-46e9-acd7-c40fe6523a4b",
+          "text": "Content on the new Details layer",
+          "bounds": {
+            "l": "100",
+            "t": "180",
+            "r": "1100",
+            "b": "280"
+          },
+          "timing": {
+            "start": "0",
+            "dur": "8500",
+            "untilEnd": "true"
+          }
+        }
+      ],
+      "base_text": [
+        "Base slide content"
+      ]
+    }
+  ],
+  "native_inventory": [
+    {
+      "part": "story/slides/slide.xml",
+      "id": "b47fb0ca-2d21-4d30-a383-b54830f852fa",
+      "name": "Updated details",
+      "settings": {
+        "layoutG": "eba1aaff-dc15-4380-a6e2-073f7f994c2e",
+        "hideAllInheritable": "true",
+        "stop": "false",
+        "hideEnd": "true",
+        "pause": "true",
+        "modal": "true",
+        "seek": "auto",
+        "resetMode": "auto",
+        "presentAs": "Layer"
+      },
+      "timeline": {
+        "g": "456f8a03-95a0-4772-a7da-1505089f6f24",
+        "verG": "37be82c0-b86f-4f6e-8374-7a47255a35f5",
+        "min": "8500",
+        "visible": "false",
+        "hideAll": "true"
+      },
+      "objects": [
+        {
+          "id": "bd280ffd-f7f4-4fc2-8db8-26c8580caa6f",
+          "text": "Content on the new Details layer",
+          "bounds": {
+            "l": "100",
+            "t": "180",
+            "r": "1100",
+            "b": "280"
+          },
+          "timing": {
+            "start": "0",
+            "dur": "8500",
+            "untilEnd": "true"
+          }
+        }
+      ],
+      "base_text": [
+        "Base slide content"
+      ]
+    },
+    {
+      "part": "story/slides/slide.xml",
+      "id": "c3cc679f-0bbe-43a0-b460-490be0fded8f",
+      "name": "Updated details copy",
+      "settings": {
+        "layoutG": "eba1aaff-dc15-4380-a6e2-073f7f994c2e",
+        "hideAllInheritable": "true",
+        "stop": "false",
+        "hideEnd": "true",
+        "pause": "true",
+        "modal": "true",
+        "seek": "auto",
+        "resetMode": "auto",
+        "presentAs": "Layer"
+      },
+      "timeline": {
+        "g": "fa8a7912-cd64-4c8c-9e0a-bb8997fe74b2",
+        "verG": "ac29e5fc-8de6-482c-9e8a-174ec994ab00",
+        "min": "8500",
+        "visible": "true",
+        "hideAll": "true"
+      },
+      "objects": [
+        {
+          "id": "a0f9ab9a-6004-46e9-acd7-c40fe6523a4b",
+          "text": "Content on the new Details layer",
+          "bounds": {
+            "l": "100",
+            "t": "180",
+            "r": "1100",
+            "b": "280"
+          },
+          "timing": {
+            "start": "0",
+            "dur": "8500",
+            "untilEnd": "true"
+          }
+        }
+      ],
+      "base_text": [
+        "Base slide content"
+      ]
+    }
+  ],
+  "editor_visibility_changes": [
+    {
+      "layer_id": "b47fb0ca-2d21-4d30-a383-b54830f852fa",
+      "authored": "true",
+      "native": "false",
+      "scope": "Unselected original after selecting copy in native editor; this does not establish runtime behavior"
+    }
+  ],
+  "duplicate_fresh_identity": true,
+  "duplicate_content_equal": true,
+  "deleted_layer_absent": true,
+  "deleted_layer_id": "ad0fef03-334e-4f5b-9ae9-69b5e5f42a54",
+  "source_layer_order": [
+    [
+      "b47fb0ca-2d21-4d30-a383-b54830f852fa",
+      "Updated details"
+    ],
+    [
+      "c3cc679f-0bbe-43a0-b460-490be0fded8f",
+      "Updated details copy"
+    ],
+    [
+      "d84ce3eb-7b84-41dd-8f62-4659832ff232",
+      "Summary"
+    ]
+  ],
+  "native_layer_order": [
+    [
+      "b47fb0ca-2d21-4d30-a383-b54830f852fa",
+      "Updated details"
+    ],
+    [
+      "c3cc679f-0bbe-43a0-b460-490be0fded8f",
+      "Updated details copy"
+    ],
+    [
+      "d84ce3eb-7b84-41dd-8f62-4659832ff232",
+      "Summary"
+    ]
+  ],
+  "observed_native_top_to_bottom": [
+    "Summary",
+    "Updated details copy",
+    "Updated details",
+    "Base slide"
+  ],
+  "limits": "One generated independent text-layer duplication workflow. Images are separately Core-tested, not native-accepted here. Native adds caches/defaults and rewrites rich font units. No exact font-size, general rendering, playback, triggers, assessment or publishing equivalence."
+}

@@ -1,0 +1,145 @@
+diff --git a/src/StoryCanvas.Core/StoryHtmlPlayerVerifier.cs b/src/StoryCanvas.Core/StoryHtmlPlayerVerifier.cs
+index 32e7e6a..efe11e1 100644
+--- a/src/StoryCanvas.Core/StoryHtmlPlayerVerifier.cs
++++ b/src/StoryCanvas.Core/StoryHtmlPlayerVerifier.cs
+@@ -47,9 +47,9 @@ public static class StoryHtmlPlayerVerifier
+                 physical.Add(file.Name, file);
+             }
+         }
+-        if (!required.SetEquals(physical.Keys) || assets == null) throw new InvalidDataException("The accessible-player folder is missing its closed top-level inventory.");
++        if (!required.SetEquals(physical.Keys)) throw new InvalidDataException("The accessible-player folder is missing its closed top-level inventory.");
+         var assetNames = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+-        foreach (var entry in assets.EnumerateFileSystemInfos())
++        foreach (var entry in assets?.EnumerateFileSystemInfos() ?? Enumerable.Empty<FileSystemInfo>())
+         {
+             RejectReparse(entry); if (entry is not FileInfo file || !assetNames.Add(entry.Name)) throw new InvalidDataException("The accessible-player assets contain a directory or case collision.");
+             var relative = "assets/" + file.Name; if (!AssetPath.IsMatch(relative)) throw new InvalidDataException("An accessible-player asset path is outside the hash-name contract."); physical.Add(relative, file);
+diff --git a/src/StoryCanvas.Core/StoryScorm12ResumeOutputVerifier.cs b/src/StoryCanvas.Core/StoryScorm12ResumeOutputVerifier.cs
+index ab98614..a50e1f2 100644
+--- a/src/StoryCanvas.Core/StoryScorm12ResumeOutputVerifier.cs
++++ b/src/StoryCanvas.Core/StoryScorm12ResumeOutputVerifier.cs
+@@ -57,9 +57,9 @@ public static partial class StoryScorm12Packaging
+                 actual.Add(file.Name, file);
+             }
+         }
+-        if (assets == null || !required.SetEquals(actual.Keys))
++        if (!required.SetEquals(actual.Keys))
+             throw new InvalidDataException("The resume output is missing its closed root inventory.");
+-        foreach (var entry in assets.EnumerateFileSystemInfos())
++        foreach (var entry in assets?.EnumerateFileSystemInfos() ?? Enumerable.Empty<FileSystemInfo>())
+         {
+             RejectScoReparse(entry);
+             var relative = "assets/" + entry.Name;
+diff --git a/src/StoryCanvas.Core/StoryScorm12ScoExportVerifier.cs b/src/StoryCanvas.Core/StoryScorm12ScoExportVerifier.cs
+index aebcead..e3fd243 100644
+--- a/src/StoryCanvas.Core/StoryScorm12ScoExportVerifier.cs
++++ b/src/StoryCanvas.Core/StoryScorm12ScoExportVerifier.cs
+@@ -59,9 +59,9 @@ public static partial class StoryScorm12Packaging
+                 actual.Add(file.Name, file);
+             }
+         }
+-        if (assets == null || !required.SetEquals(actual.Keys))
++        if (!required.SetEquals(actual.Keys))
+             throw new InvalidDataException("The runtime output is missing its closed root inventory.");
+-        foreach (var entry in assets.EnumerateFileSystemInfos())
++        foreach (var entry in assets?.EnumerateFileSystemInfos() ?? Enumerable.Empty<FileSystemInfo>())
+         {
+             RejectScoReparse(entry);
+             var relative = "assets/" + entry.Name;
+diff --git a/tests/StoryCanvas.InitialStateChecks/Program.cs b/tests/StoryCanvas.InitialStateChecks/Program.cs
+index 031bd39..9771c1e 100644
+--- a/tests/StoryCanvas.InitialStateChecks/Program.cs
++++ b/tests/StoryCanvas.InitialStateChecks/Program.cs
+@@ -42,7 +42,7 @@ internal static class InitialStateUIChecks
+         }
+         StoryProject CustomStateful()
+         {
+-            var p=Stateful();var part=p.Slides.Single().PartName;var xml=XDocument.Parse(Encoding.UTF8.GetString(p.GetPackagePartBytes(part)).TrimStart('\uFEFF'));var owner=xml.Descendants().Single(n=>n.Attribute("initState")!=null);var state=owner.Elements().Single(e=>e.Name.LocalName=="stateLst").Elements().Single(e=>(string?)e.Attribute("name")=="Hover");state.SetAttributeValue("name","CourseReview_7B2D9F");state.Elements().Single(e=>e.Name.LocalName=="shapeLst").Elements().Single(e=>(string?)e.Attribute("g")==((string?)state.Attribute("defG"))).SetAttributeValue("name","Artwork");p.ApplyPackageChanges(new Dictionary<string,byte[]>{{part,Encoding.UTF8.GetBytes(xml.ToString(SaveOptions.DisableFormatting))}},new Dictionary<string,byte[]>(),[]);var file=Path.Combine(temporary,"custom-stateful-"+Guid.NewGuid().ToString("N")+".story");p.SaveCopy(file);return StoryProject.Open(file);
++            var p=Stateful();var part=p.Slides.Single().PartName;var xml=XDocument.Parse(Encoding.UTF8.GetString(p.GetPackagePartBytes(part)).TrimStart('\uFEFF'));var owner=xml.Descendants().Single(n=>n.Name.LocalName=="btn"&&n.Attribute("initState")!=null);var state=owner.Elements().Single(e=>e.Name.LocalName=="stateLst").Elements().Single(e=>(string?)e.Attribute("name")=="Hover");state.SetAttributeValue("name","CourseReview_7B2D9F");state.Elements().Single(e=>e.Name.LocalName=="shapeLst").Elements().Single(e=>(string?)e.Attribute("g")==((string?)state.Attribute("defG"))).SetAttributeValue("name","Artwork");p.ApplyPackageChanges(new Dictionary<string,byte[]>{{part,Encoding.UTF8.GetBytes(xml.ToString(SaveOptions.DisableFormatting))}},new Dictionary<string,byte[]>(),[]);var file=Path.Combine(temporary,"custom-stateful-"+Guid.NewGuid().ToString("N")+".story");p.SaveCopy(file);return StoryProject.Open(file);
+         }
+         Select();
+         Check("Actual initial Hidden action retains selected editable Normal artwork and saves one Undo", () =>
+diff --git a/tests/StoryCanvas.NewProjectChecks/Program.cs b/tests/StoryCanvas.NewProjectChecks/Program.cs
+index ffabe53..846fbf2 100644
+--- a/tests/StoryCanvas.NewProjectChecks/Program.cs
++++ b/tests/StoryCanvas.NewProjectChecks/Program.cs
+@@ -29,7 +29,7 @@ internal static class NewProjectUIChecks
+         XNamespace ns = "http://schemas.microsoft.com/winfx/2006/xaml/presentation"; XNamespace x = "http://schemas.microsoft.com/winfx/2006/xaml";
+         var xml = XDocument.Load(Path.Combine(root, "src/StoryCanvas.App/App.xaml"));
+         app.Resources = (ResourceDictionary)XamlReader.Parse(new XElement(ns + "ResourceDictionary", new XAttribute(XNamespace.Xmlns + "x", x), xml.Root!.Element(ns + "Application.Resources")!.Elements()).ToString());
+-        var window = new MainWindow { Width = 1440, Height = 900 }; _observedWindow = window; Set(window, "_readObjectClipboard", new Func<string?>(() => null));
++        var window = new MainWindow { Width = 1440, Height = 900 }; _observedWindow = window; new System.Windows.Interop.WindowInteropHelper(window).EnsureHandle(); Set(window, "_readObjectClipboard", new Func<string?>(() => null));
+         var serial = 0; string Next() => Path.Combine(temporary, "new-" + (++serial) + ".story");
+         void Options(string title = "Independent course") => Set(window, "_showNewProjectDialog", new Func<NewProjectDialog, bool?>(d => { d.TitleInput.Text = title; d.SceneInput.Text = "Introduction"; d.SlideInput.Text = "Welcome"; return d.TryAccept(); }));
+         void Destination(string? path) => Set(window, "_pickNewProjectPath", new Func<string, string?>(_ => path));
+diff --git a/tests/initial-state/Program.cs b/tests/initial-state/Program.cs
+index bde94d7..399f561 100644
+--- a/tests/initial-state/Program.cs
++++ b/tests/initial-state/Program.cs
+@@ -111,7 +111,7 @@ Check("Existing state order moves complete native blocks and keeps Normal first"
+ Check("One complete mapped state duplicates with fresh local identities and shared resources",()=>
+ {
+     var shared=Guid.NewGuid().ToString();var p=Alter(Stateful(),n=>{var state=n.Elements().Single(e=>e.Name.LocalName=="stateLst").Elements().Single(e=>(string?)e.Attribute("name")=="Hover");state.SetAttributeValue("sharedStyleG",shared);});var item=p.Slides.Single().Objects.Single();var original=p.GetPackagePartBytes(item.PartName);var before=Xml(p);var owner=Node(before,item.Id);var source=new XElement(owner.Elements().Single(e=>e.Name.LocalName=="stateLst").Elements().Single(e=>(string?)e.Attribute("name")=="Hover"));
+-    Require(p.GetDuplicableStateNames(item).SequenceEqual(new[]{"Normal","Hover","Selected"}) && p.CanDuplicateObjectState(item,"Hover"),"Closed state duplication capability is wrong");var name=p.DuplicateObjectState(item,"Hover"," Review ");Require(name=="CourseReview_7B2D9F","Duplicate name was not normalized");var current=p.Slides.Single().Objects.Single();Require(current.StateNames.SequenceEqual(new[]{"Normal","Hover","CourseReview_7B2D9F","Selected"}) && current.InitialState=="Normal" && current.StateTexts["CourseReview_7B2D9F"].Text=="HOVER" && current.StateAppearances["CourseReview_7B2D9F"].FillColor=="#4B86B4","Duplicated state did not refresh its complete source-backed model");
++    Require(p.GetDuplicableStateNames(item).SequenceEqual(new[]{"Normal","Hover","Selected"}) && p.CanDuplicateObjectState(item,"Hover"),"Closed state duplication capability is wrong");var name=p.DuplicateObjectState(item,"Hover"," CourseReview_7B2D9F ");Require(name=="CourseReview_7B2D9F","Duplicate name was not normalized");var current=p.Slides.Single().Objects.Single();Require(current.StateNames.SequenceEqual(new[]{"Normal","Hover","CourseReview_7B2D9F","Selected"}) && current.InitialState=="Normal" && current.StateTexts["CourseReview_7B2D9F"].Text=="HOVER" && current.StateAppearances["CourseReview_7B2D9F"].FillColor=="#4B86B4","Duplicated state did not refresh its complete source-backed model");
+     var afterOwner=Node(Xml(p),item.Id);var states=afterOwner.Elements().Single(e=>e.Name.LocalName=="stateLst").Elements().ToArray();var clone=states.Single(e=>(string?)e.Attribute("name")=="CourseReview_7B2D9F");var sourceIds=source.DescendantsAndSelf().Attributes().Where(a=>a.Name.Namespace==XNamespace.None && a.Name.LocalName is "g" or "verG").Select(a=>a.Value).ToArray();var cloneIds=clone.DescendantsAndSelf().Attributes().Where(a=>a.Name.Namespace==XNamespace.None && a.Name.LocalName is "g" or "verG").Select(a=>a.Value).ToArray();Require(sourceIds.Length==cloneIds.Length && cloneIds.Distinct(StringComparer.OrdinalIgnoreCase).Count()==cloneIds.Length && !cloneIds.Intersect(sourceIds,StringComparer.OrdinalIgnoreCase).Any() && (string?)clone.Attribute("sharedStyleG")==shared,"Duplicate reused a local identity or changed a shared resource reference");
+     var normalized=new XElement(clone);var reverse=cloneIds.Select((id,index)=>(id,sourceIds[index])).ToDictionary(pair=>pair.id,pair=>pair.Item2,StringComparer.OrdinalIgnoreCase);foreach(var attribute in normalized.DescendantsAndSelf().Attributes())if(reverse.TryGetValue(attribute.Value,out var sourceId))attribute.Value=sourceId;normalized.SetAttributeValue("name","Hover");Require(XNode.DeepEquals(normalized,source) && XNode.DeepEquals(states[0],owner.Elements().Single(e=>e.Name.LocalName=="stateLst").Elements().ElementAt(0)) && XNode.DeepEquals(states[1],source),"Duplicate changed unknown state payload or existing blocks");
+     var saved=Next();p.SaveCopy(saved);var reopened=StoryProject.Open(saved).Slides.Single().Objects.Single();Require(reopened.StateNames.SequenceEqual(new[]{"Normal","Hover","CourseReview_7B2D9F","Selected"}) && reopened.StateTexts["CourseReview_7B2D9F"].Text=="HOVER","Duplicated state did not save/reopen");p.Undo();Require(!p.CanUndo && original.SequenceEqual(p.GetPackagePartBytes(item.PartName)),"State duplication was not one exact Undo");p.Redo();Require(p.Slides.Single().Objects.Single().StateNames.Contains("CourseReview_7B2D9F"),"State duplication Redo failed");
+@@ -143,7 +143,7 @@ Check("Current, referenced and Normal stored states reject deletion before mutat
+ Check("One closed custom state renames without rewriting artwork, identities or sibling states",()=>
+ {
+     var p=CustomStateful();var item=p.Slides.Single().Objects.Single();var original=p.GetPackagePartBytes(item.PartName);var before=Xml(p);var owner=Node(before,item.Id);var states=owner.Elements().Single(e=>e.Name.LocalName=="stateLst").Elements().ToArray();var expected=new XElement(states.Single(e=>(string?)e.Attribute("name")=="CourseReview_7B2D9F"));expected.SetAttributeValue("name","CourseRevisited_7B2D9F");var siblings=states.Where(e=>(string?)e.Attribute("name")!="CourseReview_7B2D9F").ToDictionary(e=>(string)e.Attribute("name")!,e=>new XElement(e));
+-    Require(p.GetRenamableStateNames(item).SequenceEqual(new[]{"CourseReview_7B2D9F"}) && p.CanRenameObjectState(item,"CourseReview_7B2D9F") && !p.CanRenameObjectState(item,"Selected"),"Custom-state rename capability exposed built-in or missing states");p.RenameObjectState(item,"CourseReview_7B2D9F"," Revisited ");var current=p.Slides.Single().Objects.Single();Require(current.StateNames.SequenceEqual(new[]{"Normal","CourseRevisited_7B2D9F","Selected"}) && current.InitialState=="Normal" && current.StatePreviews.ContainsKey("CourseRevisited_7B2D9F") && !current.StatePreviews.ContainsKey("CourseReview_7B2D9F"),"Custom-state rename did not refresh exact state models");var afterStates=Node(Xml(p),item.Id).Elements().Single(e=>e.Name.LocalName=="stateLst").Elements().ToArray();Require(XNode.DeepEquals(afterStates.Single(e=>(string?)e.Attribute("name")=="CourseRevisited_7B2D9F"),expected) && afterStates.Where(e=>(string?)e.Attribute("name")!="CourseRevisited_7B2D9F").All(e=>XNode.DeepEquals(e,siblings[(string)e.Attribute("name")!])),"Custom-state rename rewrote artwork, identities or siblings");
++    Require(p.GetRenamableStateNames(item).SequenceEqual(new[]{"CourseReview_7B2D9F"}) && p.CanRenameObjectState(item,"CourseReview_7B2D9F") && !p.CanRenameObjectState(item,"Selected"),"Custom-state rename capability exposed built-in or missing states");p.RenameObjectState(item,"CourseReview_7B2D9F"," CourseRevisited_7B2D9F ");var current=p.Slides.Single().Objects.Single();Require(current.StateNames.SequenceEqual(new[]{"Normal","CourseRevisited_7B2D9F","Selected"}) && current.InitialState=="Normal" && current.StatePreviews.ContainsKey("CourseRevisited_7B2D9F") && !current.StatePreviews.ContainsKey("CourseReview_7B2D9F"),"Custom-state rename did not refresh exact state models");var afterStates=Node(Xml(p),item.Id).Elements().Single(e=>e.Name.LocalName=="stateLst").Elements().ToArray();Require(XNode.DeepEquals(afterStates.Single(e=>(string?)e.Attribute("name")=="CourseRevisited_7B2D9F"),expected) && afterStates.Where(e=>(string?)e.Attribute("name")!="CourseRevisited_7B2D9F").All(e=>XNode.DeepEquals(e,siblings[(string)e.Attribute("name")!])),"Custom-state rename rewrote artwork, identities or siblings");
+     var saved=Next();p.SaveCopy(saved);Require(StoryProject.Open(saved).Slides.Single().Objects.Single().StateNames.SequenceEqual(new[]{"Normal","CourseRevisited_7B2D9F","Selected"}),"Custom-state rename did not save/reopen");p.Undo();Require(!p.CanUndo && original.SequenceEqual(p.GetPackagePartBytes(item.PartName)),"Custom-state rename was not one exact Undo");p.RenameObjectState(p.Slides.Single().Objects.Single(),"CourseReview_7B2D9F","CourseReview_7B2D9F");Require(p.CanRedo && !p.CanUndo,"Custom-state rename no-op consumed Redo");p.Redo();Require(p.Slides.Single().Objects.Single().StateNames.Contains("CourseRevisited_7B2D9F"),"Custom-state rename Redo failed");
+ });
+ Check("Custom-state rename updates its initial-state reference in the same exact Undo",()=>
+diff --git a/tests/package-history/Program.cs b/tests/package-history/Program.cs
+index 1200ba3..86c12e5 100644
+--- a/tests/package-history/Program.cs
++++ b/tests/package-history/Program.cs
+@@ -769,6 +769,44 @@ Check("Accessible HTML export plan is detached, explicitly scoped and descriptio
+     var staleDestination=Path.Combine(root,"html-stale-"+(++serial));resolved.UpdateText(resolved.Slides[0].Objects.Single(item=>item.Id==text),"Changed after plan");Reject(()=>resolved.WriteAccessibleHtmlExport(resolvedPlan,staleDestination));Require(!Directory.Exists(staleDestination),"Stale HTML plan created output");resolved.Undo();Require(!resolved.IsDirty&&!resolved.CanUndo,"Writer stale-plan fixture did not restore source state");
+     Require(beforeStory.SequenceEqual(p.GetPackagePartBytes(StoryName))&&beforeSlide.SequenceEqual(p.GetPackagePartBytes(One))&&beforeMedia.SequenceEqual(p.GetPackagePartBytes(mediaPart))&&!p.IsDirty&&!p.CanUndo,"HTML export planning changed package bytes or history");
+ });
++Check("Zero-asset accessible HTML export verifies through player, player ZIP, SCO and resume SCORM folders and archives",()=>
++{
++    // A course with no image, media or audio asset must pass every independent verifier. The static writer creates an empty assets
++    // directory; the player and SCORM writers copy files only, so the verifiers must not demand a directory that is never written.
++    // Found by the WPF export-dialog case: StoryHtmlPlayerVerifier, StoryScorm12ResumeOutputVerifier and StoryScorm12ScoExportVerifier
++    // rejected such a course with "missing its closed ... inventory".
++    const string text="11111111-1111-4111-8111-11111111111a",identifier="ZeroAsset_2026.1";
++    var source=$"<sld g='one' name='One'><shapeLst><textBox g='{text}' name='Heading' acc='true' zOrder='0'><loc l='10' t='10' r='310' b='60'/><text>Welcome</text><plain>Welcome</plain></textBox></shapeLst></sld>";
++    var p=Open(Plan((One,source)));
++    var plan=p.CreateAccessibleHtmlExportPlan([p.Slides[0]],new Dictionary<StoryHtmlDescriptionKey,string>());
++    Require(!plan.HasUnresolvedInclusion&&plan.Slides.Single().Objects.Count==1&&plan.Slides.Single().Objects[0].ImagePartName==null,"Zero-asset fixture has an asset or an unresolved inclusion decision");
++    var staticDirectory=Path.Combine(root,"zero-asset-static-"+(++serial));var written=p.WriteAccessibleHtmlExport(plan,staticDirectory);var verified=StoryHtmlExportVerifier.Verify(staticDirectory);
++    var staticFiles=new[]{"index.html","integrity.json","manifest.json","styles.css"};
++    Require(written.Files.Select(file=>file.RelativePath).OrderBy(path=>path,StringComparer.Ordinal).SequenceEqual(staticFiles)&&verified.SlideCount==1&&verified.Files.Select(file=>file.RelativePath).OrderBy(path=>path,StringComparer.Ordinal).SequenceEqual(staticFiles),"Zero-asset static export lost its closed four-file inventory");
++
++    var playerPlan=StoryHtmlPlayerPackaging.CreatePlan(staticDirectory,StoryHtmlPlayerRuntime.GetScript());
++    var playerDirectory=Path.Combine(root,"zero-asset-player-"+(++serial));var player=StoryHtmlPlayerPackagingWriter.WriteFresh(playerPlan,playerDirectory);var playerVerified=StoryHtmlPlayerVerifier.Verify(playerDirectory);
++    Require(playerVerified.SlideCount==1&&playerVerified.Files.Select(file=>file.RelativePath).SequenceEqual(new[]{"index.html","integrity.json","manifest.json","player-policy.json","storycanvas-player.js","styles.css"})&&playerVerified.Files.Select(file=>(file.RelativePath,file.Size,file.Sha256)).SequenceEqual(player.Files.Select(file=>(file.RelativePath,file.Size,file.Sha256))),"Zero-asset player folder did not independently verify with its exact closed inventory");
++    var playerZip=Path.Combine(root,"zero-asset-player-"+(++serial)+".zip");var playerArchive=StoryHtmlPlayerArchive.WriteFresh(playerDirectory,playerZip);var playerArchiveVerified=StoryHtmlPlayerArchive.Verify(playerZip);
++    Require(playerArchive.Sha256==Hash(playerZip)&&playerArchiveVerified.Sha256==playerArchive.Sha256&&playerArchiveVerified.Player.SlideCount==1&&playerArchiveVerified.Player.Files.SequenceEqual(playerVerified.Files),"Zero-asset player ZIP did not independently verify to the same exact player evidence");
++
++    var scorm=StoryScorm12Packaging.CreatePlan(staticDirectory,identifier,"Zero asset course");var scoPlan=StoryScorm12Packaging.CreateScoExportPlan(scorm,StoryScorm12Packaging.GetRuntimeScript());
++    var scoDirectory=Path.Combine(root,"zero-asset-sco-"+(++serial));var scoWritten=StoryScorm12Packaging.WriteScoExport(scoPlan,StoryScorm12Packaging.RenderScoBootstrap(scoPlan),scoDirectory);var scoVerified=StoryScorm12Packaging.VerifyScoExport(scoDirectory);
++    Require(scoVerified.Directory==scoDirectory&&scoVerified.CourseIdentifier==identifier&&scoVerified.LaunchHref=="index.html"&&!scoWritten.Files.Any(file=>file.RelativePath.StartsWith("assets/",StringComparison.Ordinal)),"Zero-asset SCO export did not independently verify with its exact identity and no asset files");
++    var scoZip=Path.Combine(root,"zero-asset-sco-"+(++serial)+".zip");var scoPackaged=StoryScorm12Packaging.WriteScoArchive(StoryScorm12Packaging.CreateScoPackagePlan(scoDirectory),scoZip);Require(scoPackaged.DestinationPath==scoZip&&scoPackaged.Sha256==Hash(scoZip),"Zero-asset SCO archive lost its exact path or bytes");
++
++    var integration=StoryScorm12Packaging.CreateResumeIntegrationPlan(scoPlan,StoryScorm12Packaging.GetLocationScript());var bootstrap=StoryScorm12Packaging.RenderResumeBootstrap(integration);var outputPlan=StoryScorm12Packaging.CreateResumeOutputPlan(integration,bootstrap);var metadata=StoryScorm12Packaging.RenderResumeRuntimeMetadata(outputPlan);
++    var resumeDirectory=Path.Combine(root,"zero-asset-resume-"+(++serial));var resumeWritten=StoryScorm12Packaging.WriteResumeOutput(outputPlan,metadata,resumeDirectory);var resumeVerified=StoryScorm12Packaging.VerifyResumeOutput(resumeWritten.DestinationDirectory);
++    var resumeZip=Path.Combine(root,"zero-asset-resume-"+(++serial)+".zip");var resumeArchive=StoryScorm12Packaging.WriteResumeArchive(StoryScorm12Packaging.CreateResumePackagePlan(resumeVerified.Directory),resumeZip);var resumeArchiveVerified=StoryScorm12Packaging.VerifyResumeArchive(resumeArchive.DestinationPath);
++    Require(resumeVerified.CourseIdentifier==identifier&&resumeArchive.Sha256==Hash(resumeZip)&&resumeArchiveVerified.ArchiveSha256==resumeArchive.Sha256&&resumeArchiveVerified.Runtime.CourseIdentifier==identifier,"Zero-asset SCORM resume folder or archive lost exact identity or bytes");
++
++    // The inventory stays closed: an undeclared asset file or an unexpected directory is still rejected, so the missing assets directory
++    // is accepted only when no asset is declared or present.
++    var undeclared=Path.Combine(root,"zero-asset-player-undeclared-"+(++serial));Directory.CreateDirectory(Path.Combine(undeclared,"assets"));foreach(var file in Directory.EnumerateFiles(playerDirectory))File.Copy(file,Path.Combine(undeclared,Path.GetFileName(file)));
++    File.WriteAllBytes(Path.Combine(undeclared,"assets",new string('0',64)+".png"),[137,80,78,71,13,10,26,10]);Reject(()=>StoryHtmlPlayerVerifier.Verify(undeclared));
++    var extraDirectory=Path.Combine(root,"zero-asset-player-extra-"+(++serial));Directory.CreateDirectory(Path.Combine(extraDirectory,"extra"));foreach(var file in Directory.EnumerateFiles(playerDirectory))File.Copy(file,Path.Combine(extraDirectory,Path.GetFileName(file)));Reject(()=>StoryHtmlPlayerVerifier.Verify(extraDirectory));
++    Require(StoryHtmlPlayerVerifier.Verify(playerDirectory).Files.SequenceEqual(playerVerified.Files),"Closed-inventory tamper checks changed the verified zero-asset player");
++});
+ Check("Recovery snapshots plan and atomically publish an app-owned reopenable pair without marking saved",()=>
+ {
+     var p=Open();var sourceHash=Hash(p.FilePath);var sourceSize=new FileInfo(p.FilePath).Length;var original=p.GetPackagePartBytes(One);var recoveryRoot=Path.Combine(root,"recovery-fixture-"+(++serial),"StoryCanvas","Recovery");Directory.CreateDirectory(recoveryRoot);

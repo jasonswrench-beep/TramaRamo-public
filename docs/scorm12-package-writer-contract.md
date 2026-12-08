@@ -1,0 +1,9 @@
+# SCORM 1.2 static-asset archive writer — UNTESTED SOURCE
+
+`StoryScorm12Packaging.WriteStaticAssetArchive()` accepts only the exact live package-plan instance attested by `CreatePlan()`. It first renders and reverifies the detached manifest, requires one fresh local `.zip` destination outside the verified source folder, rejects existing/root/missing-parent/reparse paths, and never overwrites an output.
+
+The writer creates one owned sibling staging file, writes `imsmanifest.xml` first and then every verified static content file in exact ordinal plan order. Every entry uses no compression, a fixed 1980-01-01 timestamp and zero external attributes. The manifest uses its exact no-BOM UTF-8 bytes; source files are reread under the plan's size/SHA-256 evidence. The completed staging archive is reopened and checked for exact order, names, sizes, hashes and metadata. The source folder/manifest and staging hash are checked again immediately before an atomic no-overwrite rename. Failure removes only the owned staging file.
+
+The result retains final archive size/SHA-256, manifest size/SHA-256 and exact entry evidence. Repeated writes from the same plan must be byte-identical. The verified HTML source folder and any `.story` project remain unchanged. Focused disposable PackageHistory source covers exact bytes/order/timestamps, deterministic repeated output, forged/stale plans, invalid/existing/inside-source targets and staging cleanup.
+
+This archive still contains a static `adlcp:scormtype="asset"` resource. It is not labeled a SCO, does not locate an LMS API, and reports no completion, score or resume state. The local XSD dependency files named by the manifest are not yet bundled, so this is explicitly not claimed as a conformant Package Interchange File. No browser launch, LMS import/validation, upload, course publication or external message occurs. C# compilation, Windows filesystem failure injection, XSD validation and LMS testing remain pending.

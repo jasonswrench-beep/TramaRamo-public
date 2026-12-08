@@ -1,0 +1,244 @@
+{
+  "timestamp_utc": "2026-11-22T15:28:24.9618546+00:00",
+  "app_sha256": "21D43FE3BDB6E6F8F542A0A9324ACC6E0DA036A47D68FE05136E9369A01CFB24",
+  "core_sha256": "2F431433AEDFE456FD24B70AF67716464E50045DCDDA2BD05AA662C54B332275",
+  "passed": 18,
+  "failed": 0,
+  "checks": [
+    {
+      "Name": "Call Center opens in course overview with 19 readable, nonoverlapping scene cards",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Course connections use only orthogonal segments and point into their real destination scenes",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Default course view shows outgoing routes; incoming and All connections are opt-in",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Scene drilldown and Back preserve scene identity and selected slide",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Focused slides default to outgoing routes and retain honest external-scene portals",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Focused incoming toggle exposes real return routes without cluttering the default view",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Forward incoming routes remain forward when their portal is drawn below the target",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Explicit route activation selects its exact non-first target slide",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Scene-target route activation focuses the scene without guessing an entry slide",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Conditional and Else routes expose readable source and condition context",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Course search exposes matching slide cards and clearing it restores the overview",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Course zoom changes scale while Fit width keeps scene labels readable",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "View changes retain unapplied slide-name drafts",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Course inspection leaves Call Center bytes and edit state unchanged",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "One-scene M5 quiz opens directly into its 13-slide scene focus",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Relative Next route candidates remain clearly labeled as inferred",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "Selecting and opening a focused slide enters the normal editor",
+      "Passed": true,
+      "Detail": "Passed"
+    },
+    {
+      "Name": "One-scene inspection preserves original quiz bytes and clean edit state",
+      "Passed": true,
+      "Detail": "Passed"
+    }
+  ],
+  "measurements": [
+    {
+      "view": "call-center-overview",
+      "scenes": 19,
+      "map_width": 814,
+      "map_height": 2160,
+      "scale": 1,
+      "viewport_width": 949,
+      "cards": [
+        {
+          "x": 0,
+          "y": 26,
+          "width": 218,
+          "height": 128
+        },
+        {
+          "x": 266,
+          "y": 26,
+          "width": 218,
+          "height": 128
+        },
+        {
+          "x": 0,
+          "y": 232,
+          "width": 218,
+          "height": 128
+        },
+        {
+          "x": 532,
+          "y": 26,
+          "width": 218,
+          "height": 128
+        },
+        {
+          "x": 266,
+          "y": 232,
+          "width": 218,
+          "height": 128
+        },
+        {
+          "x": 266,
+          "y": 410,
+          "width": 218,
+          "height": 128
+        },
+        {
+          "x": 532,
+          "y": 232,
+          "width": 218,
+          "height": 128
+        },
+        {
+          "x": 532,
+          "y": 410,
+          "width": 218,
+          "height": 128
+        },
+        {
+          "x": 532,
+          "y": 588,
+          "width": 218,
+          "height": 128
+        },
+        {
+          "x": 0,
+          "y": 794,
+          "width": 218,
+          "height": 128
+        },
+        {
+          "x": 0,
+          "y": 972,
+          "width": 218,
+          "height": 128
+        },
+        {
+          "x": 266,
+          "y": 794,
+          "width": 218,
+          "height": 128
+        },
+        {
+          "x": 532,
+          "y": 794,
+          "width": 218,
+          "height": 128
+        },
+        {
+          "x": 532,
+          "y": 972,
+          "width": 218,
+          "height": 128
+        },
+        {
+          "x": 0,
+          "y": 1178,
+          "width": 218,
+          "height": 128
+        },
+        {
+          "x": 0,
+          "y": 1356,
+          "width": 218,
+          "height": 128
+        },
+        {
+          "x": 0,
+          "y": 1534,
+          "width": 218,
+          "height": 128
+        },
+        {
+          "x": 0,
+          "y": 1712,
+          "width": 218,
+          "height": 128
+        },
+        {
+          "x": 0,
+          "y": 1970,
+          "width": 218,
+          "height": 128
+        }
+      ]
+    },
+    {
+      "view": "connection-filter",
+      "outgoing_edges": 1,
+      "incoming_enabled_edges": 9,
+      "all_edges": 36
+    }
+  ],
+  "internal_captures": [
+    "{chatgpt-workspace}\\{project}\\work\\storycanvas-v07-flow\\call-center-course-overview.png",
+    "{chatgpt-workspace}\\{project}\\work\\storycanvas-v07-flow\\call-center-all-connections.png",
+    "{chatgpt-workspace}\\{project}\\work\\storycanvas-v07-flow\\call-center-menu-scene-focus.png",
+    "{chatgpt-workspace}\\{project}\\work\\storycanvas-v07-flow\\call-center-menu-selected-slide.png",
+    "{chatgpt-workspace}\\{project}\\work\\storycanvas-v07-flow\\call-center-menu-incoming-enabled.png",
+    "{chatgpt-workspace}\\{project}\\work\\storycanvas-v07-flow\\call-center-forward-incoming-portal.png",
+    "{chatgpt-workspace}\\{project}\\work\\storycanvas-v07-flow\\call-center-explicit-route-target.png",
+    "{chatgpt-workspace}\\{project}\\work\\storycanvas-v07-flow\\call-center-conditional-routes.png",
+    "{chatgpt-workspace}\\{project}\\work\\storycanvas-v07-flow\\m5-single-scene-flow.png"
+  ],
+  "approach": "In-process actual WPF components at 1280 x 800 client area, normal dispatcher context, real event handlers and navigation models. No native OS or vendor-app automation.",
+  "limitations": "Structural readability and routing checks do not certify pixel equivalence, native Storyline layout coordinates, executed route conditions, playback or native package acceptance. Scene destinations retain unresolved entry-slide semantics."
+}

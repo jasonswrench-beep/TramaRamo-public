@@ -1,0 +1,11 @@
+# Recovery snapshot plan — UNTESTED SOURCE
+
+`StoryProject.CreateRecoverySnapshotPlan()` is the first recovery increment. It accepts only a dirty open project, verifies that the original `.story` bytes still match the hash captured at open, and attests the exact private current project snapshot. It does not save or serialize anything.
+
+The caller supplies a nonempty recovery GUID and a UTC timestamp bounded to years 2000–2100. The recovery root must already exist, must end in `StoryCanvas/Recovery`, and neither it nor any existing ancestor may be a symbolic link or reparse point. The plan derives one new snapshot-directory name only from a lowercase source-hash prefix and the GUID; `recovery.story` and `recovery.json` are fixed children. The source path can never be the target; any existing file or directory at the derived snapshot directory rejects. This directory boundary lets the later writer promote the complete pair with one atomic rename.
+
+Detached evidence contains source path/size/SHA-256, recovery identity/time/root/targets, and every changed package part in ordinal order. Each part is classified as Added, Modified or Removed. Added/modified parts retain current size/SHA-256; removed parts retain exact names with zero size and an empty content hash. The nonremoved changed payload is capped at 512 MiB, names/counts retain package-safety bounds, and a canonical source/change record produces the snapshot SHA-256. The full private snapshot is retained only in an in-memory attestation for a later writer.
+
+Planning creates no directory, `.story`, metadata or temporary file. It does not call `SaveCopy`, alter package bytes, mark the project saved, clear dirty state, or change Undo/Redo. It adds no timer, background task, startup scan, recovery UI, retention cleanup or crash handler. The separate writer accepts only the exact attested plan, rechecks source/project state, writes new app-owned staging files and never overwrites the opened source.
+
+The focused disposable PackageHistory fixture covers clean-project rejection, exact dirty-part/source/target evidence, no-output and package/history purity, empty ID/non-UTC/unsafe-root rejection, collision rejection, external source-change rejection and exact Undo restoration. C# remains uncompiled until Windows returns.

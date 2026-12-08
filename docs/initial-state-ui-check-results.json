@@ -1,0 +1,34 @@
+{
+  "timestamp_utc": "2026-11-23T12:29:05.5885174+00:00",
+  "app_sha256": "EFDC336228034284370F8904EB4306CDD5E5D30D9D8D3437FC1EB382F70065AE",
+  "core_sha256": "05AADFABAF18FEF5BB2F9A12FB2BD77D2E144224D077E401BD595E6CBAAE9978",
+  "passed": 6,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "Actual initial Hidden action retains selected editable Normal artwork and saves one Undo",
+      "passed": true
+    },
+    {
+      "name": "Cancelled draft resolution keeps chosen object, source and text draft",
+      "passed": true
+    },
+    {
+      "name": "Applied text draft and initial state remain distinct Undo actions and retain selection",
+      "passed": true
+    },
+    {
+      "name": "Busy, pointer, story-view and unsupported-state sources cannot apply initial state",
+      "passed": true
+    },
+    {
+      "name": "Existing owned state choices route through the actual inspector and preserve editable Hidden artwork",
+      "passed": true
+    },
+    {
+      "name": "Initial-state controls expose accessible names and scroll into view in the minimum editor",
+      "passed": true
+    }
+  ],
+  "scope": "Real initial-state controls, existing owned states, native-block ordering, source-backed canvas preview and exact selected-state root text/formatting/direct-RGB-fill editing, editor Normal artwork, selection/drafts/save/history/guards and accessible labels. Live OS/native acceptance and playback remain separate."
+}

@@ -1,0 +1,3153 @@
+{
+  "source": "{downloads}\\Call_Center_Branched_Scenario_-_No_Music.story",
+  "ownedCopy": "{chatgpt-workspace}\\{project}\\work\\storycanvas-v03\\call-center-source.story",
+  "sourceSha256": "a6e32aa862a3da1522c8963be2c8ad408623be62b63b677bfe746264bd908909",
+  "copySha256": "a6e32aa862a3da1522c8963be2c8ad408623be62b63b677bfe746264bd908909",
+  "appVersion": "3.83.31444.0",
+  "metrics": {
+    "regularScenes": 19,
+    "questionBanks": 1,
+    "slides": 46,
+    "layers": 6,
+    "variables": 38,
+    "userVariables": 1,
+    "objectStates": 346,
+    "media": {
+      "jpg": 101,
+      "png": 22,
+      "gif": 1,
+      "mp3": 11,
+      "vtt": 11
+    },
+    "navigationIncludingElse": 66,
+    "navigationOrdinaryTrig": 65,
+    "navigationElse": 1
+  },
+  "scenes": [
+    {
+      "id": "f83e7ef6-60aa-4b06-981e-1e43f3b2d323",
+      "name": "0 - Menu",
+      "primaryId": "00000000-0000-0000-0000-000000000000",
+      "isBank": false,
+      "slides": [
+        {
+          "part": "story/slides/slide.xml",
+          "id": "d3eced6e-4ef1-4cc8-8266-ea42b66ab62e",
+          "name": "Intro Screen"
+        },
+        {
+          "part": "story/slides/slide2.xml",
+          "id": "dff9ac25-a9ec-496e-a10b-813453eb5de5",
+          "name": "Main Menu"
+        }
+      ]
+    },
+    {
+      "id": "4e59e479-f6b1-456b-bbe9-56d2eb5a49c6",
+      "name": "1 - Intro",
+      "primaryId": "00000000-0000-0000-0000-000000000000",
+      "isBank": false,
+      "slides": [
+        {
+          "part": "story/slides/slide3.xml",
+          "id": "7a6e7c6a-ce76-4a81-886c-62fe905e3050",
+          "name": "Story Part 1"
+        },
+        {
+          "part": "story/slides/slide4.xml",
+          "id": "4af374e3-7a66-45e7-98c9-d1f4d08fe409",
+          "name": "Story Part 2"
+        }
+      ]
+    },
+    {
+      "id": "9c47540c-68f5-45b8-b9b5-f92a6621814d",
+      "name": "3 - Customer Story",
+      "primaryId": "00000000-0000-0000-0000-000000000000",
+      "isBank": false,
+      "slides": [
+        {
+          "part": "story/slides/slide5.xml",
+          "id": "cf3ab05c-78e1-4039-afe0-17c46d6d10cd",
+          "name": "Audio 3"
+        },
+        {
+          "part": "story/slides/slide6.xml",
+          "id": "40324655-8915-48ab-bcfd-5f218496a4fe",
+          "name": "Customer Story Question"
+        }
+      ]
+    },
+    {
+      "id": "c55a7f25-8095-49bb-9ae7-6a7eee280b73",
+      "name": "2 - Greeting",
+      "primaryId": "00000000-0000-0000-0000-000000000000",
+      "isBank": false,
+      "slides": [
+        {
+          "part": "story/slides/slide7.xml",
+          "id": "f8dcc680-4b08-4a16-89a5-4d71e654948f",
+          "name": "Greeting"
+        }
+      ]
+    },
+    {
+      "id": "ee7095d5-6730-462c-bca0-b47b128113cf",
+      "name": "4 & 5 - Customer Story 2",
+      "primaryId": "00000000-0000-0000-0000-000000000000",
+      "isBank": false,
+      "slides": [
+        {
+          "part": "story/slides/slide8.xml",
+          "id": "0b6cc84d-7be0-4b29-a63e-7e655379e1e9",
+          "name": "Audio - 4"
+        },
+        {
+          "part": "story/slides/slide9.xml",
+          "id": "495bb0ac-0e74-4410-a8d3-6610c6797050",
+          "name": "Responding to the problem"
+        }
+      ]
+    },
+    {
+      "id": "67c10ffd-b7ad-41e6-a9e1-cb4562f382eb",
+      "name": "6 Early problem solving",
+      "primaryId": "00000000-0000-0000-0000-000000000000",
+      "isBank": false,
+      "slides": [
+        {
+          "part": "story/slides/slidea.xml",
+          "id": "908b3fc7-7d4e-4dbf-b503-1f68b7448b5c",
+          "name": "Audio 6"
+        },
+        {
+          "part": "story/slides/slideb.xml",
+          "id": "7adedff3-270d-4258-9673-2c56f01d4b65",
+          "name": "Customer Story Question"
+        }
+      ]
+    },
+    {
+      "id": "0f5fb231-1f25-432c-b6ea-398e23b4cf9e",
+      "name": "7 - End 1 - Wrong Solution",
+      "primaryId": "00000000-0000-0000-0000-000000000000",
+      "isBank": false,
+      "slides": [
+        {
+          "part": "story/slides/slidec.xml",
+          "id": "6730273d-21dd-4bfd-b51a-4e4da17178bf",
+          "name": "Audio 7"
+        },
+        {
+          "part": "story/slides/slided.xml",
+          "id": "b2cd4202-0b58-488e-b3f4-c5b8665b5266",
+          "name": "Ending Screen 1"
+        },
+        {
+          "part": "story/slides/slidee.xml",
+          "id": "1706d0b8-fd69-4774-84f8-85c8e2b08bc1",
+          "name": "Ending Screen 2"
+        }
+      ]
+    },
+    {
+      "id": "07689cf5-15cb-414f-9592-3ff5a38ef57f",
+      "name": "8 - Course Correction",
+      "primaryId": "00000000-0000-0000-0000-000000000000",
+      "isBank": false,
+      "slides": [
+        {
+          "part": "story/slides/slidef.xml",
+          "id": "aebd61df-48ba-4cc7-8c13-feeeb2ab5f83",
+          "name": "Audio 8"
+        },
+        {
+          "part": "story/slides/slide10.xml",
+          "id": "b433dab4-5554-49bd-bc12-e59afa386801",
+          "name": "Responding to the problem"
+        }
+      ]
+    },
+    {
+      "id": "514566f9-4769-4cad-9352-941a86709ed4",
+      "name": "9 - Prepared Problem Solving",
+      "primaryId": "00000000-0000-0000-0000-000000000000",
+      "isBank": false,
+      "slides": [
+        {
+          "part": "story/slides/slide11.xml",
+          "id": "1046e2c4-6e01-4ced-acef-c9928a276068",
+          "name": "Responding to the problem"
+        },
+        {
+          "part": "story/slides/slide12.xml",
+          "id": "1a8728ce-c66f-4418-91f4-dc1f4a60b0fb",
+          "name": "Store Question"
+        }
+      ]
+    },
+    {
+      "id": "1547f9d3-f5a6-4a0e-b8ff-16d6492275da",
+      "name": "1- - End 2 - Thrown Under the Bus",
+      "primaryId": "00000000-0000-0000-0000-000000000000",
+      "isBank": false,
+      "slides": [
+        {
+          "part": "story/slides/slide13.xml",
+          "id": "85be92ef-811e-471e-8d36-9f05cbfdfe7b",
+          "name": "Audio 10"
+        },
+        {
+          "part": "story/slides/slide14.xml",
+          "id": "504a5e10-4b32-4089-aa81-484e368afffb",
+          "name": "Ending Screen 2"
+        },
+        {
+          "part": "story/slides/slide15.xml",
+          "id": "89b63d3b-d231-4864-9a87-0c7a3dcf35ab",
+          "name": "Ending Screen 1"
+        }
+      ]
+    },
+    {
+      "id": "06083a86-0d20-471d-a845-a43f949d400e",
+      "name": "11 - Handling a Mistake",
+      "primaryId": "00000000-0000-0000-0000-000000000000",
+      "isBank": false,
+      "slides": [
+        {
+          "part": "story/slides/slide16.xml",
+          "id": "313a3449-8d76-4fab-9861-ef6ad233094f",
+          "name": "Responding to the problem"
+        }
+      ]
+    },
+    {
+      "id": "4e43a2e9-3568-4baf-9586-a88b3ecc57a5",
+      "name": "12 - Level of Explanation",
+      "primaryId": "00000000-0000-0000-0000-000000000000",
+      "isBank": false,
+      "slides": [
+        {
+          "part": "story/slides/slide17.xml",
+          "id": "3f20bb8e-63fe-4743-9646-b794636aec5b",
+          "name": "Explanation Question"
+        }
+      ]
+    },
+    {
+      "id": "0875d85a-7e15-4979-b78e-3c35230787d0",
+      "name": "13 - End 3: Solved but Confused",
+      "primaryId": "00000000-0000-0000-0000-000000000000",
+      "isBank": false,
+      "slides": [
+        {
+          "part": "story/slides/slide18.xml",
+          "id": "e44c0f81-b9e4-42e6-b1a2-d44039b57830",
+          "name": "Audio 13"
+        },
+        {
+          "part": "story/slides/slide19.xml",
+          "id": "9c885591-2c8c-4667-8f83-61a789e46db1",
+          "name": "Ending Screen 1"
+        },
+        {
+          "part": "story/slides/slide1a.xml",
+          "id": "9563db5e-9a48-49dc-a7fd-782aa4373c7a",
+          "name": "Ending Screen 2"
+        }
+      ]
+    },
+    {
+      "id": "8962e4d0-5ad3-4c93-9c5f-a119c302097c",
+      "name": "14 - Additional Levels of Help",
+      "primaryId": "00000000-0000-0000-0000-000000000000",
+      "isBank": false,
+      "slides": [
+        {
+          "part": "story/slides/slide1b.xml",
+          "id": "0ed3b389-55ea-4953-9950-3f9c68af5f7d",
+          "name": "Help Question"
+        }
+      ]
+    },
+    {
+      "id": "ae2fbaa6-04b3-4584-ae03-fcebb5681af0",
+      "name": "15 - End 4: Great Turnaround",
+      "primaryId": "00000000-0000-0000-0000-000000000000",
+      "isBank": false,
+      "slides": [
+        {
+          "part": "story/slides/slide1c.xml",
+          "id": "7e1b24fa-79d5-4a41-af0e-f9adacf56921",
+          "name": "Audio 15"
+        },
+        {
+          "part": "story/slides/slide1d.xml",
+          "id": "70195150-e642-46b9-a671-c751e12f57e5",
+          "name": "Ending Screen 1"
+        },
+        {
+          "part": "story/slides/slide1e.xml",
+          "id": "e35e6ad8-f730-4ce7-a225-288e0b827cca",
+          "name": "Ending Screen 2"
+        }
+      ]
+    },
+    {
+      "id": "a303f86f-4a6a-474b-89ef-ffd3ca07e077",
+      "name": "16 - End 5: Good But Could Have Done More",
+      "primaryId": "00000000-0000-0000-0000-000000000000",
+      "isBank": false,
+      "slides": [
+        {
+          "part": "story/slides/slide1f.xml",
+          "id": "88ada4ed-6766-48b0-b6fb-9c5ab714072d",
+          "name": "Audio 16"
+        },
+        {
+          "part": "story/slides/slide20.xml",
+          "id": "ae50cc27-e8e6-4aa3-8464-9effaec95c85",
+          "name": "Ending Screen 1"
+        },
+        {
+          "part": "story/slides/slide21.xml",
+          "id": "25c4775a-11fb-40a5-b04e-1c30eb6a38f2",
+          "name": "Ending Screen 2"
+        }
+      ]
+    },
+    {
+      "id": "b6b34448-8ea7-4348-adeb-888250b2aee0",
+      "name": "17 - End 6: Good But Took Too Much Time",
+      "primaryId": "00000000-0000-0000-0000-000000000000",
+      "isBank": false,
+      "slides": [
+        {
+          "part": "story/slides/slide22.xml",
+          "id": "48741f67-154a-4211-87b1-040b2d7935ae",
+          "name": "Audio 17"
+        },
+        {
+          "part": "story/slides/slide23.xml",
+          "id": "32bb9fba-ff37-4f51-8431-c2d8953d9bbd",
+          "name": "Ending Screen 1"
+        },
+        {
+          "part": "story/slides/slide24.xml",
+          "id": "647cf079-29c0-4329-8d6b-73d7e3173593",
+          "name": "Ending Screen 2"
+        }
+      ]
+    },
+    {
+      "id": "e208c75a-29d6-4484-9d90-f623a561cd2d",
+      "name": "18 - End 7: Perfect Turnaround",
+      "primaryId": "00000000-0000-0000-0000-000000000000",
+      "isBank": false,
+      "slides": [
+        {
+          "part": "story/slides/slide25.xml",
+          "id": "143f5dea-12a2-440f-b4a6-b724df10864f",
+          "name": "Audio 18"
+        },
+        {
+          "part": "story/slides/slide26.xml",
+          "id": "7e43e139-4ddf-4442-92e0-2606c50b6b63",
+          "name": "Ending Screen 1"
+        },
+        {
+          "part": "story/slides/slide27.xml",
+          "id": "ee90ee28-5d4d-447d-a4b9-c16675f442de",
+          "name": "Ending Screen 2"
+        }
+      ]
+    },
+    {
+      "id": "3fa06391-a53b-4d69-a2e3-f29e509bec53",
+      "name": "Slide Templates",
+      "primaryId": "00000000-0000-0000-0000-000000000000",
+      "isBank": false,
+      "slides": [
+        {
+          "part": "story/slides/slide28.xml",
+          "id": "c50c3784-4dc5-46d0-bd16-7876bb88f48f",
+          "name": "Ending Screen 1"
+        },
+        {
+          "part": "story/slides/slide29.xml",
+          "id": "5b418859-7df8-4354-99f0-7bf750abe363",
+          "name": "Ending Screen 2"
+        },
+        {
+          "part": "story/slides/slide2a.xml",
+          "id": "05552458-4de0-4225-9578-138f6933df74",
+          "name": "Responding to the problem"
+        },
+        {
+          "part": "story/slides/slide2b.xml",
+          "id": "095c2aa1-55d1-4073-b9e1-e11c46b2e33e",
+          "name": "Main Menu"
+        },
+        {
+          "part": "story/slides/slide2c.xml",
+          "id": "75240963-1de7-401b-b7b0-a6295d458eb1",
+          "name": "Audio - 10"
+        },
+        {
+          "part": "story/slides/slide2d.xml",
+          "id": "50eb7000-bf6b-451c-9a26-59e01f70a382",
+          "name": "Customer Story Question"
+        },
+        {
+          "part": "story/slides/slide2e.xml",
+          "id": "1693400a-252e-48e5-a75c-0d6e43cb97a7",
+          "name": "Question"
+        }
+      ]
+    },
+    {
+      "id": "3358664f-88a7-4d94-be1d-f81cb2c35c97",
+      "name": "Default Question Bank",
+      "primaryId": "00000000-0000-0000-0000-000000000000",
+      "isBank": true,
+      "slides": []
+    }
+  ],
+  "navigation": [
+    {
+      "part": "story/slides/slide.xml",
+      "slideId": "d3eced6e-4ef1-4cc8-8266-ea42b66ab62e",
+      "slideName": "Intro Screen",
+      "triggerId": "faa1e55f-262e-42ca-9122-a69d07a9a872",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "02ec815b-80f3-4eaf-ac22-d3feb65fe8be",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "d3eced6e-4ef1-4cc8-8266-ea42b66ab62e",
+          "name": "Intro Screen"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "dff9ac25-a9ec-496e-a10b-813453eb5de5",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide2.xml",
+      "slideId": "dff9ac25-a9ec-496e-a10b-813453eb5de5",
+      "slideName": "Main Menu",
+      "triggerId": "7469041d-0f48-4d08-962b-9e4505ff2d43",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "cb42af6a-9ffd-422d-8700-073f57c6a68e",
+          "name": "Button"
+        },
+        {
+          "kind": "sldLayer",
+          "id": "e2f7db14-5c78-4db4-896a-b9ac7fd3314f",
+          "name": "Scenario 2"
+        },
+        {
+          "kind": "sld",
+          "id": "dff9ac25-a9ec-496e-a10b-813453eb5de5",
+          "name": "Main Menu"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToScene",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": null,
+      "targetScene": "4e59e479-f6b1-456b-bbe9-56d2eb5a49c6",
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide3.xml",
+      "slideId": "7a6e7c6a-ce76-4a81-886c-62fe905e3050",
+      "slideName": "Story Part 1",
+      "triggerId": "6c67ce74-9d22-4651-b8a8-b3552ef5195c",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "96338f81-93f8-4ac6-8676-e56bbb50ebf7",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "7a6e7c6a-ce76-4a81-886c-62fe905e3050",
+          "name": "Story Part 1"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "4af374e3-7a66-45e7-98c9-d1f4d08fe409",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide4.xml",
+      "slideId": "4af374e3-7a66-45e7-98c9-d1f4d08fe409",
+      "slideName": "Story Part 2",
+      "triggerId": "6c67ce74-9d22-4651-b8a8-b3552ef5195c",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "94af3b36-f5f3-4112-9597-dfcfd5b45f00",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "4af374e3-7a66-45e7-98c9-d1f4d08fe409",
+          "name": "Story Part 2"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "f8dcc680-4b08-4a16-89a5-4d71e654948f",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide5.xml",
+      "slideId": "cf3ab05c-78e1-4039-afe0-17c46d6d10cd",
+      "slideName": "Audio 3",
+      "triggerId": "f956cfc9-f3d0-459e-830a-c4f4da52c9b6",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "911ee155-e2a0-424a-85f1-611adec58389",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "cf3ab05c-78e1-4039-afe0-17c46d6d10cd",
+          "name": "Audio 3"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "40324655-8915-48ab-bcfd-5f218496a4fe",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide6.xml",
+      "slideId": "40324655-8915-48ab-bcfd-5f218496a4fe",
+      "slideName": "Customer Story Question",
+      "triggerId": "e27a1106-00b9-4691-b56a-0496a5963d09",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "roundRect",
+          "id": "0018d55d-8c0b-44ea-ae24-9e072d45a7da",
+          "name": "Rectangle"
+        },
+        {
+          "kind": "sld",
+          "id": "40324655-8915-48ab-bcfd-5f218496a4fe",
+          "name": "Customer Story Question"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "908b3fc7-7d4e-4dbf-b503-1f68b7448b5c",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide6.xml",
+      "slideId": "40324655-8915-48ab-bcfd-5f218496a4fe",
+      "slideName": "Customer Story Question",
+      "triggerId": "d3c61afb-0450-4999-9dd7-120b6ed8570d",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "roundRect",
+          "id": "7174b272-e388-4f3f-be4f-e350c755d1ab",
+          "name": "Rectangle"
+        },
+        {
+          "kind": "sld",
+          "id": "40324655-8915-48ab-bcfd-5f218496a4fe",
+          "name": "Customer Story Question"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "0b6cc84d-7be0-4b29-a63e-7e655379e1e9",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide7.xml",
+      "slideId": "f8dcc680-4b08-4a16-89a5-4d71e654948f",
+      "slideName": "Greeting",
+      "triggerId": "e27a1106-00b9-4691-b56a-0496a5963d09",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "roundRect",
+          "id": "ba6168f1-2f0d-43dd-a2ea-01c918891b0d",
+          "name": "Rectangle"
+        },
+        {
+          "kind": "sld",
+          "id": "f8dcc680-4b08-4a16-89a5-4d71e654948f",
+          "name": "Greeting"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "cf3ab05c-78e1-4039-afe0-17c46d6d10cd",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide7.xml",
+      "slideId": "f8dcc680-4b08-4a16-89a5-4d71e654948f",
+      "slideName": "Greeting",
+      "triggerId": "d3c61afb-0450-4999-9dd7-120b6ed8570d",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "roundRect",
+          "id": "4d6e335b-3647-4f46-a4bc-d7dc785c4ef5",
+          "name": "Rectangle"
+        },
+        {
+          "kind": "sld",
+          "id": "f8dcc680-4b08-4a16-89a5-4d71e654948f",
+          "name": "Greeting"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "cf3ab05c-78e1-4039-afe0-17c46d6d10cd",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide7.xml",
+      "slideId": "f8dcc680-4b08-4a16-89a5-4d71e654948f",
+      "slideName": "Greeting",
+      "triggerId": "807c37e6-a395-4b7b-9ba7-5d2d3d7d82af",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "roundRect",
+          "id": "39753893-7e69-49ae-9212-973bd170b1af",
+          "name": "Rectangle"
+        },
+        {
+          "kind": "sld",
+          "id": "f8dcc680-4b08-4a16-89a5-4d71e654948f",
+          "name": "Greeting"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "cf3ab05c-78e1-4039-afe0-17c46d6d10cd",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide8.xml",
+      "slideId": "0b6cc84d-7be0-4b29-a63e-7e655379e1e9",
+      "slideName": "Audio - 4",
+      "triggerId": "7007584d-cf80-41f3-ad1b-234c124c59db",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "2fd386f0-9e70-4f8b-9912-dcd3137162f4",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "0b6cc84d-7be0-4b29-a63e-7e655379e1e9",
+          "name": "Audio - 4"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "495bb0ac-0e74-4410-a8d3-6610c6797050",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide9.xml",
+      "slideId": "495bb0ac-0e74-4410-a8d3-6610c6797050",
+      "slideName": "Responding to the problem",
+      "triggerId": "46b6b77c-52db-446c-9e83-ae79d3c4da8d",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "540c81b2-29b1-4898-b3f9-ea7cb08f14dc",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "495bb0ac-0e74-4410-a8d3-6610c6797050",
+          "name": "Responding to the problem"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "1046e2c4-6e01-4ced-acef-c9928a276068",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slidea.xml",
+      "slideId": "908b3fc7-7d4e-4dbf-b503-1f68b7448b5c",
+      "slideName": "Audio 6",
+      "triggerId": "c3f5e644-3149-46fe-bf6b-db645419a5f1",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "51ac0f82-3636-4351-a378-3740d5a7eaae",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "908b3fc7-7d4e-4dbf-b503-1f68b7448b5c",
+          "name": "Audio 6"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "7adedff3-270d-4258-9673-2c56f01d4b65",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slideb.xml",
+      "slideId": "7adedff3-270d-4258-9673-2c56f01d4b65",
+      "slideName": "Customer Story Question",
+      "triggerId": "e27a1106-00b9-4691-b56a-0496a5963d09",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "roundRect",
+          "id": "578e29e8-f003-4f70-904a-91b7bf61a20a",
+          "name": "Rectangle"
+        },
+        {
+          "kind": "sld",
+          "id": "7adedff3-270d-4258-9673-2c56f01d4b65",
+          "name": "Customer Story Question"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "aebd61df-48ba-4cc7-8c13-feeeb2ab5f83",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slideb.xml",
+      "slideId": "7adedff3-270d-4258-9673-2c56f01d4b65",
+      "slideName": "Customer Story Question",
+      "triggerId": "d3c61afb-0450-4999-9dd7-120b6ed8570d",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "roundRect",
+          "id": "9b35333d-5b12-4073-854f-bf3277bbd6b3",
+          "name": "Rectangle"
+        },
+        {
+          "kind": "sld",
+          "id": "7adedff3-270d-4258-9673-2c56f01d4b65",
+          "name": "Customer Story Question"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "6730273d-21dd-4bfd-b51a-4e4da17178bf",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slidec.xml",
+      "slideId": "6730273d-21dd-4bfd-b51a-4e4da17178bf",
+      "slideName": "Audio 7",
+      "triggerId": "8e84e905-4045-4d5e-a776-89d533ef48ef",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "24aa7924-3d9c-4d5f-b84b-bfc62eeea44f",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "6730273d-21dd-4bfd-b51a-4e4da17178bf",
+          "name": "Audio 7"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "b2cd4202-0b58-488e-b3f4-c5b8665b5266",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slided.xml",
+      "slideId": "b2cd4202-0b58-488e-b3f4-c5b8665b5266",
+      "slideName": "Ending Screen 1",
+      "triggerId": "8ae5429d-a8b7-4854-befd-705465dadf8f",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "7f562632-4d44-41d8-a4af-0cb7f73025b0",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "b2cd4202-0b58-488e-b3f4-c5b8665b5266",
+          "name": "Ending Screen 1"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "next",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": null,
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slidee.xml",
+      "slideId": "1706d0b8-fd69-4774-84f8-85c8e2b08bc1",
+      "slideName": "Ending Screen 2",
+      "triggerId": "8f003c11-c42b-4584-94bf-289d0df119a4",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "0379fb4b-7467-4389-9b8c-db8ead59a1d3",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "1706d0b8-fd69-4774-84f8-85c8e2b08bc1",
+          "name": "Ending Screen 2"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "7a6e7c6a-ce76-4a81-886c-62fe905e3050",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slidee.xml",
+      "slideId": "1706d0b8-fd69-4774-84f8-85c8e2b08bc1",
+      "slideName": "Ending Screen 2",
+      "triggerId": "8ae5429d-a8b7-4854-befd-705465dadf8f",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "22ec35ed-9918-4acd-8926-b7050d307b8e",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "1706d0b8-fd69-4774-84f8-85c8e2b08bc1",
+          "name": "Ending Screen 2"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "dff9ac25-a9ec-496e-a10b-813453eb5de5",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slidef.xml",
+      "slideId": "aebd61df-48ba-4cc7-8c13-feeeb2ab5f83",
+      "slideName": "Audio 8",
+      "triggerId": "17fb2a2f-ceae-4e05-b8fd-74c9502b5453",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "7e743281-4018-4016-b1a6-f0b69aa4ce3b",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "aebd61df-48ba-4cc7-8c13-feeeb2ab5f83",
+          "name": "Audio 8"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "b433dab4-5554-49bd-bc12-e59afa386801",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide10.xml",
+      "slideId": "b433dab4-5554-49bd-bc12-e59afa386801",
+      "slideName": "Responding to the problem",
+      "triggerId": "ac9b2963-7c72-4112-bf7a-35a24c5af39f",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "3d504118-b6bc-4525-8bad-bb223b207ce4",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "b433dab4-5554-49bd-bc12-e59afa386801",
+          "name": "Responding to the problem"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "1046e2c4-6e01-4ced-acef-c9928a276068",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide11.xml",
+      "slideId": "1046e2c4-6e01-4ced-acef-c9928a276068",
+      "slideName": "Responding to the problem",
+      "triggerId": "c7078656-45a8-409c-b18d-c5638db125fa",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "c5afc4d3-5563-4822-a0ca-e01bc3b4c815",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "1046e2c4-6e01-4ced-acef-c9928a276068",
+          "name": "Responding to the problem"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "1a8728ce-c66f-4418-91f4-dc1f4a60b0fb",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide12.xml",
+      "slideId": "1a8728ce-c66f-4418-91f4-dc1f4a60b0fb",
+      "slideName": "Store Question",
+      "triggerId": "e27a1106-00b9-4691-b56a-0496a5963d09",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "roundRect",
+          "id": "a685f415-6235-4aa0-9258-34b6b0be4543",
+          "name": "Rectangle"
+        },
+        {
+          "kind": "sld",
+          "id": "1a8728ce-c66f-4418-91f4-dc1f4a60b0fb",
+          "name": "Store Question"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "313a3449-8d76-4fab-9861-ef6ad233094f",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide12.xml",
+      "slideId": "1a8728ce-c66f-4418-91f4-dc1f4a60b0fb",
+      "slideName": "Store Question",
+      "triggerId": "d3c61afb-0450-4999-9dd7-120b6ed8570d",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "roundRect",
+          "id": "d72c572a-3dfc-4cbb-8620-58766a56419b",
+          "name": "Rectangle"
+        },
+        {
+          "kind": "sld",
+          "id": "1a8728ce-c66f-4418-91f4-dc1f4a60b0fb",
+          "name": "Store Question"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "85be92ef-811e-471e-8d36-9f05cbfdfe7b",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide13.xml",
+      "slideId": "85be92ef-811e-471e-8d36-9f05cbfdfe7b",
+      "slideName": "Audio 10",
+      "triggerId": "c343477e-ea3b-481c-a72e-51ee237927f2",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "675719fc-e173-4f8a-b258-fe9a29ebcd67",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "85be92ef-811e-471e-8d36-9f05cbfdfe7b",
+          "name": "Audio 10"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "89b63d3b-d231-4864-9a87-0c7a3dcf35ab",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide14.xml",
+      "slideId": "504a5e10-4b32-4089-aa81-484e368afffb",
+      "slideName": "Ending Screen 2",
+      "triggerId": "8f003c11-c42b-4584-94bf-289d0df119a4",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "ec517779-d3ce-411e-941c-5d7c6f64158d",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "504a5e10-4b32-4089-aa81-484e368afffb",
+          "name": "Ending Screen 2"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "7a6e7c6a-ce76-4a81-886c-62fe905e3050",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide14.xml",
+      "slideId": "504a5e10-4b32-4089-aa81-484e368afffb",
+      "slideName": "Ending Screen 2",
+      "triggerId": "8ae5429d-a8b7-4854-befd-705465dadf8f",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "438bcd8c-44b8-47bd-8c68-1f04e6692166",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "504a5e10-4b32-4089-aa81-484e368afffb",
+          "name": "Ending Screen 2"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "dff9ac25-a9ec-496e-a10b-813453eb5de5",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide15.xml",
+      "slideId": "89b63d3b-d231-4864-9a87-0c7a3dcf35ab",
+      "slideName": "Ending Screen 1",
+      "triggerId": "8ae5429d-a8b7-4854-befd-705465dadf8f",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "76982003-e204-45bb-bd99-0bf203211f63",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "89b63d3b-d231-4864-9a87-0c7a3dcf35ab",
+          "name": "Ending Screen 1"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "504a5e10-4b32-4089-aa81-484e368afffb",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide16.xml",
+      "slideId": "313a3449-8d76-4fab-9861-ef6ad233094f",
+      "slideName": "Responding to the problem",
+      "triggerId": "994db726-84a8-4c2c-8c45-cdd8ae94e3d6",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "9d5866a0-9239-4000-ad8e-84cc2f2c6c0d",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "313a3449-8d76-4fab-9861-ef6ad233094f",
+          "name": "Responding to the problem"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "3f20bb8e-63fe-4743-9646-b794636aec5b",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide17.xml",
+      "slideId": "3f20bb8e-63fe-4743-9646-b794636aec5b",
+      "slideName": "Explanation Question",
+      "triggerId": "e27a1106-00b9-4691-b56a-0496a5963d09",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "roundRect",
+          "id": "25f39d0b-9275-435e-93d0-4de69b137b73",
+          "name": "Rectangle"
+        },
+        {
+          "kind": "sld",
+          "id": "3f20bb8e-63fe-4743-9646-b794636aec5b",
+          "name": "Explanation Question"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "0ed3b389-55ea-4953-9950-3f9c68af5f7d",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide17.xml",
+      "slideId": "3f20bb8e-63fe-4743-9646-b794636aec5b",
+      "slideName": "Explanation Question",
+      "triggerId": "d3c61afb-0450-4999-9dd7-120b6ed8570d",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "roundRect",
+          "id": "11a8e8ef-3e87-4614-baba-896914ad19c1",
+          "name": "Rectangle"
+        },
+        {
+          "kind": "sld",
+          "id": "3f20bb8e-63fe-4743-9646-b794636aec5b",
+          "name": "Explanation Question"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "0ed3b389-55ea-4953-9950-3f9c68af5f7d",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide17.xml",
+      "slideId": "3f20bb8e-63fe-4743-9646-b794636aec5b",
+      "slideName": "Explanation Question",
+      "triggerId": "807c37e6-a395-4b7b-9ba7-5d2d3d7d82af",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "roundRect",
+          "id": "f806898d-7de6-4329-a3f8-967015ca3b95",
+          "name": "Rectangle"
+        },
+        {
+          "kind": "sld",
+          "id": "3f20bb8e-63fe-4743-9646-b794636aec5b",
+          "name": "Explanation Question"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "e44c0f81-b9e4-42e6-b1a2-d44039b57830",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide18.xml",
+      "slideId": "e44c0f81-b9e4-42e6-b1a2-d44039b57830",
+      "slideName": "Audio 13",
+      "triggerId": "4db3d026-d914-4010-a717-62ee2f0fc85a",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "fe4e1b7d-2ff2-4d27-a7d9-b276f1ae38b6",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "e44c0f81-b9e4-42e6-b1a2-d44039b57830",
+          "name": "Audio 13"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "9c885591-2c8c-4667-8f83-61a789e46db1",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide19.xml",
+      "slideId": "9c885591-2c8c-4667-8f83-61a789e46db1",
+      "slideName": "Ending Screen 1",
+      "triggerId": "8ae5429d-a8b7-4854-befd-705465dadf8f",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "25702782-8402-48c1-aec9-73ff23c33b0f",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "9c885591-2c8c-4667-8f83-61a789e46db1",
+          "name": "Ending Screen 1"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "9563db5e-9a48-49dc-a7fd-782aa4373c7a",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide1a.xml",
+      "slideId": "9563db5e-9a48-49dc-a7fd-782aa4373c7a",
+      "slideName": "Ending Screen 2",
+      "triggerId": "8f003c11-c42b-4584-94bf-289d0df119a4",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "b5b58e57-cd05-4c78-a140-03ae0323bf9c",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "9563db5e-9a48-49dc-a7fd-782aa4373c7a",
+          "name": "Ending Screen 2"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "7a6e7c6a-ce76-4a81-886c-62fe905e3050",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide1a.xml",
+      "slideId": "9563db5e-9a48-49dc-a7fd-782aa4373c7a",
+      "slideName": "Ending Screen 2",
+      "triggerId": "8ae5429d-a8b7-4854-befd-705465dadf8f",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "09b8dcaf-e0f2-493d-9b03-491b9cb69edb",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "9563db5e-9a48-49dc-a7fd-782aa4373c7a",
+          "name": "Ending Screen 2"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "dff9ac25-a9ec-496e-a10b-813453eb5de5",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide1b.xml",
+      "slideId": "0ed3b389-55ea-4953-9950-3f9c68af5f7d",
+      "slideName": "Help Question",
+      "triggerId": "e27a1106-00b9-4691-b56a-0496a5963d09",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "roundRect",
+          "id": "1dca3ca8-bdc1-4c94-8474-44f410d1aff5",
+          "name": "Rectangle"
+        },
+        {
+          "kind": "sld",
+          "id": "0ed3b389-55ea-4953-9950-3f9c68af5f7d",
+          "name": "Help Question"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "48741f67-154a-4211-87b1-040b2d7935ae",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide1b.xml",
+      "slideId": "0ed3b389-55ea-4953-9950-3f9c68af5f7d",
+      "slideName": "Help Question",
+      "triggerId": "d3c61afb-0450-4999-9dd7-120b6ed8570d",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "roundRect",
+          "id": "33fb7aef-23f2-4ab9-a7f9-478eecb91084",
+          "name": "Rectangle"
+        },
+        {
+          "kind": "sld",
+          "id": "0ed3b389-55ea-4953-9950-3f9c68af5f7d",
+          "name": "Help Question"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "88ada4ed-6766-48b0-b6fb-9c5ab714072d",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide1b.xml",
+      "slideId": "0ed3b389-55ea-4953-9950-3f9c68af5f7d",
+      "slideName": "Help Question",
+      "triggerId": "807c37e6-a395-4b7b-9ba7-5d2d3d7d82af",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "roundRect",
+          "id": "60ec7c85-3945-4ba9-b8c8-6cf63f2f2057",
+          "name": "Rectangle"
+        },
+        {
+          "kind": "sld",
+          "id": "0ed3b389-55ea-4953-9950-3f9c68af5f7d",
+          "name": "Help Question"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "143f5dea-12a2-440f-b4a6-b724df10864f",
+      "targetScene": null,
+      "hasOwnConditions": true,
+      "conditions": [
+        {
+          "g": "acd87799-b2ca-49ae-a9b5-8c4e8572adbf",
+          "verG": "0f1e617d-2587-47ba-9ba8-ed4863528bb7",
+          "lightBox": "false",
+          "op": "eq",
+          "strVal1": "",
+          "strVal2": "",
+          "floatVal1": "5",
+          "floatVal2": "0",
+          "boolVal": "",
+          "varG": "c2db0581-d0ee-476f-9fcc-acea7aa8c0f1",
+          "varG2": "00000000-0000-0000-0000-000000000000",
+          "dataType": "value",
+          "andOr": "and"
+        }
+      ],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide1b.xml",
+      "slideId": "0ed3b389-55ea-4953-9950-3f9c68af5f7d",
+      "slideName": "Help Question",
+      "triggerId": "409009af-acea-4adc-9b45-74a412c80ae8",
+      "element": "elseTrigger",
+      "owners": [
+        {
+          "kind": "trig",
+          "id": "807c37e6-a395-4b7b-9ba7-5d2d3d7d82af",
+          "name": ""
+        },
+        {
+          "kind": "roundRect",
+          "id": "60ec7c85-3945-4ba9-b8c8-6cf63f2f2057",
+          "name": "Rectangle"
+        },
+        {
+          "kind": "sld",
+          "id": "0ed3b389-55ea-4953-9950-3f9c68af5f7d",
+          "name": "Help Question"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnStart",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "7e1b24fa-79d5-4a41-af0e-f9adacf56921",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide1c.xml",
+      "slideId": "7e1b24fa-79d5-4a41-af0e-f9adacf56921",
+      "slideName": "Audio 15",
+      "triggerId": "982b7b6d-d58d-4a09-b078-ba72675c3e13",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "cf14887e-c7f3-4bbd-a96c-e108ee060394",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "7e1b24fa-79d5-4a41-af0e-f9adacf56921",
+          "name": "Audio 15"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "70195150-e642-46b9-a671-c751e12f57e5",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide1d.xml",
+      "slideId": "70195150-e642-46b9-a671-c751e12f57e5",
+      "slideName": "Ending Screen 1",
+      "triggerId": "8ae5429d-a8b7-4854-befd-705465dadf8f",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "98895670-be57-4bd6-9eb3-02c4f424bc82",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "70195150-e642-46b9-a671-c751e12f57e5",
+          "name": "Ending Screen 1"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "e35e6ad8-f730-4ce7-a225-288e0b827cca",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide1e.xml",
+      "slideId": "e35e6ad8-f730-4ce7-a225-288e0b827cca",
+      "slideName": "Ending Screen 2",
+      "triggerId": "8f003c11-c42b-4584-94bf-289d0df119a4",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "7ccbcf8b-cac0-4a8e-8a86-e0afd493eac8",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "e35e6ad8-f730-4ce7-a225-288e0b827cca",
+          "name": "Ending Screen 2"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "7a6e7c6a-ce76-4a81-886c-62fe905e3050",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide1e.xml",
+      "slideId": "e35e6ad8-f730-4ce7-a225-288e0b827cca",
+      "slideName": "Ending Screen 2",
+      "triggerId": "8ae5429d-a8b7-4854-befd-705465dadf8f",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "42e98f43-5fe1-49cf-8693-df06ecb3db99",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "e35e6ad8-f730-4ce7-a225-288e0b827cca",
+          "name": "Ending Screen 2"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "dff9ac25-a9ec-496e-a10b-813453eb5de5",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide1f.xml",
+      "slideId": "88ada4ed-6766-48b0-b6fb-9c5ab714072d",
+      "slideName": "Audio 16",
+      "triggerId": "76746a62-da85-4a13-a788-58e51d28a8b8",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "a2a61a18-a9a4-4e76-9f2f-648529bdc127",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "88ada4ed-6766-48b0-b6fb-9c5ab714072d",
+          "name": "Audio 16"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "ae50cc27-e8e6-4aa3-8464-9effaec95c85",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide20.xml",
+      "slideId": "ae50cc27-e8e6-4aa3-8464-9effaec95c85",
+      "slideName": "Ending Screen 1",
+      "triggerId": "8ae5429d-a8b7-4854-befd-705465dadf8f",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "142dc4ec-fbb5-4b39-9272-7a2cf852842f",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "ae50cc27-e8e6-4aa3-8464-9effaec95c85",
+          "name": "Ending Screen 1"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "25c4775a-11fb-40a5-b04e-1c30eb6a38f2",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide21.xml",
+      "slideId": "25c4775a-11fb-40a5-b04e-1c30eb6a38f2",
+      "slideName": "Ending Screen 2",
+      "triggerId": "8f003c11-c42b-4584-94bf-289d0df119a4",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "6d0c9494-8b5a-4732-8207-56ade23364b7",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "25c4775a-11fb-40a5-b04e-1c30eb6a38f2",
+          "name": "Ending Screen 2"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "7a6e7c6a-ce76-4a81-886c-62fe905e3050",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide21.xml",
+      "slideId": "25c4775a-11fb-40a5-b04e-1c30eb6a38f2",
+      "slideName": "Ending Screen 2",
+      "triggerId": "8ae5429d-a8b7-4854-befd-705465dadf8f",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "3ee38226-ab7b-4696-82a7-f50bd3bd25a7",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "25c4775a-11fb-40a5-b04e-1c30eb6a38f2",
+          "name": "Ending Screen 2"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "dff9ac25-a9ec-496e-a10b-813453eb5de5",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide22.xml",
+      "slideId": "48741f67-154a-4211-87b1-040b2d7935ae",
+      "slideName": "Audio 17",
+      "triggerId": "acd162a3-3602-4476-8de6-893b5e3a6f62",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "ea4d1de0-9e68-4234-902a-34e8952e010b",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "48741f67-154a-4211-87b1-040b2d7935ae",
+          "name": "Audio 17"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "32bb9fba-ff37-4f51-8431-c2d8953d9bbd",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide23.xml",
+      "slideId": "32bb9fba-ff37-4f51-8431-c2d8953d9bbd",
+      "slideName": "Ending Screen 1",
+      "triggerId": "8ae5429d-a8b7-4854-befd-705465dadf8f",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "0411cee1-03cd-4671-9b25-6c95321dc3bd",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "32bb9fba-ff37-4f51-8431-c2d8953d9bbd",
+          "name": "Ending Screen 1"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "647cf079-29c0-4329-8d6b-73d7e3173593",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide24.xml",
+      "slideId": "647cf079-29c0-4329-8d6b-73d7e3173593",
+      "slideName": "Ending Screen 2",
+      "triggerId": "8f003c11-c42b-4584-94bf-289d0df119a4",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "ed78c0c1-2295-4557-a98c-1531a64f79ce",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "647cf079-29c0-4329-8d6b-73d7e3173593",
+          "name": "Ending Screen 2"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "7a6e7c6a-ce76-4a81-886c-62fe905e3050",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide24.xml",
+      "slideId": "647cf079-29c0-4329-8d6b-73d7e3173593",
+      "slideName": "Ending Screen 2",
+      "triggerId": "8ae5429d-a8b7-4854-befd-705465dadf8f",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "f7d1f6df-66c1-44f9-bd41-4af572bb35fd",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "647cf079-29c0-4329-8d6b-73d7e3173593",
+          "name": "Ending Screen 2"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "dff9ac25-a9ec-496e-a10b-813453eb5de5",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide25.xml",
+      "slideId": "143f5dea-12a2-440f-b4a6-b724df10864f",
+      "slideName": "Audio 18",
+      "triggerId": "51537f7b-7c2b-4d20-92e2-99e44c6732b5",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "70139f3b-7d04-430a-a797-7f827e643460",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "143f5dea-12a2-440f-b4a6-b724df10864f",
+          "name": "Audio 18"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "7e43e139-4ddf-4442-92e0-2606c50b6b63",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide26.xml",
+      "slideId": "7e43e139-4ddf-4442-92e0-2606c50b6b63",
+      "slideName": "Ending Screen 1",
+      "triggerId": "8ae5429d-a8b7-4854-befd-705465dadf8f",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "9e6d2c30-c503-424c-8ac0-8a18bd81ae1e",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "7e43e139-4ddf-4442-92e0-2606c50b6b63",
+          "name": "Ending Screen 1"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "ee90ee28-5d4d-447d-a4b9-c16675f442de",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide27.xml",
+      "slideId": "ee90ee28-5d4d-447d-a4b9-c16675f442de",
+      "slideName": "Ending Screen 2",
+      "triggerId": "8f003c11-c42b-4584-94bf-289d0df119a4",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "2f24dbc1-4e6a-45d5-a529-06f2cf4532be",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "ee90ee28-5d4d-447d-a4b9-c16675f442de",
+          "name": "Ending Screen 2"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "7a6e7c6a-ce76-4a81-886c-62fe905e3050",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide27.xml",
+      "slideId": "ee90ee28-5d4d-447d-a4b9-c16675f442de",
+      "slideName": "Ending Screen 2",
+      "triggerId": "8ae5429d-a8b7-4854-befd-705465dadf8f",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "02bdf4ec-a4b2-477c-952d-ad6ab08e4e2c",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "ee90ee28-5d4d-447d-a4b9-c16675f442de",
+          "name": "Ending Screen 2"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "dff9ac25-a9ec-496e-a10b-813453eb5de5",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide28.xml",
+      "slideId": "c50c3784-4dc5-46d0-bd16-7876bb88f48f",
+      "slideName": "Ending Screen 1",
+      "triggerId": "8ae5429d-a8b7-4854-befd-705465dadf8f",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "5d98a608-21e0-4452-b4f4-784b1fbef148",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "c50c3784-4dc5-46d0-bd16-7876bb88f48f",
+          "name": "Ending Screen 1"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "next",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": null,
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide29.xml",
+      "slideId": "5b418859-7df8-4354-99f0-7bf750abe363",
+      "slideName": "Ending Screen 2",
+      "triggerId": "8f003c11-c42b-4584-94bf-289d0df119a4",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "ff40e331-c797-4208-95c5-ea3e461d1a3d",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "5b418859-7df8-4354-99f0-7bf750abe363",
+          "name": "Ending Screen 2"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "7a6e7c6a-ce76-4a81-886c-62fe905e3050",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide29.xml",
+      "slideId": "5b418859-7df8-4354-99f0-7bf750abe363",
+      "slideName": "Ending Screen 2",
+      "triggerId": "8ae5429d-a8b7-4854-befd-705465dadf8f",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "d5c35520-a1dc-40d9-bec9-8d23bb77b0d2",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "5b418859-7df8-4354-99f0-7bf750abe363",
+          "name": "Ending Screen 2"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "dff9ac25-a9ec-496e-a10b-813453eb5de5",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide2b.xml",
+      "slideId": "095c2aa1-55d1-4073-b9e1-e11c46b2e33e",
+      "slideName": "Main Menu",
+      "triggerId": "7469041d-0f48-4d08-962b-9e4505ff2d43",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "7dcbec46-3b35-4173-8955-6f88afc62132",
+          "name": "Button"
+        },
+        {
+          "kind": "sldLayer",
+          "id": "ac6aa07e-8018-455b-8473-2725fbbad659",
+          "name": "Scenario 2"
+        },
+        {
+          "kind": "sld",
+          "id": "095c2aa1-55d1-4073-b9e1-e11c46b2e33e",
+          "name": "Main Menu"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToScene",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": null,
+      "targetScene": "4e59e479-f6b1-456b-bbe9-56d2eb5a49c6",
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide2c.xml",
+      "slideId": "75240963-1de7-401b-b7b0-a6295d458eb1",
+      "slideName": "Audio - 10",
+      "triggerId": "8ecea425-65e9-4ef9-983b-cbcba0cb80d3",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "9117a4f8-87e2-4cfb-b6fd-dcbe69b2ab10",
+          "name": "Button"
+        },
+        {
+          "kind": "sld",
+          "id": "75240963-1de7-401b-b7b0-a6295d458eb1",
+          "name": "Audio - 10"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "next",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": null,
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide2d.xml",
+      "slideId": "50eb7000-bf6b-451c-9a26-59e01f70a382",
+      "slideName": "Customer Story Question",
+      "triggerId": "e27a1106-00b9-4691-b56a-0496a5963d09",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "roundRect",
+          "id": "9232f040-9c8f-413b-a354-eb48b9eb0ba6",
+          "name": "Rectangle"
+        },
+        {
+          "kind": "sld",
+          "id": "50eb7000-bf6b-451c-9a26-59e01f70a382",
+          "name": "Customer Story Question"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "aebd61df-48ba-4cc7-8c13-feeeb2ab5f83",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide2d.xml",
+      "slideId": "50eb7000-bf6b-451c-9a26-59e01f70a382",
+      "slideName": "Customer Story Question",
+      "triggerId": "d3c61afb-0450-4999-9dd7-120b6ed8570d",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "roundRect",
+          "id": "ca28c7eb-9d55-4601-ab5d-c2f8484f7052",
+          "name": "Rectangle"
+        },
+        {
+          "kind": "sld",
+          "id": "50eb7000-bf6b-451c-9a26-59e01f70a382",
+          "name": "Customer Story Question"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "6730273d-21dd-4bfd-b51a-4e4da17178bf",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide2e.xml",
+      "slideId": "1693400a-252e-48e5-a75c-0d6e43cb97a7",
+      "slideName": "Question",
+      "triggerId": "e27a1106-00b9-4691-b56a-0496a5963d09",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "roundRect",
+          "id": "1238b9a3-3090-499c-b8bf-dd90e16def4e",
+          "name": "Rectangle"
+        },
+        {
+          "kind": "sld",
+          "id": "1693400a-252e-48e5-a75c-0d6e43cb97a7",
+          "name": "Question"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "next",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": null,
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide2e.xml",
+      "slideId": "1693400a-252e-48e5-a75c-0d6e43cb97a7",
+      "slideName": "Question",
+      "triggerId": "d3c61afb-0450-4999-9dd7-120b6ed8570d",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "roundRect",
+          "id": "81702f9d-5f8d-4ee0-9522-5feacc0f8e4c",
+          "name": "Rectangle"
+        },
+        {
+          "kind": "sld",
+          "id": "1693400a-252e-48e5-a75c-0d6e43cb97a7",
+          "name": "Question"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "next",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": null,
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide2e.xml",
+      "slideId": "1693400a-252e-48e5-a75c-0d6e43cb97a7",
+      "slideName": "Question",
+      "triggerId": "807c37e6-a395-4b7b-9ba7-5d2d3d7d82af",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "roundRect",
+          "id": "6ae8e3cf-eecf-4f9a-815f-3a8b4dc3e6e3",
+          "name": "Rectangle"
+        },
+        {
+          "kind": "sld",
+          "id": "1693400a-252e-48e5-a75c-0d6e43cb97a7",
+          "name": "Question"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "next",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": null,
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    }
+  ],
+  "mainMenuAndGreetingActions": [
+    {
+      "part": "story/slides/slide2.xml",
+      "slideId": "dff9ac25-a9ec-496e-a10b-813453eb5de5",
+      "slideName": "Main Menu",
+      "triggerId": "1eb1d956-936c-4cb3-aefd-e6dc4833581a",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "pic",
+          "id": "e47d1369-803d-4fca-8af2-6d5a8de2fe74",
+          "name": "Picture"
+        },
+        {
+          "kind": "sld",
+          "id": "dff9ac25-a9ec-496e-a10b-813453eb5de5",
+          "name": "Main Menu"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "showSubSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": null,
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide2.xml",
+      "slideId": "dff9ac25-a9ec-496e-a10b-813453eb5de5",
+      "slideName": "Main Menu",
+      "triggerId": "14373668-f804-4c02-933b-44a8a3da4187",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "pic",
+          "id": "069d5dc2-23fa-4842-9699-c06b78764864",
+          "name": "Picture"
+        },
+        {
+          "kind": "sld",
+          "id": "dff9ac25-a9ec-496e-a10b-813453eb5de5",
+          "name": "Main Menu"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "showSubSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": null,
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide2.xml",
+      "slideId": "dff9ac25-a9ec-496e-a10b-813453eb5de5",
+      "slideName": "Main Menu",
+      "triggerId": "36578293-035f-414a-b0b7-6cd94676c4ca",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "pic",
+          "id": "4da4a113-8979-49d6-a69a-d8293dc15023",
+          "name": "Picture"
+        },
+        {
+          "kind": "sld",
+          "id": "dff9ac25-a9ec-496e-a10b-813453eb5de5",
+          "name": "Main Menu"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "showSubSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": null,
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide2.xml",
+      "slideId": "dff9ac25-a9ec-496e-a10b-813453eb5de5",
+      "slideName": "Main Menu",
+      "triggerId": "99be2ede-4f1b-4636-8501-65d3f156b968",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "pic",
+          "id": "e8ee1ff4-bcd2-4115-80e1-21a0869299e6",
+          "name": "Picture"
+        },
+        {
+          "kind": "sldLayer",
+          "id": "544106b0-9bb6-4e11-a55b-2e8d0b8b692c",
+          "name": "Scenario 1"
+        },
+        {
+          "kind": "sld",
+          "id": "dff9ac25-a9ec-496e-a10b-813453eb5de5",
+          "name": "Main Menu"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "showSubSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": null,
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide2.xml",
+      "slideId": "dff9ac25-a9ec-496e-a10b-813453eb5de5",
+      "slideName": "Main Menu",
+      "triggerId": "414a78e3-652d-47ad-b1d3-e06f8fe5fc49",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "pic",
+          "id": "13e50f69-daec-4693-adb6-0ab6a64ded78",
+          "name": "Picture"
+        },
+        {
+          "kind": "sldLayer",
+          "id": "544106b0-9bb6-4e11-a55b-2e8d0b8b692c",
+          "name": "Scenario 1"
+        },
+        {
+          "kind": "sld",
+          "id": "dff9ac25-a9ec-496e-a10b-813453eb5de5",
+          "name": "Main Menu"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "showSubSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": null,
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide2.xml",
+      "slideId": "dff9ac25-a9ec-496e-a10b-813453eb5de5",
+      "slideName": "Main Menu",
+      "triggerId": "7469041d-0f48-4d08-962b-9e4505ff2d43",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "btn",
+          "id": "cb42af6a-9ffd-422d-8700-073f57c6a68e",
+          "name": "Button"
+        },
+        {
+          "kind": "sldLayer",
+          "id": "e2f7db14-5c78-4db4-896a-b9ac7fd3314f",
+          "name": "Scenario 2"
+        },
+        {
+          "kind": "sld",
+          "id": "dff9ac25-a9ec-496e-a10b-813453eb5de5",
+          "name": "Main Menu"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToScene",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": null,
+      "targetScene": "4e59e479-f6b1-456b-bbe9-56d2eb5a49c6",
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide2.xml",
+      "slideId": "dff9ac25-a9ec-496e-a10b-813453eb5de5",
+      "slideName": "Main Menu",
+      "triggerId": "17b78c96-141f-4d63-8205-f3b569a6570c",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "pic",
+          "id": "cfdca5e2-629a-4b8a-bbe6-1f7fffdeabd0",
+          "name": "Picture"
+        },
+        {
+          "kind": "sldLayer",
+          "id": "e2f7db14-5c78-4db4-896a-b9ac7fd3314f",
+          "name": "Scenario 2"
+        },
+        {
+          "kind": "sld",
+          "id": "dff9ac25-a9ec-496e-a10b-813453eb5de5",
+          "name": "Main Menu"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "showSubSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": null,
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide2.xml",
+      "slideId": "dff9ac25-a9ec-496e-a10b-813453eb5de5",
+      "slideName": "Main Menu",
+      "triggerId": "67ff8076-3593-44e5-920c-e8a2befb14d4",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "pic",
+          "id": "0c25bb00-0ccc-4915-a64e-28a5a6a68902",
+          "name": "Picture"
+        },
+        {
+          "kind": "sldLayer",
+          "id": "e2f7db14-5c78-4db4-896a-b9ac7fd3314f",
+          "name": "Scenario 2"
+        },
+        {
+          "kind": "sld",
+          "id": "dff9ac25-a9ec-496e-a10b-813453eb5de5",
+          "name": "Main Menu"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "showSubSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": null,
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide2.xml",
+      "slideId": "dff9ac25-a9ec-496e-a10b-813453eb5de5",
+      "slideName": "Main Menu",
+      "triggerId": "8191e9f2-215d-4b29-a3b1-80349f38801b",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "pic",
+          "id": "74aa340f-8c12-48da-9769-6b4e4a08d02f",
+          "name": "Picture"
+        },
+        {
+          "kind": "sldLayer",
+          "id": "3ea94932-8a3d-450d-b09c-135b4ef34eb3",
+          "name": "Scenario 3"
+        },
+        {
+          "kind": "sld",
+          "id": "dff9ac25-a9ec-496e-a10b-813453eb5de5",
+          "name": "Main Menu"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "showSubSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": null,
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide2.xml",
+      "slideId": "dff9ac25-a9ec-496e-a10b-813453eb5de5",
+      "slideName": "Main Menu",
+      "triggerId": "4789d1ab-2cc0-4e35-a957-7754d3ab0c32",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "pic",
+          "id": "cd851630-9a33-4c13-a1ab-bba2e1785ea2",
+          "name": "Picture"
+        },
+        {
+          "kind": "sldLayer",
+          "id": "3ea94932-8a3d-450d-b09c-135b4ef34eb3",
+          "name": "Scenario 3"
+        },
+        {
+          "kind": "sld",
+          "id": "dff9ac25-a9ec-496e-a10b-813453eb5de5",
+          "name": "Main Menu"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "showSubSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": null,
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide7.xml",
+      "slideId": "f8dcc680-4b08-4a16-89a5-4d71e654948f",
+      "slideName": "Greeting",
+      "triggerId": "e27a1106-00b9-4691-b56a-0496a5963d09",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "roundRect",
+          "id": "ba6168f1-2f0d-43dd-a2ea-01c918891b0d",
+          "name": "Rectangle"
+        },
+        {
+          "kind": "sld",
+          "id": "f8dcc680-4b08-4a16-89a5-4d71e654948f",
+          "name": "Greeting"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "cf3ab05c-78e1-4039-afe0-17c46d6d10cd",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide7.xml",
+      "slideId": "f8dcc680-4b08-4a16-89a5-4d71e654948f",
+      "slideName": "Greeting",
+      "triggerId": "d3c61afb-0450-4999-9dd7-120b6ed8570d",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "roundRect",
+          "id": "4d6e335b-3647-4f46-a4bc-d7dc785c4ef5",
+          "name": "Rectangle"
+        },
+        {
+          "kind": "sld",
+          "id": "f8dcc680-4b08-4a16-89a5-4d71e654948f",
+          "name": "Greeting"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "cf3ab05c-78e1-4039-afe0-17c46d6d10cd",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    },
+    {
+      "part": "story/slides/slide7.xml",
+      "slideId": "f8dcc680-4b08-4a16-89a5-4d71e654948f",
+      "slideName": "Greeting",
+      "triggerId": "4bd789e6-708b-4265-888d-9f42e80b0143",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "roundRect",
+          "id": "39753893-7e69-49ae-9212-973bd170b1af",
+          "name": "Rectangle"
+        },
+        {
+          "kind": "sld",
+          "id": "f8dcc680-4b08-4a16-89a5-4d71e654948f",
+          "name": "Greeting"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "adjustVar",
+        "actSubType": "next",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": null,
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": "Scenario2BestChoice",
+      "other": {
+        "open": "",
+        "email": "",
+        "js": "",
+        "varG": "c2db0581-d0ee-476f-9fcc-acea7aa8c0f1",
+        "op": "add",
+        "varVal1": "",
+        "useVar": "false",
+        "dblVal": "1",
+        "boolVal": "True",
+        "positiveCompletion": "true",
+        "time": "PT0S",
+        "cuePoint": "-2147483648",
+        "useRandom": "false",
+        "randomMin": "0",
+        "randomMax": "0"
+      }
+    },
+    {
+      "part": "story/slides/slide7.xml",
+      "slideId": "f8dcc680-4b08-4a16-89a5-4d71e654948f",
+      "slideName": "Greeting",
+      "triggerId": "807c37e6-a395-4b7b-9ba7-5d2d3d7d82af",
+      "element": "trig",
+      "owners": [
+        {
+          "kind": "roundRect",
+          "id": "39753893-7e69-49ae-9212-973bd170b1af",
+          "name": "Rectangle"
+        },
+        {
+          "kind": "sld",
+          "id": "f8dcc680-4b08-4a16-89a5-4d71e654948f",
+          "name": "Greeting"
+        }
+      ],
+      "data": {
+        "enabled": "true",
+        "event": "OnClick",
+        "action": "jumpToSlide",
+        "actSubType": "spec",
+        "NavigationIntent": "Unspecified",
+        "NavigationState": "None"
+      },
+      "targetSlide": "cf3ab05c-78e1-4039-afe0-17c46d6d10cd",
+      "targetScene": null,
+      "hasOwnConditions": false,
+      "conditions": [],
+      "variable": null,
+      "other": null
+    }
+  ],
+  "scenePositions": {
+    "found": false,
+    "scope": [
+      "scene nodes in story/story.xml",
+      "docProps/summary.xml",
+      "story/viewProps.xml",
+      "propLst embedded XML and JSON"
+    ],
+    "inference": "Native 2D scene placement may be computed from navigation. No author-saved scene coordinates established."
+  }
+}

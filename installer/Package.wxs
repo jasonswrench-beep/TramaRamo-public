@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  TramaRamo per-user MSI (WiX Toolset v4 schema or later). Built by Build-Installer.ps1, never by hand.
+
+  It follows the installer policy and component plans in TramaRamo.Core (StoryInstallerPolicyPlan,
+  StoryInstallerComponentPlan), and ReleaseInventoryChecks holds this file to them:
+  - Permanent family UpgradeCode e6d17f93-2b57-4426-943d-3bb7775fdf60, unchanged since StoryCanvas, so this
+    upgrades an earlier install. The ProductCode is fresh for each release and comes from the build command.
+  - Per user, into LocalAppDataFolder\Programs\TramaRamo. No elevation.
+  - A Start-menu shortcut only: no desktop shortcut, no .story file association, no launch after install, no
+    network updater.
+  - Downgrades are blocked.
+  - The app's own data under LocalAppDataFolder\StoryCanvas is never part of the package, so uninstall leaves it.
+  - One component per payload file. Each component's Id and Guid are the plan's: SHA-256 over
+    "StoryCanvas MSI file component v1\n" + the file name; the Id is "cmp_" + the first 16 bytes in hex and the
+    Guid is the other 16 bytes. Change the payload and the check fails until this file matches again.
+  - Files in a user profile need a per-user registry value as their key path (ICE38) and RemoveFolder rows for
+    the folders they create (ICE64).
+  The .NET 10 Desktop Runtime is a prerequisite this MSI does not install or download (the policy leaves that to a
+  separate bootstrapper decision). Without it, TramaRamo.exe shows the .NET prompt to get it.
+-->
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+  <Package Name="TramaRamo"
+           Manufacturer="TramaRamo"
+           Version="$(var.ProductVersion)"
+           UpgradeCode="E6D17F93-2B57-4426-943D-3BB7775FDF60"
+           ProductCode="$(var.ProductCode)"
+           Scope="perUser"
+           Language="1033"
+           Compressed="yes">
+    <SummaryInformation Description="TramaRamo $(var.ProductVersion) installer" Manufacturer="TramaRamo" />
+    <MajorUpgrade DowngradeErrorMessage="A newer version of TramaRamo is already installed. Uninstall it first to install this version." />
+    <MediaTemplate EmbedCab="yes" />
+    <Property Id="ARPNOMODIFY" Value="1" />
+
+    <StandardDirectory Id="LocalAppDataFolder">
+      <Directory Id="LocalProgramsFolder" Name="Programs">
+        <Directory Id="INSTALLFOLDER" Name="TramaRamo" />
+      </Directory>
+    </StandardDirectory>
+    <StandardDirectory Id="ProgramMenuFolder" />
+
+    <Feature Id="TramaRamo" Title="TramaRamo" Level="1">
+      <ComponentGroupRef Id="TramaRamoPayload" />
+      <ComponentRef Id="cmp_install_folders" />
+      <ComponentRef Id="cmp_start_menu_shortcut" />
+    </Feature>
+  </Package>
+
+  <Fragment>
+    <ComponentGroup Id="TramaRamoPayload" Directory="INSTALLFOLDER">
+      <Component Id="cmp_1a65def7f104dfd0017b59507185563f" Guid="5BF9BB3C-94B1-E4B3-A0E9-6D2E515208B2">
+        <File Id="file_TramaRamo.exe" Name="TramaRamo.exe" Source="$(var.PayloadDir)\TramaRamo.exe" KeyPath="no" />
+        <RegistryValue Root="HKCU" Key="Software\TramaRamo\Installer\Components" Name="cmp_1a65def7f104dfd0017b59507185563f" Type="integer" Value="1" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_e2a7b71b47b802e40a7fe19870f3ebee" Guid="D045C08B-4D69-6ADA-49CF-91DD7C3F6B6E">
+        <File Id="file_TramaRamo.dll" Name="TramaRamo.dll" Source="$(var.PayloadDir)\TramaRamo.dll" KeyPath="no" />
+        <RegistryValue Root="HKCU" Key="Software\TramaRamo\Installer\Components" Name="cmp_e2a7b71b47b802e40a7fe19870f3ebee" Type="integer" Value="1" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_3b3779bc6c969e81f9c1a8081edff97e" Guid="ADC52C2A-FE2C-99F4-3325-77A29ABB5C6A">
+        <File Id="file_TramaRamo.Core.dll" Name="TramaRamo.Core.dll" Source="$(var.PayloadDir)\TramaRamo.Core.dll" KeyPath="no" />
+        <RegistryValue Root="HKCU" Key="Software\TramaRamo\Installer\Components" Name="cmp_3b3779bc6c969e81f9c1a8081edff97e" Type="integer" Value="1" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_8b92606c484ae7deca634d5d649c4ea3" Guid="56B4C38D-06A7-FAAB-975A-B9C4F0B0F495">
+        <File Id="file_TramaRamo.deps.json" Name="TramaRamo.deps.json" Source="$(var.PayloadDir)\TramaRamo.deps.json" KeyPath="no" />
+        <RegistryValue Root="HKCU" Key="Software\TramaRamo\Installer\Components" Name="cmp_8b92606c484ae7deca634d5d649c4ea3" Type="integer" Value="1" KeyPath="yes" />
+      </Component>
+      <Component Id="cmp_a6f144add360812de50484758a5da69d" Guid="60CAA249-D7F2-D642-DBD5-BB3B28163B34">
+        <File Id="file_TramaRamo.runtimeconfig.json" Name="TramaRamo.runtimeconfig.json" Source="$(var.PayloadDir)\TramaRamo.runtimeconfig.json" KeyPath="no" />
+        <RegistryValue Root="HKCU" Key="Software\TramaRamo\Installer\Components" Name="cmp_a6f144add360812de50484758a5da69d" Type="integer" Value="1" KeyPath="yes" />
+      </Component>
+    </ComponentGroup>
+  </Fragment>
+
+  <Fragment>
+    <!-- Support components: fixed GUIDs, never reused for anything else. -->
+    <Component Id="cmp_install_folders" Directory="INSTALLFOLDER" Guid="49CF9B36-E27E-402E-9628-C91524E8A185">
+      <RemoveFolder Id="RemoveInstallFolder" Directory="INSTALLFOLDER" On="uninstall" />
+      <RemoveFolder Id="RemoveLocalProgramsFolder" Directory="LocalProgramsFolder" On="uninstall" />
+      <RegistryValue Root="HKCU" Key="Software\TramaRamo\Installer" Name="InstallFolder" Type="string" Value="[INSTALLFOLDER]" KeyPath="yes" />
+    </Component>
+    <Component Id="cmp_start_menu_shortcut" Directory="ProgramMenuFolder" Guid="F70493D6-3F22-4A08-A1AB-70662B10A46D">
+      <Shortcut Id="TramaRamoStartMenuShortcut" Name="TramaRamo" Description="TramaRamo course authoring"
+                Target="[INSTALLFOLDER]TramaRamo.exe" WorkingDirectory="INSTALLFOLDER" />
+      <RegistryValue Root="HKCU" Key="Software\TramaRamo\Installer" Name="StartMenuShortcut" Type="integer" Value="1" KeyPath="yes" />
+    </Component>
+  </Fragment>
+</Wix>

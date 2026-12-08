@@ -1,0 +1,47 @@
+{
+  "timestamp_utc": "2026-11-22T16:37:54.9258112+00:00",
+  "passed": 9,
+  "failed": 0,
+  "windows_sharing_executed": true,
+  "check_assembly_sha256": "A4E2CD7F2BEAD1E39DF839877251F0D4B4890896209831079F5D4D89DC6B55D3",
+  "checks": [
+    {
+      "name": "Cleanup sharing violation cannot replace the primary exception or its stack",
+      "passed": true
+    },
+    {
+      "name": "Access-denied cleanup does not mask an unrelated write failure",
+      "passed": true
+    },
+    {
+      "name": "Successful cleanup and absent temporary files are harmless",
+      "passed": true
+    },
+    {
+      "name": "Cleanup does not hide programming errors",
+      "passed": true
+    },
+    {
+      "name": "Cleanup never deletes a path that this save did not create",
+      "passed": true
+    },
+    {
+      "name": "Actual package copy preserves original bytes and removes owned temporary files",
+      "passed": true
+    },
+    {
+      "name": "Actual failed destination promotion preserves the destination and source",
+      "passed": true
+    },
+    {
+      "name": "Real Windows temporary-file lock preserves the primary failure and permits later cleanup",
+      "passed": true
+    },
+    {
+      "name": "Windows destination sharing violation keeps source/destination intact and permits retry",
+      "passed": true
+    }
+  ],
+  "limitations": "Uses a real destination lock and deterministic cleanup faults; it does not certify every cloud sync provider.",
+  "writer_source_sha256": "739A58F42411FFA2AC33B9FD5114E8DE230A1E2FE559E2A8694929857A425AAF"
+}

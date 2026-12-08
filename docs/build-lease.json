@@ -1,0 +1,8 @@
+{
+    "owner": "claude-code-windows-msi-lock",
+    "state": "released",
+    "started_utc": "2026-12-08T12:44:16Z",
+    "until_utc": "2026-12-08T13:44:16Z",
+    "scope": "Build-Installer.ps1: release every Windows Installer COM object after the MSI read-back so the MSI can be signed; wait for the file to be free before signing it.",
+    "result": "Jason's first signed run (2026-12-08 07:28) signed the three binaries and stopped at the MSI: the read-back's views and records kept it open. Reproduced on the dry-run MSI (locked after read-back) and fixed (free after read-back). Committed locally."
+}

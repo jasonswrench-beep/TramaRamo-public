@@ -1,0 +1,98 @@
+{
+  "parent_archive_sha256": "BCDB7F154682972857066872B45584DD5E4647AD21B103771DBDE5445053005B",
+  "changed": [
+    {
+      "path": "SOURCE_CHECKPOINT.json",
+      "before_sha256": "FF8278CBAEE276448BE944C8B199567E08C9212FFCAD8EE1B57BB818B6B233C9",
+      "after_sha256": "DC50F9666593821411373352A654BFB640FDE1F8220E596C700544433FD7F472",
+      "size": 13544
+    },
+    {
+      "path": "docs/DEVELOPMENT_STATUS.md",
+      "before_sha256": "0CE5DE0CD736BE0CB83A1BA4BBE81C51C9DB242B11283C6F45BF4E19335E9956",
+      "after_sha256": "3B68815A8203AD46482AD4CB9B15CCC23F287FAED68F173228F94610E9499C26",
+      "size": 175693
+    },
+    {
+      "path": "docs/build-lease.json",
+      "before_sha256": "4D899D7E6AC8C3F9CD31AC3DD6B79A301B09FF361D2D46E57B7C5A9A0FC9E509",
+      "after_sha256": "9202D605880B4DD46730828C7566720D3D6BE6F334768DD121ADE042AAEC5EF0",
+      "size": 796
+    },
+    {
+      "path": "docs/build-run-log.md",
+      "before_sha256": "225F073C6331FBF74AF704C7161181D99FA5F45678DFE8CD5766E642B5517954",
+      "after_sha256": "EF6BF7EA9E9262403D4063FCCCDDEDB2EC4BEC96E9C9D4D02ADEC556CE468677",
+      "size": 21918
+    },
+    {
+      "path": "docs/final-build-checklist.md",
+      "before_sha256": "BF230F7331BB23D87D45FDE3BC44AD3E6331D607EC37A7924B2F6FC0A60BFD64",
+      "after_sha256": "50D67C302ACCA6DD8F60031E7E5D703BE66F95A7B10B13AA3A8A426986259FE7",
+      "size": 29783
+    },
+    {
+      "path": "docs/project-metadata-edit-contract.md",
+      "before_sha256": null,
+      "after_sha256": "BBA76ED9342C3AB5FBD3865E544013FC4BCCCC6BF6A20CDF8FA27024954458FF",
+      "size": 6327
+    },
+    {
+      "path": "docs/user-guide.md",
+      "before_sha256": "ACA12A994B64F99F3F4E4B099C82B07F87E2A43CB1999FC4CD957D9F5B2738FC",
+      "after_sha256": "34D7147F31A87484AC095956C0252918AD648EAA7491644519C8A1C8595BDF99",
+      "size": 9194
+    },
+    {
+      "path": "src/StoryCanvas.App/AccessibleHtmlExportDialog.cs",
+      "before_sha256": "F0FCDDDDED226046C6B19870ACA82DC48841235BB5AF35353C29778CA9D8A191",
+      "after_sha256": "D523F823B1DBDE932BBFDBC8E594A15AC078F4011A03216AD740EE786E9CC759",
+      "size": 24286
+    },
+    {
+      "path": "src/StoryCanvas.App/MainWindow.ProjectMetadata.cs",
+      "before_sha256": null,
+      "after_sha256": "A30DDF811428C81A62600ADE1EB0D30C512E59F896634CF7EA724E5ECCB91ACA",
+      "size": 3087
+    },
+    {
+      "path": "src/StoryCanvas.App/MainWindow.xaml.cs",
+      "before_sha256": "591020392860A035E5CA252B6FE6FD7559B873600CE6BA6130219878C241876D",
+      "after_sha256": "85C689760B6F892BB5C18536C06C23D46967DE22975D235C5762241872A09C11",
+      "size": 56193
+    },
+    {
+      "path": "src/StoryCanvas.App/ProjectMetadataDialog.cs",
+      "before_sha256": null,
+      "after_sha256": "18468090A875354858444D0BB64DC645D7D8BB9651B675AE6A32A0BE502C0F3B",
+      "size": 4271
+    },
+    {
+      "path": "src/StoryCanvas.Core/StoryHtmlExportPlan.cs",
+      "before_sha256": "7415B6BD4BFAC792978C953D1CB3F540E311C7C5AC283D4C568A42196D151B91",
+      "after_sha256": "4F692A5D6D5A036A129FE2711AB7699DBA91780066C8CA518FD2A34F50BAC8FB",
+      "size": 8322
+    },
+    {
+      "path": "src/StoryCanvas.Core/StoryProjectMetadata.cs",
+      "before_sha256": null,
+      "after_sha256": "1285799A5028DE99C2BA6BD53381DAA847550FF9BEE3F732C1839B544F6788B5",
+      "size": 10425
+    },
+    {
+      "path": "tests/StoryCanvas.NewProjectChecks/Program.cs",
+      "before_sha256": "A1EEDD8BF481F15DB4EF86A2801707D582E3A67AFAAE6C4889D25E2E7D3729ED",
+      "after_sha256": "CD62AB69835D09420ED09DBADED030BA5AA1A64D929A2CEA3C4DC00DC39E10EA",
+      "size": 126742
+    },
+    {
+      "path": "tests/project-creation/Program.cs",
+      "before_sha256": "E021FB38B1682F978EC3EC1DE0FA8FBFE5117617BA0EBD5B836F60F8E57DAC35",
+      "after_sha256": "F07DB1FF16D3841A16693C7C61191BA0E21092CB855422096A2F94F7AE5CC347",
+      "size": 28956
+    }
+  ],
+  "unchanged_files": 785,
+  "deleted": [],
+  "scope": "source-only; C# and Windows tests deferred"
+}

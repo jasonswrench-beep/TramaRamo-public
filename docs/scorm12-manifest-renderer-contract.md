@@ -1,0 +1,11 @@
+# SCORM 1.2 in-memory manifest renderer — UNTESTED SOURCE
+
+`StoryScorm12Packaging.RenderManifest()` accepts only the exact package-plan instance attested by `CreatePlan()`. It reruns the closed local HTML-folder verifier and compares directory/title/canvas/slide/object/file size/SHA-256 evidence before rendering. Forged record copies, `with` copies, stale folders and changed plan/file evidence reject.
+
+The renderer emits deterministic in-memory UTF-8 without a byte-order mark. The root uses the SCORM 1.2 IMS Content Packaging namespace `http://www.imsproject.org/xsd/imscp_rootv1p1p2`, the ADL Content Packaging namespace `http://www.adlnet.org/xsd/adlcp_rootv1p2`, XML Schema Instance namespace and local schema-location names. Metadata contains `ADL SCORM` and `1.2`. One default organization contains one visible item referencing one resource; organization and item titles use the caller's XML-safe course title. One `webcontent` resource launches `index.html` and lists every verified content file in ordinal order.
+
+The resource is deliberately `adlcp:scormtype="asset"`, not `sco`. The primary ADL programmer guidance says a SCO must locate the LMS API and at minimum initialize and terminate communication. StoryCanvas static HTML currently has no JavaScript or LMS adapter, so labeling it a SCO would make a false compatibility claim. A later tested runtime increment must satisfy that boundary before the classification can change.
+
+The returned record contains immutable XML text plus byte length and SHA-256; `GetUtf8Bytes()` creates a detached no-BOM copy. Rendering writes no `imsmanifest.xml`, XSD, ZIP or other file and does not change the verified folder or any `.story` package/history. The local schema files named by `xsi:schemaLocation` are not yet bundled, so this is not yet a SCORM-conformant Package Interchange File. No LMS API, completion, score, resume, learner data, upload or publication behavior exists.
+
+The structure follows primary ADL content-package guidance: a top-level `imsmanifest.xml`, metadata, organization/item identity references, resources/files, and distinct SCO versus asset classification. The focused disposable fixture checks no-BOM bytes/hash, exact namespaces/identity links/static-asset launch/file order, forged/stale rejection and absence of filesystem output. C# and schema validation remain pending Windows.

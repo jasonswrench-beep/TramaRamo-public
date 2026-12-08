@@ -1,0 +1,36 @@
+﻿
+PackageHistoryChecks                       exit=0 passed=123 failed=0 seconds=33
+InitialStateChecks                         exit=0 passed=54 failed=0 seconds=50
+StoryCanvas.InitialStateChecks             exit=0 passed=10 failed=0 seconds=8
+GroupChecks                                exit=0 passed=45 failed=0 seconds=37
+StoryCanvas.LayerCreationChecks            exit=0 passed=26 failed=0 seconds=7
+StoryCanvas.NewProjectChecks               exit=0 passed=41 failed=0 seconds=41
+LegacyOleChecks                            exit=0 passed=8 failed=0 seconds=1
+LayerCreationChecks                        exit=0 passed=60 failed=0 seconds=88
+ProjectCreationChecks                      exit=0 passed=11 failed=0 seconds=2
+PortableImageResourceChecks                exit=0 passed=58 failed=0 seconds=1
+PortableClipboardChecks                    exit=0 passed=18 failed=0 seconds=1
+StoryCanvas.ImageResourceChecks            exit=0 passed=15 failed=0 seconds=3
+StoryCanvas.SlideTabChecks                 exit=0 passed=11 failed=0 seconds=5
+CourseStructureChecks                      exit=0 passed=48 failed=0 seconds=22
+StoryCanvas.CourseStructureChecks          exit=0 passed=6 failed=0 seconds=3
+SlideCreationChecks                        exit=0 passed=48 failed=0 seconds=53
+StoryCanvas.SlideCreationChecks            exit=0 passed=9 failed=0 seconds=4
+CourseOrganizationChecks                   exit=0 passed=53 failed=0 seconds=45
+StoryCanvas.CourseOrganizationChecks       exit=0 passed=8 failed=0 seconds=3
+ClipboardImageChecks                       exit=0 passed=45 failed=0 seconds=33
+ObjectCreationChecks                       exit=0 passed=41 failed=0 seconds=39
+TextAuthoringChecks                        exit=0 passed=44 failed=0 seconds=81
+ObjectArrangementChecks                    exit=0 passed=41 failed=0 seconds=29
+ObjectStructureChecks                      exit=0 passed=45 failed=0 seconds=46
+ObjectClipboardChecks                      exit=0 passed=45 failed=0 seconds=84
+PackagePartChecks                          exit=0 passed=10 failed=0 seconds=3
+PackageWriterChecks                        exit=0 passed=800 failed=0 seconds=1
+SaveReliabilityChecks                      exit=0 passed=9 failed=0 seconds=1
+StoryCanvas.ArrangementChecks              exit=0 passed=29 failed=0 seconds=21
+StoryCanvas.AuthoringChecks                exit=0 passed=8 failed=0 seconds=7
+StoryCanvas.DesktopChecks                  exit=0 passed=24 failed=0 seconds=15
+StoryCanvas.FlowChecks                     exit=0 passed=18 failed=0 seconds=9
+StoryCanvas.CreationChecks                 exit=0 passed=7 failed=0 seconds=6
+ReleaseInventoryChecks                     exit=0 passed=29 failed=0 seconds=3
+TOTAL passed=1847 failed=0

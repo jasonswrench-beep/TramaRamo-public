@@ -1,0 +1,104 @@
+{
+  "passed": true,
+  "assertions": 57,
+  "actualAssets": 8,
+  "syntheticCases": 10,
+  "cases": [
+    {
+      "label": "point-monster",
+      "status": "passed",
+      "member": "story/media/R6oZYHQ7gW5s.png",
+      "bytes": 316502,
+      "md5": "C8C92F49883BF48427F8389C4A474ED2"
+    },
+    {
+      "label": "green-monster",
+      "status": "passed",
+      "member": "story/media/R5fof0iQIcFT.png",
+      "bytes": 447399,
+      "md5": "5232B44B0DDA59F284ADE2094C23A320"
+    },
+    {
+      "label": "directions-green",
+      "status": "passed",
+      "member": "story/media/R6dJyGEu8FJj.png",
+      "bytes": 195113,
+      "md5": "2402F77235885C831DACC4C49E1903CC"
+    },
+    {
+      "label": "directions-blue",
+      "status": "passed",
+      "member": "story/media/R5oLyXZhFPNQ.png",
+      "bytes": 222084,
+      "md5": "6966A277BAA0878B0FB75EBF2F97BDE4"
+    },
+    {
+      "label": "title-video-poster",
+      "status": "passed",
+      "member": "story/media/R6lGBOSYJshe.jpg",
+      "bytes": 11673,
+      "md5": "FAFB8831F5CE99E7A6A3E70759D7FD15"
+    },
+    {
+      "label": "recompressed-line",
+      "status": "passed",
+      "member": "story/media/R6a1pzjU1DO5.png",
+      "bytes": 11780,
+      "md5": "F22AF0EDB5BFAC528023C7F4FC0593CC"
+    },
+    {
+      "label": "older-book-cover",
+      "status": "passed",
+      "member": "story/media/R6GmJK4E4yK1.jpg",
+      "bytes": 571853,
+      "md5": "90A61CB96E679CEFB5D61B36A0595245"
+    },
+    {
+      "label": "module-intro-poster",
+      "status": "passed",
+      "member": "story/media/R5oEHLjlb4Hb.jpg",
+      "bytes": 9978,
+      "md5": "50F46B71A838D9141B64FFD91880AD21"
+    },
+    {
+      "label": "valid-wrong-size",
+      "status": "passed"
+    },
+    {
+      "label": "unknown-guid",
+      "status": "passed"
+    },
+    {
+      "label": "unregistered",
+      "status": "passed"
+    },
+    {
+      "label": "malformed-guid",
+      "status": "passed"
+    },
+    {
+      "label": "zero-guid",
+      "status": "passed"
+    },
+    {
+      "label": "no-owner-relationship",
+      "status": "passed"
+    },
+    {
+      "label": "ambiguous-extension",
+      "status": "passed"
+    },
+    {
+      "label": "guid-stem-collision",
+      "status": "passed"
+    },
+    {
+      "label": "checksum-priority",
+      "status": "passed"
+    },
+    {
+      "label": "unavailable-checksum",
+      "status": "passed"
+    }
+  ]
+}

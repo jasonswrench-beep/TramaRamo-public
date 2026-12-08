@@ -1,0 +1,7 @@
+# Diagnostics text Save route — UNTESTED SOURCE
+
+The existing read-only **Diagnostics…** dialog now adds one explicit **Save report…** action beside Close and Copy. No report is collected or written at startup. The button has an accessible name/help boundary and opens a save picker only after activation; canceling writes nothing.
+
+The picker proposes a local `.txt` name and does not authorize replacement. The selected path is passed with the exact current-process renderer-attested document to `StoryDiagnosticsTextWriter.WriteFresh()`, which independently enforces a fresh non-reparse destination, stages, flushes, verifies and atomically renames without overwrite. The dialog verifies the returned destination plus text size/SHA-256 and report-evidence SHA-256 before announcing success in its polite live-status field. Failure stays visible in that field and does not close the dialog.
+
+Saving does not alter the open `.story`, package history, recovery snapshots or prior-session marker. It does not repair, delete, restore, open, schedule, upload, publish or send the report, and it never opens the resulting file automatically. The routed WPF source fixture injects one fresh local destination, proves no pre-activation write, verifies exact saved no-BOM text/hash evidence, retains Copy behavior and checks active project/source/history plus recovery/session roots remain unchanged. Windows compilation, real picker/layout/focus/screen-reader review and sharing/permission/destination-race failure injection remain pending.

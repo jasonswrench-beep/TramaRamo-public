@@ -1,0 +1,38 @@
+{
+  "timestamp_utc": "2026-11-22T14:24:55.1689875+00:00",
+  "app_sha256": "0801C473391CEFCF11284267E4F32465837D03C6480146A5CD3DEA8C2473776D",
+  "core_sha256": "3C0352EAE0EED464EA920FA182F68220DDBB7EC99DE7F4D217EBA57DD2E41105",
+  "passed": 7,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "Button and quiz Normal labels expose whole-object editing and font formatting",
+      "passed": true
+    },
+    {
+      "name": "Whole-object text, position and slide name apply as one undo action",
+      "passed": true
+    },
+    {
+      "name": "Invalid Apply all retains every draft and commits no partial edit",
+      "passed": true
+    },
+    {
+      "name": "Slide alignment and simple-object resize have reversible source-backed geometry",
+      "passed": true
+    },
+    {
+      "name": "Button label changes immediately reach stage text and remain reversible",
+      "passed": true
+    },
+    {
+      "name": "Find/replace is enabled for loaded projects and plain labels omit unavailable font controls",
+      "passed": true
+    },
+    {
+      "name": "Real Quiz Module 5 exposes editable state-backed choices and button labels",
+      "passed": true
+    }
+  ],
+  "approach": "Actual WPF controls, routed click handlers, project models, package save/reopen and arranged component captures. No OS automation or native Storyline claims."
+}

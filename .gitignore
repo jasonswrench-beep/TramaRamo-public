@@ -1,0 +1,9 @@
+**/bin/
+**/obj/
+.dotnet-cli/
+.nuget-packages/
+check-results/
+dist/
+app/
+*.story
+docs/local/

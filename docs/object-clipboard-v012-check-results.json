@@ -1,0 +1,319 @@
+﻿{
+  "timestamp_utc": "2026-11-23T12:38:12.2263558+00:00",
+  "core_sha256": "05AADFABAF18FEF5BB2F9A12FB2BD77D2E144224D077E401BD595E6CBAAE9978",
+  "passed": 45,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "Copy is an immutable selected snapshot with no history or source changes",
+      "passed": true
+    },
+    {
+      "name": "Cross-slide paste expands an empty source list and preserves namespace ownership",
+      "passed": true
+    },
+    {
+      "name": "Cross-layer paste addresses only the chosen target layer",
+      "passed": true
+    },
+    {
+      "name": "Cut and paste preserve distinct one-action history and the original object name",
+      "passed": true
+    },
+    {
+      "name": "Clipboard transport failure rolls back cut source and retains the Redo branch",
+      "passed": true
+    },
+    {
+      "name": "Picture resources can paste within their part and reject untransferred cross-slide links",
+      "passed": true
+    },
+    {
+      "name": "Foreign sessions and stale/foreign targets cannot receive clipboard data",
+      "passed": true
+    },
+    {
+      "name": "Malformed clipboard versions, source XML, duplicate identities and unsafe paths reject",
+      "passed": true
+    },
+    {
+      "name": "Clipboard payload and serialized escaping limits are checked before modifying source",
+      "passed": true
+    },
+    {
+      "name": "UTF-16 target encoding and unknown XML survive paste and exact Undo",
+      "passed": true
+    },
+    {
+      "name": "Missing layer, invalid offsets and unresolved target ownership preserve source and Redo",
+      "passed": true
+    },
+    {
+      "name": "A namespace URI that resembles an owned GUID remains namespace data",
+      "passed": true
+    },
+    {
+      "name": "Unmapped encoded and resource aliases cannot be prepared for a destructive Cut",
+      "passed": true
+    },
+    {
+      "name": "Clipboard corpus: call-center-source.story",
+      "passed": true
+    },
+    {
+      "name": "Clipboard corpus: e-learning-battleship-game.story",
+      "passed": true
+    },
+    {
+      "name": "Clipboard corpus: GetTheBananas-JeanetteBrooks.story",
+      "passed": true
+    },
+    {
+      "name": "Clipboard corpus: multiplechoice - SL2 Backup.story",
+      "passed": true
+    },
+    {
+      "name": "Clipboard corpus: multiplechoice.story",
+      "passed": true
+    },
+    {
+      "name": "Clipboard corpus: multiple_dots.story",
+      "passed": true
+    },
+    {
+      "name": "Clipboard corpus: PirateWars-Saglam.story",
+      "passed": true
+    },
+    {
+      "name": "Clipboard corpus: RandomDiceGameDownload-DianaMyers.story",
+      "passed": true
+    },
+    {
+      "name": "Clipboard corpus: scoreboard-results-template.story",
+      "passed": true
+    },
+    {
+      "name": "Clipboard corpus: shootout - SL2 Backup.story",
+      "passed": true
+    },
+    {
+      "name": "Clipboard corpus: shootout.story",
+      "passed": true
+    },
+    {
+      "name": "Clipboard corpus: SL360-JEOPARDY.story",
+      "passed": true
+    },
+    {
+      "name": "Clipboard corpus: Module 1 - CA.story",
+      "passed": true
+    },
+    {
+      "name": "Clipboard corpus: Sample Quiz Module 1.story",
+      "passed": true
+    },
+    {
+      "name": "Clipboard corpus: Module 2 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Clipboard corpus: Sample Quiz Module 2.story",
+      "passed": true
+    },
+    {
+      "name": "Clipboard corpus: Module 3 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Clipboard corpus: Sample Quiz Module 3.story",
+      "passed": true
+    },
+    {
+      "name": "Clipboard corpus: Module 4 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Clipboard corpus: Sample Quiz Module 4.story",
+      "passed": true
+    },
+    {
+      "name": "Clipboard corpus: Module 5 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Clipboard corpus: Sample Quiz Module 5.story",
+      "passed": true
+    },
+    {
+      "name": "Clipboard corpus: Module 6 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Clipboard corpus: Sample Quiz Module 6.story",
+      "passed": true
+    },
+    {
+      "name": "Clipboard corpus: Module 7 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Clipboard corpus: Sample Quiz Module 7.story",
+      "passed": true
+    },
+    {
+      "name": "Clipboard corpus: Module 8 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Clipboard corpus: Sample Quiz Module 8.story",
+      "passed": true
+    },
+    {
+      "name": "Clipboard corpus: Coronavirus Presentation - backup.story",
+      "passed": true
+    },
+    {
+      "name": "Clipboard corpus: T\u0026D Skill Assessment - SL2 Backup.story",
+      "passed": true
+    },
+    {
+      "name": "Clipboard corpus: T\u0026D Skill Assessment.story",
+      "passed": true
+    },
+    {
+      "name": "Clipboard corpus: Understanding the 7th Edition of APA Style.story",
+      "passed": true
+    }
+  ],
+  "corpus": [
+    {
+      "file": "call-center-source.story",
+      "cross_slide": true
+    },
+    {
+      "file": "e-learning-battleship-game.story",
+      "cross_slide": true
+    },
+    {
+      "file": "GetTheBananas-JeanetteBrooks.story",
+      "cross_slide": true
+    },
+    {
+      "file": "multiplechoice - SL2 Backup.story",
+      "cross_slide": true
+    },
+    {
+      "file": "multiplechoice.story",
+      "cross_slide": true
+    },
+    {
+      "file": "multiple_dots.story",
+      "cross_slide": true
+    },
+    {
+      "file": "PirateWars-Saglam.story",
+      "cross_slide": true
+    },
+    {
+      "file": "RandomDiceGameDownload-DianaMyers.story",
+      "cross_slide": true
+    },
+    {
+      "file": "scoreboard-results-template.story",
+      "cross_slide": true
+    },
+    {
+      "file": "shootout - SL2 Backup.story",
+      "cross_slide": true
+    },
+    {
+      "file": "shootout.story",
+      "cross_slide": true
+    },
+    {
+      "file": "SL360-JEOPARDY.story",
+      "cross_slide": true
+    },
+    {
+      "file": "Module 1 - CA.story",
+      "cross_slide": true
+    },
+    {
+      "file": "Sample Quiz Module 1.story",
+      "cross_slide": true
+    },
+    {
+      "file": "Module 2 Storyline.story",
+      "cross_slide": true
+    },
+    {
+      "file": "Sample Quiz Module 2.story",
+      "cross_slide": true
+    },
+    {
+      "file": "Module 3 Storyline.story",
+      "cross_slide": true
+    },
+    {
+      "file": "Sample Quiz Module 3.story",
+      "cross_slide": true
+    },
+    {
+      "file": "Module 4 Storyline.story",
+      "cross_slide": true
+    },
+    {
+      "file": "Sample Quiz Module 4.story",
+      "cross_slide": true
+    },
+    {
+      "file": "Module 5 Storyline.story",
+      "cross_slide": true
+    },
+    {
+      "file": "Sample Quiz Module 5.story",
+      "cross_slide": true
+    },
+    {
+      "file": "Module 6 Storyline.story",
+      "cross_slide": true
+    },
+    {
+      "file": "Sample Quiz Module 6.story",
+      "cross_slide": true
+    },
+    {
+      "file": "Module 7 Storyline.story",
+      "cross_slide": true
+    },
+    {
+      "file": "Sample Quiz Module 7.story",
+      "cross_slide": true
+    },
+    {
+      "file": "Module 8 Storyline.story",
+      "cross_slide": true
+    },
+    {
+      "file": "Sample Quiz Module 8.story",
+      "cross_slide": true
+    },
+    {
+      "file": "Coronavirus Presentation - backup.story",
+      "cross_slide": true
+    },
+    {
+      "file": "T\u0026D Skill Assessment - SL2 Backup.story",
+      "cross_slide": true
+    },
+    {
+      "file": "T\u0026D Skill Assessment.story",
+      "cross_slide": true
+    },
+    {
+      "file": "Understanding the 7th Edition of APA Style.story",
+      "cross_slide": true
+    }
+  ],
+  "limitations": "Versioned selected-object clipboard within one project session. Picture/resource objects stay in their source part until relationship transfer is mapped. Native OS clipboard transport and native Storyline acceptance are separate from Core checks."
+}

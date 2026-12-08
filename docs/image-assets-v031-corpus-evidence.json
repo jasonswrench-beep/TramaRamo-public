@@ -1,0 +1,717 @@
+{
+  "algorithm": "R + base62-encoded unsigned little-endian UInt64 from first eight Guid.ToByteArray bytes; alphabet 0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+  "algorithmEvidence": "Inferred deterministic naming rule, checked directly against packaged XML GUIDs and ZIP members; not recovered from managed implementation.",
+  "totals": {
+    "projects": 32,
+    "metadata_noChecksum": 906,
+    "references_noChecksum": 2831,
+    "metadata_checksumAgree": 365,
+    "references_checksumAgree": 738
+  },
+  "skipped": [
+    {
+      "source": "{cmm125-2017}\\Graphics\\Games\\PirateWars-Saglam - SL1 Backup.story",
+      "reason": "BadZipFile"
+    },
+    {
+      "source": "{cmm125-2017}\\Graphics\\Games\\TriviaTemplate-TimSlade.story",
+      "reason": "BadZipFile"
+    },
+    {
+      "source": "{cmm125-2017}\\Graphics\\Games\\GetBananas-JeanetteBrooks\\GetTheBananas-JeanetteBrooks - SL1 Backup.story",
+      "reason": "BadZipFile"
+    }
+  ],
+  "projects": [
+    {
+      "file": "e-learning-battleship-game.story",
+      "source": "{cmm125-2017}\\Graphics\\Games\\e-learning-battleship-game.story",
+      "imageMedia": 14,
+      "imageMetadata": 0,
+      "metadataMapping": {},
+      "imageReferences": 0,
+      "referenceMapping": {},
+      "uniqueReferencedAssets": 0,
+      "metadataExceptions": [],
+      "referenceExceptions": []
+    },
+    {
+      "file": "multiplechoice - SL2 Backup.story",
+      "source": "{cmm125-2017}\\Graphics\\Games\\multiplechoice - SL2 Backup.story",
+      "imageMedia": 24,
+      "imageMetadata": 11,
+      "metadataMapping": {
+        "noChecksum": 11
+      },
+      "imageReferences": 32,
+      "referenceMapping": {
+        "noChecksum": 32
+      },
+      "uniqueReferencedAssets": 11,
+      "metadataExceptions": [],
+      "referenceExceptions": []
+    },
+    {
+      "file": "multiplechoice.story",
+      "source": "{cmm125-2017}\\Graphics\\Games\\multiplechoice.story",
+      "imageMedia": 19,
+      "imageMetadata": 11,
+      "metadataMapping": {
+        "noChecksum": 11
+      },
+      "imageReferences": 32,
+      "referenceMapping": {
+        "noChecksum": 32
+      },
+      "uniqueReferencedAssets": 11,
+      "metadataExceptions": [],
+      "referenceExceptions": []
+    },
+    {
+      "file": "multiple_dots.story",
+      "source": "{cmm125-2017}\\Graphics\\Games\\multiple_dots.story",
+      "imageMedia": 19,
+      "imageMetadata": 11,
+      "metadataMapping": {
+        "noChecksum": 11
+      },
+      "imageReferences": 80,
+      "referenceMapping": {
+        "noChecksum": 80
+      },
+      "uniqueReferencedAssets": 11,
+      "metadataExceptions": [],
+      "referenceExceptions": []
+    },
+    {
+      "file": "PirateWars-Saglam.story",
+      "source": "{cmm125-2017}\\Graphics\\Games\\PirateWars-Saglam.story",
+      "imageMedia": 34,
+      "imageMetadata": 20,
+      "metadataMapping": {
+        "noChecksum": 20
+      },
+      "imageReferences": 77,
+      "referenceMapping": {
+        "noChecksum": 77
+      },
+      "uniqueReferencedAssets": 19,
+      "metadataExceptions": [],
+      "referenceExceptions": []
+    },
+    {
+      "file": "RandomDiceGameDownload-DianaMyers.story",
+      "source": "{cmm125-2017}\\Graphics\\Games\\RandomDiceGameDownload-DianaMyers.story",
+      "imageMedia": 49,
+      "imageMetadata": 29,
+      "metadataMapping": {
+        "noChecksum": 29
+      },
+      "imageReferences": 86,
+      "referenceMapping": {
+        "noChecksum": 86
+      },
+      "uniqueReferencedAssets": 29,
+      "metadataExceptions": [],
+      "referenceExceptions": []
+    },
+    {
+      "file": "scoreboard-results-template.story",
+      "source": "{cmm125-2017}\\Graphics\\Games\\scoreboard-results-template.story",
+      "imageMedia": 12,
+      "imageMetadata": 3,
+      "metadataMapping": {
+        "noChecksum": 3
+      },
+      "imageReferences": 4,
+      "referenceMapping": {
+        "noChecksum": 4
+      },
+      "uniqueReferencedAssets": 1,
+      "metadataExceptions": [],
+      "referenceExceptions": []
+    },
+    {
+      "file": "shootout - SL2 Backup.story",
+      "source": "{cmm125-2017}\\Graphics\\Games\\shootout - SL2 Backup.story",
+      "imageMedia": 36,
+      "imageMetadata": 19,
+      "metadataMapping": {
+        "noChecksum": 19
+      },
+      "imageReferences": 226,
+      "referenceMapping": {
+        "noChecksum": 226
+      },
+      "uniqueReferencedAssets": 19,
+      "metadataExceptions": [],
+      "referenceExceptions": []
+    },
+    {
+      "file": "shootout.story",
+      "source": "{cmm125-2017}\\Graphics\\Games\\shootout.story",
+      "imageMedia": 31,
+      "imageMetadata": 19,
+      "metadataMapping": {
+        "noChecksum": 19
+      },
+      "imageReferences": 226,
+      "referenceMapping": {
+        "noChecksum": 226
+      },
+      "uniqueReferencedAssets": 19,
+      "metadataExceptions": [],
+      "referenceExceptions": []
+    },
+    {
+      "file": "SL360-JEOPARDY.story",
+      "source": "{cmm125-2017}\\Graphics\\Games\\SL360-JEOPARDY.story",
+      "imageMedia": 25,
+      "imageMetadata": 3,
+      "metadataMapping": {
+        "noChecksum": 3
+      },
+      "imageReferences": 3,
+      "referenceMapping": {
+        "noChecksum": 3
+      },
+      "uniqueReferencedAssets": 3,
+      "metadataExceptions": [],
+      "referenceExceptions": []
+    },
+    {
+      "file": "GetTheBananas-JeanetteBrooks.story",
+      "source": "{cmm125-2017}\\Graphics\\Games\\GetBananas-JeanetteBrooks\\GetTheBananas-JeanetteBrooks.story",
+      "imageMedia": 237,
+      "imageMetadata": 13,
+      "metadataMapping": {
+        "noChecksum": 13
+      },
+      "imageReferences": 259,
+      "referenceMapping": {
+        "noChecksum": 259
+      },
+      "uniqueReferencedAssets": 13,
+      "metadataExceptions": [],
+      "referenceExceptions": []
+    },
+    {
+      "file": "Module 1 - CA.story",
+      "source": "{cmm125-2017}\\M1\\Module 1 - CA.story",
+      "imageMedia": 110,
+      "imageMetadata": 72,
+      "metadataMapping": {
+        "noChecksum": 72
+      },
+      "imageReferences": 71,
+      "referenceMapping": {
+        "noChecksum": 71
+      },
+      "uniqueReferencedAssets": 71,
+      "metadataExceptions": [],
+      "referenceExceptions": []
+    },
+    {
+      "file": "Sample Quiz Module 1.story",
+      "source": "{cmm125-2017}\\M1\\Sample Quiz Module 1.story",
+      "imageMedia": 102,
+      "imageMetadata": 63,
+      "metadataMapping": {
+        "noChecksum": 63
+      },
+      "imageReferences": 510,
+      "referenceMapping": {
+        "noChecksum": 510
+      },
+      "uniqueReferencedAssets": 63,
+      "metadataExceptions": [],
+      "referenceExceptions": []
+    },
+    {
+      "file": "Module 2 Storyline.story",
+      "source": "{cmm125-2017}\\M2\\Module 2 Storyline.story",
+      "imageMedia": 103,
+      "imageMetadata": 54,
+      "metadataMapping": {
+        "noChecksum": 54
+      },
+      "imageReferences": 53,
+      "referenceMapping": {
+        "noChecksum": 53
+      },
+      "uniqueReferencedAssets": 53,
+      "metadataExceptions": [],
+      "referenceExceptions": []
+    },
+    {
+      "file": "Sample Quiz Module 2.story",
+      "source": "{cmm125-2017}\\M2\\Sample Quiz Module 2.story",
+      "imageMedia": 69,
+      "imageMetadata": 4,
+      "metadataMapping": {
+        "noChecksum": 4
+      },
+      "imageReferences": 3,
+      "referenceMapping": {
+        "noChecksum": 3
+      },
+      "uniqueReferencedAssets": 3,
+      "metadataExceptions": [],
+      "referenceExceptions": []
+    },
+    {
+      "file": "Module 3 Storyline.story",
+      "source": "{cmm125-2017}\\M3\\Module 3 Storyline.story",
+      "imageMedia": 109,
+      "imageMetadata": 54,
+      "metadataMapping": {
+        "noChecksum": 54
+      },
+      "imageReferences": 53,
+      "referenceMapping": {
+        "noChecksum": 53
+      },
+      "uniqueReferencedAssets": 53,
+      "metadataExceptions": [],
+      "referenceExceptions": []
+    },
+    {
+      "file": "Sample Quiz Module 3.story",
+      "source": "{cmm125-2017}\\M3\\Sample Quiz Module 3.story",
+      "imageMedia": 57,
+      "imageMetadata": 20,
+      "metadataMapping": {
+        "noChecksum": 20
+      },
+      "imageReferences": 226,
+      "referenceMapping": {
+        "noChecksum": 226
+      },
+      "uniqueReferencedAssets": 19,
+      "metadataExceptions": [],
+      "referenceExceptions": []
+    },
+    {
+      "file": "Module 4 Storyline.story",
+      "source": "{cmm125-2017}\\M4\\Module 4 Storyline.story",
+      "imageMedia": 99,
+      "imageMetadata": 53,
+      "metadataMapping": {
+        "noChecksum": 53
+      },
+      "imageReferences": 52,
+      "referenceMapping": {
+        "noChecksum": 52
+      },
+      "uniqueReferencedAssets": 52,
+      "metadataExceptions": [],
+      "referenceExceptions": []
+    },
+    {
+      "file": "Sample Quiz Module 4.story",
+      "source": "{cmm125-2017}\\M4\\Sample Quiz Module 4.story",
+      "imageMedia": 26,
+      "imageMetadata": 12,
+      "metadataMapping": {
+        "noChecksum": 12
+      },
+      "imageReferences": 12,
+      "referenceMapping": {
+        "noChecksum": 12
+      },
+      "uniqueReferencedAssets": 11,
+      "metadataExceptions": [],
+      "referenceExceptions": []
+    },
+    {
+      "file": "Module 5 Storyline.story",
+      "source": "{cmm125-2017}\\M5\\Module 5 Storyline.story",
+      "imageMedia": 98,
+      "imageMetadata": 48,
+      "metadataMapping": {
+        "noChecksum": 48
+      },
+      "imageReferences": 47,
+      "referenceMapping": {
+        "noChecksum": 47
+      },
+      "uniqueReferencedAssets": 47,
+      "metadataExceptions": [],
+      "referenceExceptions": []
+    },
+    {
+      "file": "Sample Quiz Module 5.story",
+      "source": "{cmm125-2017}\\M5\\Sample Quiz Module 5.story",
+      "imageMedia": 33,
+      "imageMetadata": 12,
+      "metadataMapping": {
+        "noChecksum": 12
+      },
+      "imageReferences": 26,
+      "referenceMapping": {
+        "noChecksum": 26
+      },
+      "uniqueReferencedAssets": 12,
+      "metadataExceptions": [],
+      "referenceExceptions": []
+    },
+    {
+      "file": "Module 6 Storyline.story",
+      "source": "{cmm125-2017}\\M6\\Module 6 Storyline.story",
+      "imageMedia": 105,
+      "imageMetadata": 57,
+      "metadataMapping": {
+        "noChecksum": 57
+      },
+      "imageReferences": 56,
+      "referenceMapping": {
+        "noChecksum": 56
+      },
+      "uniqueReferencedAssets": 56,
+      "metadataExceptions": [],
+      "referenceExceptions": []
+    },
+    {
+      "file": "Sample Quiz Module 6.story",
+      "source": "{cmm125-2017}\\M6\\Sample Quiz Module 6.story",
+      "imageMedia": 217,
+      "imageMetadata": 183,
+      "metadataMapping": {
+        "noChecksum": 183
+      },
+      "imageReferences": 517,
+      "referenceMapping": {
+        "noChecksum": 517
+      },
+      "uniqueReferencedAssets": 183,
+      "metadataExceptions": [],
+      "referenceExceptions": []
+    },
+    {
+      "file": "Module 7 Storyline.story",
+      "source": "{cmm125-2017}\\M7\\Module 7 Storyline.story",
+      "imageMedia": 114,
+      "imageMetadata": 54,
+      "metadataMapping": {
+        "noChecksum": 54
+      },
+      "imageReferences": 53,
+      "referenceMapping": {
+        "noChecksum": 53
+      },
+      "uniqueReferencedAssets": 53,
+      "metadataExceptions": [],
+      "referenceExceptions": []
+    },
+    {
+      "file": "Sample Quiz Module 7.story",
+      "source": "{cmm125-2017}\\M7\\Sample Quiz Module 7.story",
+      "imageMedia": 35,
+      "imageMetadata": 12,
+      "metadataMapping": {
+        "noChecksum": 12
+      },
+      "imageReferences": 34,
+      "referenceMapping": {
+        "noChecksum": 34
+      },
+      "uniqueReferencedAssets": 12,
+      "metadataExceptions": [],
+      "referenceExceptions": []
+    },
+    {
+      "file": "Module 8 Storyline.story",
+      "source": "{cmm125-2017}\\M8\\Module 8 Storyline.story",
+      "imageMedia": 80,
+      "imageMetadata": 56,
+      "metadataMapping": {
+        "noChecksum": 56
+      },
+      "imageReferences": 55,
+      "referenceMapping": {
+        "noChecksum": 55
+      },
+      "uniqueReferencedAssets": 55,
+      "metadataExceptions": [],
+      "referenceExceptions": []
+    },
+    {
+      "file": "Sample Quiz Module 8.story",
+      "source": "{cmm125-2017}\\M8\\Sample Quiz Module 8.story",
+      "imageMedia": 38,
+      "imageMetadata": 11,
+      "metadataMapping": {
+        "noChecksum": 11
+      },
+      "imageReferences": 36,
+      "referenceMapping": {
+        "noChecksum": 36
+      },
+      "uniqueReferencedAssets": 11,
+      "metadataExceptions": [],
+      "referenceExceptions": []
+    },
+    {
+      "file": "Coronavirus Presentation - backup.story",
+      "source": "{articulate-projects}\\Coronavirus Presentation - backup.story",
+      "imageMedia": 412,
+      "imageMetadata": 26,
+      "metadataMapping": {
+        "checksumAgree": 26
+      },
+      "imageReferences": 51,
+      "referenceMapping": {
+        "checksumAgree": 51
+      },
+      "uniqueReferencedAssets": 26,
+      "metadataExceptions": [],
+      "referenceExceptions": []
+    },
+    {
+      "file": "T&D Skill Assessment - SL2 Backup.story",
+      "source": "{articulate-projects}\\T&D Skill Assessment - SL2 Backup.story",
+      "imageMedia": 25,
+      "imageMetadata": 2,
+      "metadataMapping": {
+        "noChecksum": 2
+      },
+      "imageReferences": 2,
+      "referenceMapping": {
+        "noChecksum": 2
+      },
+      "uniqueReferencedAssets": 2,
+      "metadataExceptions": [],
+      "referenceExceptions": []
+    },
+    {
+      "file": "T&D Skill Assessment.story",
+      "source": "{articulate-projects}\\T&D Skill Assessment.story",
+      "imageMedia": 46,
+      "imageMetadata": 2,
+      "metadataMapping": {
+        "checksumAgree": 2
+      },
+      "imageReferences": 2,
+      "referenceMapping": {
+        "checksumAgree": 2
+      },
+      "uniqueReferencedAssets": 2,
+      "metadataExceptions": [],
+      "referenceExceptions": []
+    },
+    {
+      "file": "Understanding the 7th Edition of APA Style.story",
+      "source": "{articulate-projects}\\Understanding the 7th Edition of APA Style.story",
+      "imageMedia": 711,
+      "imageMetadata": 314,
+      "metadataMapping": {
+        "checksumAgree": 314
+      },
+      "imageReferences": 569,
+      "referenceMapping": {
+        "checksumAgree": 569
+      },
+      "uniqueReferencedAssets": 297,
+      "metadataExceptions": [],
+      "referenceExceptions": []
+    },
+    {
+      "file": "call-center-source.story",
+      "source": "work\\storycanvas-v03\\call-center-source.story",
+      "imageMedia": 124,
+      "imageMetadata": 23,
+      "metadataMapping": {
+        "checksumAgree": 23
+      },
+      "imageReferences": 116,
+      "referenceMapping": {
+        "checksumAgree": 116
+      },
+      "uniqueReferencedAssets": 22,
+      "metadataExceptions": [],
+      "referenceExceptions": []
+    }
+  ],
+  "specialExamples": [
+    {
+      "file": "Module 1 - CA.story",
+      "part": "story/slides/slide.xml",
+      "object": "330887ae-22ee-4547-805f-384059a8e65f",
+      "name": "COMM 125 Intro",
+      "field": "thumbG",
+      "asset": "c21c123b-b2bc-43ac-871f-7de7c5f650fa",
+      "status": "noChecksum",
+      "candidates": [
+        "story/media/R5oEHLjlb4Hb.jpg"
+      ]
+    },
+    {
+      "file": "Module 1 - CA.story",
+      "part": "story/slides/slide16.xml",
+      "object": "f5f4e985-85c9-48fe-9967-9229f6aabf9f",
+      "name": "James C. McCroskey CommuniCast Communication Apprehension",
+      "field": "thumbG",
+      "asset": "46e77bcd-e561-479d-840b-25a5f18a54d8",
+      "status": "noChecksum",
+      "candidates": [
+        "story/media/R69DIKaUfZXh.jpg"
+      ]
+    },
+    {
+      "file": "Module 1 - CA.story",
+      "part": "story/slides/slide25.xml",
+      "object": "e9635ed7-f62d-4ce5-9aa7-7d19983ce2d6",
+      "name": "COMM 125 Outro",
+      "field": "thumbG",
+      "asset": "85d83239-0504-4b0f-b485-c05bd50a94f2",
+      "status": "noChecksum",
+      "candidates": [
+        "story/media/R6RXCcNCBW2r.jpg"
+      ]
+    },
+    {
+      "file": "Module 1 - CA.story",
+      "part": "story/slideLayouts/slideLayoutc.xml",
+      "object": "fcc44095-ea87-495e-a4e6-efb5d580fb80",
+      "name": "work_force.mov",
+      "field": "thumbG",
+      "asset": "a1a153f3-b0e8-4554-81bd-0d9a7bf3c0db",
+      "status": "noChecksum",
+      "candidates": [
+        "story/media/R5x2sArLqL0F.jpg"
+      ]
+    },
+    {
+      "file": "Module 1 - CA.story",
+      "part": "story/slideLayouts/slideLayout2f.xml",
+      "object": "450f1754-cbc5-4fab-9864-6b74a7df6c98",
+      "name": "lighthouse_fog_wide.mov",
+      "field": "thumbG",
+      "asset": "9771e074-8c54-4806-9b56-e4222b69a077",
+      "status": "noChecksum",
+      "candidates": [
+        "story/media/R6BOCwukoElA.jpg"
+      ]
+    }
+  ],
+  "specialPreviouslyUnresolved": [
+    {
+      "file": "T&D Skill Assessment - SL2 Backup.story",
+      "part": "story/slides/slide16.xml",
+      "object": [
+        {
+          "g": "6ec37421-ad54-4d73-8e8c-b406ae01a122",
+          "verG": "89194cdc-a1c2-485e-8095-d7656bf49a1e",
+          "typeName": "",
+          "id": "1",
+          "name": "Picture",
+          "state": "107335",
+          "zOrder": "3",
+          "editCtx": "Normal",
+          "initState": "",
+          "handCur": "true",
+          "rot": "13.5537643",
+          "acc": "true",
+          "assetG": "b4dba989-b62f-4909-94a7-38f8c1270a3b",
+          "imgSet": "true",
+          "blend": "srcCpy",
+          "useFileName": "true",
+          "freeForm": "false"
+        }
+      ],
+      "metadata": {
+        "g": "b4dba989-b62f-4909-94a7-38f8c1270a3b",
+        "verG": "12b4ae61-d7fb-4921-9d9a-060e588dd995",
+        "type": "Jpeg",
+        "displayName": "T&DCover.jpg",
+        "origFile": "{book-covers}\\T&DCover.jpg",
+        "source": "{book-covers}\\T&DCover.jpg",
+        "useCnt": "1",
+        "bytes": "3424339",
+        "modDT": "2014-12-31T23:17:26.8238751-05:00",
+        "addDT": "2015-02-04T20:25:21.330735-05:00"
+      },
+      "derivedLeaf": "R6GmJK4E4yK1",
+      "target": "story/media/R6GmJK4E4yK1.jpg",
+      "actualBytes": 571853,
+      "md5": "90A61CB96E679CEFB5D61B36A0595245",
+      "sha256": "638284a01beda357de04059adfb4000b8bb0a400a16a360495e4f0f751bdfd91"
+    },
+    {
+      "file": "Module 1 - CA.story",
+      "part": "story/slides/slide.xml",
+      "object": [
+        {
+          "g": "330887ae-22ee-4547-805f-384059a8e65f",
+          "verG": "516f5ac4-29b3-458c-a877-bf00239f1fa6",
+          "timeManagerVisibilityLocked": "false",
+          "typeName": "",
+          "id": "-1",
+          "name": "COMM 125 Intro",
+          "state": "110663",
+          "zOrder": "0",
+          "editCtx": "Normal",
+          "initState": "",
+          "handCur": "true",
+          "rot": "-1",
+          "acc": "true",
+          "assetG": "f097e294-2304-484e-8b98-0e8d077e1060",
+          "autoFit": "none",
+          "shdw": "none",
+          "wrap": "none",
+          "rtl": "false",
+          "defHorzAlign": "l",
+          "horzAlign": "not",
+          "vertAlign": "not",
+          "textDir": "not",
+          "ansG": "c1985ed3-bcce-4f2d-a0d6-87c1a74bb678",
+          "canDel": "true",
+          "canCopy": "true",
+          "codec": "h264",
+          "play": "auto",
+          "vol": "50",
+          "mute": "false",
+          "showCtrls": "false",
+          "full": "false",
+          "loop": "false",
+          "rew": "false",
+          "thumbType": "int",
+          "mode": "vid",
+          "compressOnPublish": "true",
+          "vidDispMode": "sld",
+          "brwsrDispMode": "none",
+          "vidSrcType": "local",
+          "vidG": "00000000-0000-0000-0000-000000000000",
+          "origThumbG": "00000000-0000-0000-0000-000000000000",
+          "thumbG": "c21c123b-b2bc-43ac-871f-7de7c5f650fa",
+          "flvG": "00000000-0000-0000-0000-000000000000",
+          "srcG": "00000000-0000-0000-0000-000000000000"
+        }
+      ],
+      "metadata": {
+        "g": "c21c123b-b2bc-43ac-871f-7de7c5f650fa",
+        "verG": "25fdf5e4-2b96-472e-ae74-d5f5f4c338b1",
+        "type": "Jpeg",
+        "displayName": "",
+        "origFile": "",
+        "source": "Pasted Image (720x405)",
+        "useCnt": "1",
+        "bytes": "0",
+        "modDT": "0001-01-01T00:00:00",
+        "addDT": "2017-09-10T12:32:05.8865679-04:00"
+      },
+      "derivedLeaf": "R5oEHLjlb4Hb",
+      "target": "story/media/R5oEHLjlb4Hb.jpg",
+      "actualBytes": 9978,
+      "md5": "50F46B71A838D9141B64FFD91880AD21",
+      "sha256": "c4bf1938b78546385c889f19e1cd34e31600d68116a9af0ee9f60922cfdf02e7"
+    }
+  ],
+  "distinctAssetGuidStemCollisions": [],
+  "ownerRelationshipConfirmation": {
+    "counts": {
+      "ownerRelationshipConfirmed": 3569
+    },
+    "unconfirmedExamples": []
+  }
+}

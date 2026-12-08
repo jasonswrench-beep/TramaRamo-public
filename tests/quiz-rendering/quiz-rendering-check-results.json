@@ -1,0 +1,34 @@
+[
+  {
+    "project": "Sample Quiz Module 1.story",
+    "controls": 40,
+    "selected": 10,
+    "containers": 10,
+    "sourceSha256": "778804E586D4A6EB7EE94987D96BC92B2DA819688F42419E6B5C241AB5CB1AFB",
+    "passed": true
+  },
+  {
+    "project": "Sample Quiz Module 5.story",
+    "controls": 40,
+    "selected": 10,
+    "containers": 10,
+    "sourceSha256": "45E66FA9EA77D051E786AA5B5ADC42992A70D4690CD2811D167F1B60BE97AB54",
+    "passed": true
+  },
+  {
+    "project": "Sample Quiz Module 6.story",
+    "controls": 40,
+    "selected": 10,
+    "containers": 10,
+    "sourceSha256": "E9CEA9B0C0077E74428D6CD74A17855C8CDC2318F657CCC63EB9441A1BA88FC4",
+    "passed": true
+  },
+  {
+    "check": "Synthetic selected checkbox with inherited label",
+    "passed": true
+  },
+  {
+    "check": "Existing Call Center PLAY button",
+    "passed": true
+  }
+]

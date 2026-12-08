@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <!-- The release SBOM requires every first-party component to carry the product version. -->
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Resources/storycanvas-scorm12-runtime.js" />
+    <EmbeddedResource Include="Resources/storycanvas-scorm12-course.js" />
+    <EmbeddedResource Include="Resources/storycanvas-scorm12-location.js" />
+    <EmbeddedResource Include="Resources/storycanvas-scorm12-course-resume.js" />
+    <EmbeddedResource Include="Resources/storycanvas-html-player.js" />
+  </ItemGroup>
+</Project>

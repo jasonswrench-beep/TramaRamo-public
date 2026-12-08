@@ -1,0 +1,17 @@
+{
+  "core_sha256": "C16D30248029940D1C509A8DC65874C2A68A41A708E8F4FCFB61F1BC13CC3C75",
+  "source_sha256": "1b64cd693826edeb5bbfa2269ae90fb7702fc57627d3972d2d15002e2dda026c",
+  "native_saved_sha256": "d5e466622c533f6987774e1ca74137432d45d0e2b387911c055cae1d7ed39776",
+  "content_inventory_equal": true,
+  "native_360_version": "3.130.39111.0",
+  "observed": [
+    "API-created three-slide/two-scene course opened",
+    "text and rounded rectangle rendered",
+    "native Save As to separate copy",
+    "native saved copy closed and reopened with both scenes and three slides"
+  ],
+  "limits": [
+    "Font sizes remain raw source units in existing editor/factory; requested32 shows57 in legacy1280width. Modern flag alone shows42.5; native32 saves rich24 and resize32. Full point/source scaling is separate follow-up; no silent scaling-mode change applied.",
+    "Playback, scoring, publishing and broad native format equivalence not tested."
+  ]
+}

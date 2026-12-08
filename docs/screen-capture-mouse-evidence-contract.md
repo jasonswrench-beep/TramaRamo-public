@@ -1,0 +1,9 @@
+# Screen-capture mouse resource evidence contract
+
+`GetScreenCaptureMouseInventory()` is a separate bounded read-only prerequisite for Chapter 12 cursor work. It admits only a unique direct, ungrouped, non-inherited `recMouse` under one base-slide or regular-layer `shapeLst` whose nonempty object/asset GUIDs resolve to the exact current project model.
+
+The asset must resolve through exactly one owning-slide internal media relationship to one case-sensitive GUID-derived image member. The detached record retains slide/layer/object identity, direct source order, asset and relationship identity, package part/extension, bounded byte count, SHA-256 and unambiguous Default/Override content-type source. External, duplicate, missing, grouped, non-image, oversized and stem-mismatched sources contribute no record. Inspection changes neither package bytes nor Undo history.
+
+This resource evidence does not associate a mouse object with a `backPic`, `actSubFrm`, raw recording or action. It does not interpret path, curve, speed, entry direction, click/double-click/highlight/sound, timeline, prior-slide continuity, custom cursor format, playback mode, caption, hotspot, question, authoring or export. Chapter 12 printed 270-275/PDF 288-293 was read before implementation and keeps these learner-visible cursor behaviors separate from the underlying screen image and recording.
+
+The focused PackageHistory source case covers exact base/layer owner, resource, content type, byte identity and order plus grouped, unknown-asset, external and duplicate rejection with package/history purity. It is authored but uncompiled because this runtime has no .NET/Windows toolchain. Windows promotion must compile serially with shared compilation disabled and compare the retained 129 real `recMouse` examples and disposable native Save As copies before any cross-component or behavior contract is added.

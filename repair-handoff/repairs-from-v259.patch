@@ -1,0 +1,620 @@
+--- a/SOURCE_CHECKPOINT.json
++++ b/SOURCE_CHECKPOINT.json
+@@ -2,8 +2,8 @@
+   "product": "StoryCanvas",
+   "version": "0.24.0",
+   "checkpoint_kind": "isolated-source-untested",
+-  "completed_increment": "Verified Claude's separate Windows-compiled v244 evidence, reconciled its 24 compiler-only fixes byte-for-byte into the newer continuation without overwriting post-v244 work, retained all 40 deterministic failures, and implemented an auto-height wrapping command bar for the minimum-width regression pending Windows rerun",
+-  "next_incomplete_work": "On Windows, compile the entire current continuation serially with shared compilation disabled, rerun the exact 1080x700 command-bar case and routed layer-properties regression first, then work the retained 40-failure queue from the earliest isolated failure; if Windows remains unavailable, diagnose the routed layer-properties selection/settings/duration regression and other non-native failures without changing tested outputs",
++  "completed_increment": "Repaired the confirmed Windows handoff defects and added a serial 34-suite validation runner with external UTF-8 logs, optional continued failure collection and exact checker/Core hashes; NewProject failures now retain bounded read-only project/error-banner context. All changed C#/PowerShell still requires Windows validation.",
++  "next_incomplete_work": "Compile this repaired source serially on a Windows scratch copy with shared compilation disabled; first rerun PackageHistory, both InitialState suites, Groups, Layer UI and NewProject UI, then all 34 suites with exact hashes/logs. Rebaseline the previous 38 failures before adding features; do not derive a passing aggregate or reuse old reports.",
+   "tested_baseline": {
+     "version": "0.24.0",
+     "library_version": 8,
+@@ -63,5 +63,18 @@
+     "Inspect the live editor after its desktop launch approval timeout",
+     "Open, Save As, close and reopen Normal, Hidden, text/style and direct-RGB-fill state fixtures in Storyline 360"
+   ],
++  "incoming_windows_handoff_20261125": {
++    "source_checkpoint": 259,
++    "all_34_projects_compiled": true,
++    "release_checks_passed": 29,
++    "full_run_measured_passed": 1802,
++    "full_run_measured_failed": 39,
++    "corrected_layer_suite_passed": 26,
++    "remaining_failures_after_separate_layer_fix": 38,
++    "aggregate_after_layer_fix_is_derived": true,
++    "layer_fixture_sha256": "905AB6614DEE2212F703CF49D720D1EF0D6434D54C08A7EC46CEA165C26BBFE2",
++    "provenance": "User-supplied Claude Windows handoff; full Windows logs remain external",
++    "current_repair_source_compiled": false
++  },
+   "promotion_allowed": false
+ }
+--- a/Validate-0.24.ps1
++++ b/Validate-0.24.ps1
+@@ -1,23 +1,37 @@
+-param([string[]]$Only=@())
++param([string[]]$Only=@(), [switch]$ContinueOnFailure, [string]$ResultsDirectory)
+ $ErrorActionPreference = 'Stop'
+ $root = $PSScriptRoot
+ $env:DOTNET_CLI_HOME = Join-Path $root '.dotnet-cli'
+ $env:NUGET_PACKAGES = Join-Path $root '.nuget-packages'
+ $env:DOTNET_CLI_TELEMETRY_OPTOUT = '1'
+ $env:DOTNET_SKIP_FIRST_TIME_EXPERIENCE = '1'
+-$out = Join-Path $root 'check-results\release-v024'
++$out = if ([string]::IsNullOrWhiteSpace($ResultsDirectory)) { Join-Path $root 'check-results\release-v024' } else { [System.IO.Path]::GetFullPath($ResultsDirectory) }
++if (-not [string]::IsNullOrWhiteSpace($ResultsDirectory) -and (Test-Path -LiteralPath $out)) { throw 'Choose a fresh external results directory to preserve previous logs.' }
+ New-Item -ItemType Directory -Path $out -Force | Out-Null
+ $projects = @('legacy-ole\LegacyOleChecks','initial-state\InitialStateChecks','StoryCanvas.InitialStateChecks\StoryCanvas.InitialStateChecks','layer-creation\LayerCreationChecks','StoryCanvas.LayerCreationChecks\StoryCanvas.LayerCreationChecks','project-creation\ProjectCreationChecks','StoryCanvas.NewProjectChecks\StoryCanvas.NewProjectChecks','portable-image-resources\PortableImageResourceChecks','portable-clipboard\PortableClipboardChecks','StoryCanvas.ImageResourceChecks\StoryCanvas.ImageResourceChecks','StoryCanvas.SlideTabChecks\StoryCanvas.SlideTabChecks','course-structure\CourseStructureChecks','StoryCanvas.CourseStructureChecks\StoryCanvas.CourseStructureChecks','slide-creation\SlideCreationChecks','StoryCanvas.SlideCreationChecks\StoryCanvas.SlideCreationChecks','course-organization\CourseOrganizationChecks','StoryCanvas.CourseOrganizationChecks\StoryCanvas.CourseOrganizationChecks','clipboard-images\ClipboardImageChecks','object-creation\ObjectCreationChecks','text-authoring\TextAuthoringChecks','object-arrangement\ObjectArrangementChecks','groups\GroupChecks','package-history\PackageHistoryChecks','object-structure\ObjectStructureChecks','object-clipboard\ObjectClipboardChecks','package-parts\PackagePartChecks','package-writer\PackageWriterChecks','save-reliability\SaveReliabilityChecks','StoryCanvas.ArrangementChecks\StoryCanvas.ArrangementChecks','StoryCanvas.AuthoringChecks\StoryCanvas.AuthoringChecks','StoryCanvas.DesktopChecks\StoryCanvas.DesktopChecks','StoryCanvas.FlowChecks\StoryCanvas.FlowChecks','StoryCanvas.CreationChecks\StoryCanvas.CreationChecks')
++$projects += 'release-inventory\ReleaseInventoryChecks'
++$unknown = @($Only | Where-Object { $_ -notin @($projects | ForEach-Object { Split-Path -Leaf $_ }) })
++if ($unknown.Count -gt 0) { throw ('Unknown suite name: '+($unknown -join ', ')) }
++$suiteResults = [System.Collections.Generic.List[object]]::new()
++$runStarted = [DateTimeOffset]::UtcNow
++function Save-SuiteSummary {
++    $summary = [ordered]@{ schema='storycanvas-validation-suites-v1'; started_utc=$runStarted; updated_utc=[DateTimeOffset]::UtcNow; source_root=$root; continue_on_failure=[bool]$ContinueOnFailure; suites=@($suiteResults.ToArray()); limitation='Suite exit results only; no derived check total, native acceptance or release promotion.' }
++    [System.IO.File]::WriteAllText((Join-Path $out 'suite-summary.json'),($summary | ConvertTo-Json -Depth 12),[System.Text.UTF8Encoding]::new($false))
++}
+ foreach ($project in $projects) {
+     $name = Split-Path -Leaf $project
+     if ($Only.Count -gt 0 -and $name -notin $Only) { continue }
++    $stage = 'build'; $suiteStarted = [DateTimeOffset]::UtcNow
++    try {
+     $projectFile = Join-Path $root ('tests\'+$project+'.csproj')
+-    & dotnet build $projectFile -c Release -m:1 -nr:false -p:UseSharedCompilation=false -p:BuildInParallel=false *> (Join-Path $out ($name+'.build.log'))
++    & dotnet build $projectFile -c Release -m:1 -nr:false -p:UseSharedCompilation=false -p:BuildInParallel=false 2>&1 | Out-File -LiteralPath (Join-Path $out ($name+'.build.log')) -Encoding utf8
+     if ($LASTEXITCODE -ne 0) { throw ('Build failed: '+$name) }
+     $framework = if ($name.StartsWith('StoryCanvas.')) { 'net10.0-windows' } else { 'net10.0' }
+     $assembly = Join-Path (Split-Path -Parent $projectFile) ('bin\Release\'+$framework+'\'+$name+'.dll')
+     $log = Join-Path $out ($name+'.run.log')
+-    & dotnet $assembly $root *> $log
++    $stage = 'run'
++    if ($name -eq 'ReleaseInventoryChecks') { & dotnet $assembly 2>&1 | Out-File -LiteralPath $log -Encoding utf8 }
++    else { & dotnet $assembly $root 2>&1 | Out-File -LiteralPath $log -Encoding utf8 }
+     if ($LASTEXITCODE -ne 0) { throw ('Checks failed: '+$name+'; see '+$log) }
+     if ($name -eq 'PackageWriterChecks' -or $name -eq 'SaveReliabilityChecks') {
+         $result = [System.IO.File]::ReadAllText($log,[System.Text.Encoding]::UTF8) | ConvertFrom-Json
+@@ -27,4 +41,17 @@
+         [System.IO.File]::WriteAllText((Join-Path $root ('docs\'+$report)),($result | ConvertTo-Json -Depth 40),[System.Text.UTF8Encoding]::new($false))
+     }
+     Write-Output ('Passed '+$name)
++    $coreAssembly = Join-Path (Split-Path -Parent $assembly) 'StoryCanvas.Core.dll'
++    $suiteResults.Add([ordered]@{ name=$name; status='passed'; started_utc=$suiteStarted; ended_utc=[DateTimeOffset]::UtcNow; run_log=$log; checker_sha256=(Get-FileHash -LiteralPath $assembly -Algorithm SHA256).Hash; core_sha256=(Get-FileHash -LiteralPath $coreAssembly -Algorithm SHA256).Hash })
++    Save-SuiteSummary
++    }
++    catch {
++        $suiteResults.Add([ordered]@{ name=$name; status='failed'; stage=$stage; started_utc=$suiteStarted; ended_utc=[DateTimeOffset]::UtcNow; build_log=(Join-Path $out ($name+'.build.log')); run_log=(Join-Path $out ($name+'.run.log')); detail=$_.Exception.Message })
++        Save-SuiteSummary
++        if (-not $ContinueOnFailure) { throw }
++        Write-Warning ($name+': '+$_.Exception.Message)
++    }
+ }
++Save-SuiteSummary
++$failedSuites = @($suiteResults | Where-Object { $_.status -eq 'failed' })
++if ($failedSuites.Count -gt 0) { throw (($failedSuites.Count.ToString())+' suite(s) failed; see '+(Join-Path $out 'suite-summary.json')) }
+--- a/docs/DEVELOPMENT_STATUS.md
++++ b/docs/DEVELOPMENT_STATUS.md
+@@ -3,6 +3,16 @@
+ BUILD_STATE: idle
+ ACTIVE_BUILD_UNTIL_UTC: none
+ 
++Continuation owner `offline-windows-defect-repair-20261125T1323Z` released its lease at `2026-11-25T13:38:24Z` after two saved increments, a browser retry and a final patch/preservation audit. New repair source remains uncompiled. First next step: use the fresh scratch focused Windows invocation in `windows-defect-repair-20261125.md`, then all 34 suites with external logs. Refresh the current artifact version before any further replacement. Do not discard the layer fixture at SHA-256 `905AB6614DEE2212F703CF49D720D1EF0D6434D54C08A7EC46CEA165C26BBFE2`.
++
++Active owner `offline-windows-defect-repair-20261125T1323Z` restored exact guarded version 259 (SHA-256 `A6C6DB61A598CBB39D23E43FCF9ABD5CA4FFE7A73E799D727EE767083201B940`) to a separate source directory after verifying ZIP integrity and the released prior lease. Scope is the confirmed Windows defect queue supplied in the November 25 handoff. No Windows builds or outputs overlap this isolated source-only work.
++
++Incoming November 25 Windows evidence supersedes the historical uncompiled statements below for version 259 only: Core/App/all 34 test projects built with zero errors, release inventory passed 29/29, wrapping command bar passed 1080px component layout, and the separately corrected layer UI suite passed 26/26. Full baseline measured 1,802/39; after that one fixture correction 38 failures remain, but the derived aggregate was not rerun. The retained layer expectation is 8.5 seconds. Current repair source is again `[~]` until compiled on Windows. See `windows-defect-repair-20261125.md` for evidence boundaries, fixes, and exact next tests.
++
++Guarded version 260 preserved the first defect-repair increment at SHA-256 `8D3D637BE5ECE70ACBAD61243B82EA5A1800F5B62AAA20B3DD988D3D68B2F0B6`; the lease remained active and work immediately continued. The serial validation entry point now selects all 34 suites, uses no arguments for ReleaseInventory, optionally continues failures, retains nonzero failure exit, supports a fresh external results directory and writes per-suite status/checker/Core hashes. NewProject failures retain bounded read-only project and app-error context without suppressing assertions. These runner/diagnostic additions are source-only; PowerShell and C# are deferred. Exact Node runtime checks pass 18 player/106 SCORM assertions. A generated patch was applied to a fresh temporary version-259 extraction and reconstructed all 790 source files byte-for-byte; the temporary extraction was cleaned after that successful comparison.
++
++Guarded version 261 preserved the serial runner/diagnostic handoff at SHA-256 `3022CB9666180EBD360F55C1F5A06186317DA5EF10081884823081058981E9AC`; work continued with a fresh browser attempt. This environment now exposes a Chromium launcher but its target binary `/usr/lib/chromium/chromium` is missing; Playwright's own default binary is also absent. Zero browser assertions ran. The harness error formatter now omits giant launch-command lines so it retains the actual cause; the JS syntax check and all 18 player/106 SCORM Node assertions pass again. This updates the current environment limitation without erasing earlier socket-denial evidence below. The exact incoming layer-fix file SHA-256 is preserved as `905AB6614DEE2212F703CF49D720D1EF0D6434D54C08A7EC46CEA165C26BBFE2`.
++
+ Active continuation owner `offline-release-command-integration-20261125T0226Z` claimed the released version-254 checkpoint after exact archive SHA-256 and ZIP-integrity verification. Scope is the next reversible source-only release-command integration increment; tested binaries/reports and original `.story` files remain untouched.
+ 
+ Concurrent Windows evidence received during this lease was verified rather than used as a replacement. Claude's corrected v244 ZIP SHA-256 `D2187DE81D6414418FC506007B89717DFD22B89B20C5ED7DC5D2F553F9D0FFE8` and patch SHA-256 `1E7FD18FE23DD04B6BBC6DC39D2EF3F8950EDB62E68CFFE89ADA653B40F00D6E` match the supplied manifest; the ZIP is intact. That branch built Core/App/all 34 test projects and ran 1,795 passing/40 failing checks. Its 24 compiler-only changes were applied to the newer continuation and every changed file now matches the compiled branch byte-for-byte. Post-v244 files remain uncompiled, so the current source is not promoted. See `concurrent-source-reconciliation-claude-v244.md`.
+--- a/docs/build-lease.json
++++ b/docs/build-lease.json
+@@ -1,9 +1,9 @@
+ {
+-  "owner": "offline-release-command-integration-20261125T0226Z",
++  "owner": "offline-windows-defect-repair-20261125T1323Z",
+   "state": "released",
+-  "started_utc": "2026-11-25T02:26:30Z",
+-  "until_utc": "2026-11-25T03:56:30Z",
+-  "released_utc": "2026-11-25T02:44:29Z",
+-  "scope": "Continue exact Library version 254 in the isolated restored source by integrating the closed PE architecture and runtime-prerequisite evidence into the explicit read-only release inspection command; preserve tested binaries/reports and perform no publishing, installation, signing, execution of shipped code or network package retrieval.",
+-  "result": "Released after guarded versions 255-258 advanced release-command/runtime/native-absence/installer-history planning evidence, then verified and reconciled Claude's separately Windows-compiled v244 branch: all 24 compiler-only files match byte-for-byte, its 1,795-pass/40-fail result is retained, and the minimum-width command bar has a source-only wrap fix pending Windows rerun."
++  "started_utc": "2026-11-25T13:23:44Z",
++  "until_utc": "2026-11-25T14:23:44Z",
++  "released_utc": "2026-11-25T13:38:24Z",
++  "scope": "Repair the confirmed Windows handoff failures in a separate source copy of exact version 259; no Windows build or writes to C:\\Dev are possible here. Preserve tested binaries/reports and source originals. Retain the known layer-fixture correction; start with unique state-fixture paths and null-parent XML reference scans.",
++  "result": "Released after defect-repair checkpoint 260 and serial-runner/diagnostic checkpoint 261 were saved, followed immediately by browser retry/diagnostic hardening and final full-tree patch verification. 18 player and 106 SCORM Node assertions pass; no C#/PowerShell or browser validation is credited. Final source and next Windows instructions are preserved in the guarded log-bearing save."
+ }
+--- a/docs/build-run-log.md
++++ b/docs/build-run-log.md
+@@ -1,4 +1,16 @@
+ # StoryCanvas build run log
++
++## 2026-11-25 defect repair continuation
++
++- Start: 8:23:44 AM EST (`2026-11-25T13:23:44Z`).
++- End: 8:38:24 AM EST (`2026-11-25T13:38:24Z`); elapsed 00:14:40 through lease release, with final save verification following.
++- Lease: `offline-windows-defect-repair-20261125T1323Z`, isolated restored version-259 source only; previous lease released, no overlapping build outputs.
++- Checklist advanced: retained incoming version-259 compile/29 release checks/1080px layout/layer-26-of-26 evidence; authored null-parent scan, state path, variable-preserving fixture, SBV length, corrupt recovery diagnostic/canonical quarantine-restore, manifest whitespace, notes fixture and captured-history assertion repairs. All new changes remain `[~]` pending Windows.
++- Checkpoint: exact parent 259 SHA-256 `A6C6DB61A598CBB39D23E43FCF9ABD5CA4FFE7A73E799D727EE767083201B940`; guarded 260 `8D3D637BE5ECE70ACBAD61243B82EA5A1800F5B62AAA20B3DD988D3D68B2F0B6`; guarded 261 `3022CB9666180EBD360F55C1F5A06186317DA5EF10081884823081058981E9AC`. Final log-bearing browser-diagnostic/preservation checkpoint follows under the same artifact identity and version guard; its self hash is retained by the save receipt.
++- Checks: 18 player and 106 SCORM Node assertions pass, including a final repeat after the browser diagnostic change. Parent/archive/template ZIP integrity, unchanged reports/captures/template bytes, strict UTF-8, JSON/project/XAML parse, changed-C# structural smoke check, unique focused check names, all 34 serial project paths, compiler-pattern scan and full-tree patch application/reconstruction passed. Owned temporary patch-check extractions were removed after success. Incoming corrected layer-file SHA-256 matches `905AB6614DEE2212F703CF49D720D1EF0D6434D54C08A7EC46CEA165C26BBFE2` exactly. Browser startup failed with missing executables (zero assertions); no installation/download was attempted.
++- Deferred: current C# compilation and 34 Windows suites, actual editor, native Storyline, browser/AT, installer/signature. This Linux environment has no .NET compiler or access to C:\\Dev.
++- Stop: execution-turn handoff/context budget was approaching after the defect repairs, immediate runner/diagnostic continuation, saved checkpoints, browser retry and final reproducibility audit. No irreversible or cost-bearing operation caused the stop. Remaining failures need a measured Windows rebaseline; none are counted as newly passing here.
++- Next: complete the final save/preservation audit and release the lease; first Windows step is the fresh scratch focused rerun in `windows-defect-repair-20261125.md`, followed by all 34 suites.
+ 
+ ## 2026-11-24 resumed Codex continuation
+ 
+--- a/docs/final-build-checklist.md
++++ b/docs/final-build-checklist.md
+@@ -12,10 +12,16 @@
+ - [~] Text/Number/True-False variable default/create/guarded rename/delete.
+ - [~] Independent preview clock, bounded seek, navigation history and synthetic TimelineStart/TimelineEnd queue.
+ - [ ] Compile the entire isolated source on Windows serially with shared compilation disabled; fix any compiler/test failures without changing tested outputs in place.
++  - [x] Incoming November 25 Windows handoff reports version-259 Core/App and all 34 test projects compiling, and ReleaseInventory 29/29. This is external handoff evidence; subsequent repair source below requires a new compile.
++  - [~] November 25 defect repairs: null-parent reference scans, unique state fixtures, preserved AddSlide variable XML, SBV minimum timing length, recovery corrupt-entry diagnostics/original restore paths, strict resume-manifest whitespace handling, and corrected notes/state/variable/history fixtures. Focused regressions authored; Windows rerun queued in `windows-defect-repair-20261125.md`.
+   - [~] Concurrent v244 Windows compile evidence reconciled: Core/App/all 34 test projects compiled after 24 mechanical fixes; 1,795 passed and 40 failed. All 24 fixed current files match that compiled branch byte-for-byte, but post-v244 source remains uncompiled and the 40 failures remain open.
+ - [ ] Run focused PackageHistory and WPF cases, then the complete regression/corpus/preservation suites.
++  - [~] Serial Windows runner now includes ReleaseInventory with its required no-argument invocation, a fresh external results directory, optional collection of all suite failures, persistent per-suite status/checker/Core hashes, and nonzero failure exit. PowerShell execution queued.
++  - [~] NewProject UI failures now record slide/variable/history/layer state and the actual bounded app error banner alongside the original stack to identify cascades. Assertions remain unchanged; Windows execution queued.
++  - [~] Browser smoke retry retains the actionable missing-executable diagnostic. This run reached zero browser assertions because both configured Chromium binaries are absent; all 124 synthetic Node assertions still pass.
+ - [ ] Inspect the actual StoryCanvas editor controls, minimum layout, keyboard/focus behavior and Save Copy flow.
+-  - [~] Minimum-width command bar now uses an auto-height wrapping panel instead of a clipped fixed horizontal stack; exact 1080×700 Windows layout/focus rerun remains pending.
++  - [x] Incoming November 25 Windows handoff reports the auto-height wrapping command bar passes the 1080px component layout case. Live editor appearance/focus/AT review remains pending.
++  - [x] Incoming November 25 Windows handoff reports the routed layer UI suite passes 26/26 after its duration expectation is corrected to 8.5 seconds. The one-value fixture correction is retained here; no new full-suite aggregate is claimed.
+ - [ ] Run disposable Storyline 360 open, separate Save As, close/reopen and independent XML/media inventory for newly authored structures.
+ - [ ] Produce final reports whose app/Core hashes match the tested binaries; refresh artifact metadata/version and retain the version guard before replacement.
+ 
+--- /dev/null
++++ b/docs/windows-defect-repair-20261125.md
+@@ -0,0 +1,48 @@
++# November 25 Windows defect repair continuation
++
++Status: `[~]` source repaired in an isolated copy of guarded version 259. Current C# changes have not compiled or run here. Do not credit a reduction from the Windows handoff's 38 remaining failures until Windows reruns the exact changed source.
++
++## Incoming Windows evidence
++
++The supplied November 25 handoff reports Core/App and all 34 test projects compiled without edits, 29/29 release inventory checks, and the 1080px wrapping command-bar case passing. The full as-received run measured 1,802 passes/39 failures. The separately corrected layer suite measured 26/26; 1,803/38 is a derived aggregate, not a measured full run. The only incoming source change is retained: the routed layer fixture expects `8.5`, matching the layer it creates. Original-course protection was reported for 35 sources, with all 30 recorded SHA-256 hashes matching. Full logs remain on Windows; this continuation has read the handoff, not independently executed those logs.
++
++## Repairs and classification
++
++| Area | Cause | Repair | Validation |
++| --- | --- | --- | --- |
++| State UI fixture | Repeated `stateful.story` destination | Unique filenames for stateful and custom-stateful helper calls | Windows queued |
++| Trigger/condition/variable reference scans | Document-owned whitespace has no XElement parent | Treat null parent as outside the selected owner and continue scanning its value; all reference rejection checks stay active | Focused whitespace/Undo regression authored; Windows queued |
++| Number preview/condition fixture | AddSlide rebuilds story XML from a constant, erasing variables | Extend current story and relationship XML instead | Variable/unknown-root preservation case authored; Windows queued |
++| Activation fixture | Preview asserted a clean baseline after deliberately adding a slide | Compare captured dirty, pending-change, Undo and Redo state as well as exact part bytes | Windows queued |
++| Group resize fixture | Undo after saving a changed group must differ from the saved snapshot | Require dirty state plus zero pending source changes, exact original output, Undo exhaustion and available Redo | Windows queued |
++| SBV parser | Two one-digit fractional timestamps require only 19 characters including comma | Admit the existing grammar's 19-character minimum | Existing mixed-fraction/BOM/timing cases retained; Windows queued |
++| Recovery catalog/trash | InvalidDataException is not IOException and escaped the diagnostic catch | Record an invalid snapshot diagnostic while scanning other candidates | Existing corrupt-candidate case retained; Windows queued |
++| Recovery quarantine restore | Restore chose GUID-D folder instead of original source-hash/GUID-N folder | Reconstruct the same canonical app-owned name from checked source hash/ID; reject noncanonical snapshot quarantine | Existing exact destination and restart catalog cases retained; Windows queued |
++| Resume archive verifier | Pretty XML writer emits document-level whitespace | Permit only whitespace XText outside root, retaining root/schema/order/attribute and comment/PI/DTD rejection | Writer/archive/preflight chain queued on Windows |
++| State fixture ownership | Template already contains Hover states and Review metadata/player strings | Use package-unique custom names for positive rename/delete cases; add explicit shared-template Hover rejection | Template XML independently inspected; Windows queued |
++| NewProject notes fixture | AddFirst creates a second note beside the template's empty note | Replace the fixture's existing note nodes before inserting its plain note | Windows queued |
++| NewProject variable fixture | Generic Score name collides with retained player metadata under conservative unused-name contract | Use a unique course variable name in the positive unused-variable case | Windows queued |
++
++The book's PDF pages 168–169 (printed 150–151), 183–184 (165–166), and 211–214 (193–196) were reread for state/trigger/variable workflows. This run repairs contracts already implemented; it does not add native source interpretations from the book.
++
++## Available checks
++
++Exact embedded resources passed 18 player assertions plus 40 adapter, 21 bootstrap, 22 location, 9 resume-bootstrap and 14 integrated SCORM Node assertions (106 SCORM total). These use synthetic DOM/LMS harnesses, not a real browser or LMS. Windows/.NET compilation, WPF, native Storyline, browser/AT, installer and signature checks remain queued. Existing parent binaries, reports, blank template and original courses are unchanged.
++
++A fresh Playwright attempt in this run could not launch a browser. The default headless-shell binary is absent, and the installed `/usr/bin/chromium` wrapper points to missing `/usr/lib/chromium/chromium` (exit 127). Zero browser assertions ran. The smoke harness now filters the unhelpful giant launch-command line before bounding its error text, so the actual missing-binary error remains visible. JavaScript syntax and all 124 existing Node assertions pass after that diagnostic-only change; no browser was downloaded or installed.
++
++## Exact next Windows work
++
++The serial `Validate-0.24.ps1` entry point now includes all 34 suites, invokes ReleaseInventory with no arguments, accepts a fresh `-ResultsDirectory` outside the checkpoint, and optionally uses `-ContinueOnFailure` to gather every selected suite result. It always exits with failure if any suite fails and writes a strict UTF-8 `suite-summary.json`; successful suites retain checker/Core hashes. Default early-stop behavior is retained. Run this only from the scratch source tree because individual fixture programs still update their local docs/captures.
++
++NewProject UI failure records now retain the existing full stack plus read-only slide count, pending changes, Undo/Redo, bounded variable names, selected layer and the app's actual error-banner title/text. Diagnostic failure is recorded separately without replacing the original exception. This will distinguish the first product/fixture rejection from later shared-window cascades; no assertions or success criteria are suppressed.
++
++Suggested focused invocation in PowerShell from the scratch tree:
++
++```powershell
++.\Validate-0.24.ps1 -Only PackageHistoryChecks,InitialStateChecks,StoryCanvas.InitialStateChecks,GroupChecks,StoryCanvas.LayerCreationChecks,StoryCanvas.NewProjectChecks -ContinueOnFailure -ResultsDirectory C:\Dev\StoryCanvas-validation\next-repair-focused
++```
++
++After collecting and resolving focused failures, use the same command without `-Only` and with a different fresh results directory to run all 34. These script changes have been statically reviewed but not executed in PowerShell here.
++
++Use a fresh scratch copy of this source. Build serially with shared compilation and node reuse disabled. Run PackageHistory, both InitialState suites, Groups, Layer UI and NewProject UI first, then all 34 suites. Preserve each failure and stack independently; do not derive a passing total. Any remaining NewProject failure must report the earliest failure before treating downstream `Single()` exceptions as independent defects. Record exact App/Core/source hashes with the new logs outside the checkpoint. Native/editor/browser acceptance and release delivery are still separate gates.
+--- a/src/StoryCanvas.Core/StoryRecoveryCatalog.cs
++++ b/src/StoryCanvas.Core/StoryRecoveryCatalog.cs
+@@ -66,7 +66,7 @@
+                     throw new InvalidDataException("A catalog entry is not a real snapshot directory.");
+                 candidates.Add(ReadCandidate(directory));
+             }
+-            catch (Exception exception) when (exception is ArgumentException or IOException or UnauthorizedAccessException
++            catch (Exception exception) when (exception is ArgumentException or InvalidDataException or IOException or UnauthorizedAccessException
+                 or NotSupportedException or JsonException or System.Xml.XmlException)
+             {
+                 diagnostics.Add(new StoryRecoveryDiagnostic(entry.FullName, exception.Message));
+--- a/src/StoryCanvas.Core/StoryRecoveryQuarantine.cs
++++ b/src/StoryCanvas.Core/StoryRecoveryQuarantine.cs
+@@ -53,6 +53,8 @@
+             throw new InvalidOperationException("The selected recovery changed; scan and plan retention again.");
+ 
+         var trash = ValidateRecoveryTrashRoot(recoveryTrashRoot, candidateAttestation.RecoveryRoot);
++        if (Path.GetFileName(candidate.RecoveryDirectory) != CanonicalRecoveryDirectoryName(candidate))
++            throw new NotSupportedException("Only canonically named app-owned recovery snapshots can be quarantined and restored to their original directory.");
+         var destination = Path.Combine(trash, candidate.RecoveryId.ToString("D"));
+         if (File.Exists(destination) || Directory.Exists(destination))
+             throw new IOException("The recovery quarantine destination already exists.");
+--- a/src/StoryCanvas.Core/StoryRecoveryQuarantineRestore.cs
++++ b/src/StoryCanvas.Core/StoryRecoveryQuarantineRestore.cs
+@@ -35,6 +35,9 @@
+ 
+ public static partial class StoryRecoveryCatalog
+ {
++    private static string CanonicalRecoveryDirectoryName(StoryRecoveryCandidate candidate) =>
++        "storycanvas-" + candidate.SourceSha256[..16].ToLowerInvariant() + "-" + candidate.RecoveryId.ToString("N");
++
+     private sealed record QuarantineEntryAttestation(
+         StoryRecoveryCandidate Candidate,
+         string RecoveryTrashRoot,
+@@ -76,7 +79,7 @@
+                 QuarantineEntries.Add(entry, new QuarantineEntryAttestation(candidate, trash, HashFile(candidate.MetadataPath)));
+                 results.Add(entry);
+             }
+-            catch (Exception exception) when (exception is ArgumentException or IOException or UnauthorizedAccessException
++            catch (Exception exception) when (exception is ArgumentException or InvalidDataException or IOException or UnauthorizedAccessException
+                 or NotSupportedException or System.Text.Json.JsonException or System.Xml.XmlException)
+             {
+                 diagnostics.Add(new StoryRecoveryDiagnostic(item.FullName, exception.Message));
+@@ -102,7 +105,7 @@
+             || entry.RecoveryId != current.RecoveryId || entry.PackageSize != current.PackageSize
+             || entry.PackageSha256 != current.PackageSha256 || entry.CapturedUtc != current.CapturedUtc)
+             throw new InvalidOperationException("The quarantined recovery changed; scan RecoveryTrash again.");
+-        var destination = Path.Combine(root, entry.RecoveryId.ToString("D"));
++        var destination = Path.Combine(root, CanonicalRecoveryDirectoryName(current));
+         if (File.Exists(destination) || Directory.Exists(destination))
+             throw new IOException("The original recovery destination is no longer fresh.");
+         var plan = new StoryRecoveryQuarantineRestorePlan(entry.RecoveryId, entry.QuarantineDirectory,
+@@ -128,7 +131,7 @@
+         var root = Path.GetFullPath(plan.RecoveryRoot).TrimEnd(Path.DirectorySeparatorChar, Path.AltDirectorySeparatorChar);
+         var trash = Path.GetDirectoryName(plan.SourceDirectory)!;
+         if (!Directory.Exists(root) || ValidateRecoveryTrashRoot(trash, root) != trash
+-            || plan.DestinationDirectory != Path.Combine(root, plan.RecoveryId.ToString("D"))
++            || plan.DestinationDirectory != Path.Combine(root, CanonicalRecoveryDirectoryName(current))
+             || File.Exists(plan.DestinationDirectory) || Directory.Exists(plan.DestinationDirectory))
+             throw new IOException("The recovery restore destination is no longer fresh.");
+         try
+--- a/src/StoryCanvas.Core/StorySbvInventory.cs
++++ b/src/StoryCanvas.Core/StorySbvInventory.cs
+@@ -113,7 +113,7 @@
+     {
+         start = 0;
+         end = 0;
+-        if (value.Length is < 21 or > 47) return false;
++        if (value.Length is < 19 or > 47) return false;
+         var separator = value.IndexOf(',');
+         if (separator <= 0 || separator != value.LastIndexOf(',')) return false;
+         return TryParseSbvTimestamp(value[..separator], out start)
+--- a/src/StoryCanvas.Core/StoryScorm12ResumeArchiveVerifier.cs
++++ b/src/StoryCanvas.Core/StoryScorm12ResumeArchiveVerifier.cs
+@@ -144,7 +144,7 @@
+         var organizationIdentifier = "ORG-" + runtime.CourseIdentifier;
+         var itemIdentifier = "ITEM-" + runtime.CourseIdentifier;
+         var resourceIdentifier = "RESOURCE-" + runtime.CourseIdentifier;
+-        if (document.Nodes().Any(node => node is not XElement)
++        if (document.Nodes().Any(node => node is not XElement && (node is not XText text || !string.IsNullOrWhiteSpace(text.Value)))
+             || document.DescendantNodes().Any(node => node is XComment or XProcessingInstruction or XDocumentType)
+             || document.Declaration?.Encoding?.ToLowerInvariant() != "utf-8" || root?.Name != cp + "manifest"
+             || root.Attribute("identifier")?.Value != identifier || root.Attribute("version")?.Value != "1.0"
+--- a/src/StoryCanvas.Core/StoryTriggerNumberCondition.cs
++++ b/src/StoryCanvas.Core/StoryTriggerNumberCondition.cs
+@@ -290,7 +290,7 @@
+                     && !(partName == target.Part.Name && attribute.Parent!.AncestorsAndSelf().Any(ancestor => ReferenceEquals(ancestor, target.Condition))))
+                     .Any(attribute => owned.Any(identity => ContainsSourceReference(attribute.Value, identity)))
+                 || xml.Document.DescendantNodes().OfType<XText>().Where(text => !(partName == target.Part.Name
+-                        && text.Parent!.AncestorsAndSelf().Any(ancestor => ReferenceEquals(ancestor, target.Condition))))
++                        && text.Parent is { } parent && parent.AncestorsAndSelf().Any(ancestor => ReferenceEquals(ancestor, target.Condition))))
+                     .Any(text => owned.Any(identity => ContainsSourceReference(text.Value, identity))))
+                 throw new NotSupportedException("This condition identity is referenced elsewhere in project XML. Reference rewriting is not mapped.");
+         }
+--- a/src/StoryCanvas.Core/StoryTriggerOrdering.cs
++++ b/src/StoryCanvas.Core/StoryTriggerOrdering.cs
+@@ -164,7 +164,7 @@
+                     && !(partName == target.Part.Name && attribute.Parent!.AncestorsAndSelf().Any(ancestor => ReferenceEquals(ancestor, target.Trigger))))
+                     .Any(attribute => ContainsSourceReference(attribute.Value, name))
+                 || xml.Document.DescendantNodes().OfType<XText>().Where(text => !(partName == target.Part.Name
+-                        && text.Parent!.AncestorsAndSelf().Any(ancestor => ReferenceEquals(ancestor, target.Trigger))))
++                        && text.Parent is { } parent && parent.AncestorsAndSelf().Any(ancestor => ReferenceEquals(ancestor, target.Trigger))))
+                     .Any(text => ContainsSourceReference(text.Value, name)))
+                 throw new NotSupportedException("This trigger display name occurs elsewhere in project XML. Referenced-name rewriting is not mapped.");
+         }
+@@ -201,7 +201,7 @@
+                     && !(name == target.Part.Name && attribute.Parent!.AncestorsAndSelf().Any(ancestor => ReferenceEquals(ancestor, target.Trigger))))
+                     .Any(attribute => ContainsSourceReference(attribute.Value, identity))
+                 || xml.Document.DescendantNodes().OfType<XText>().Where(text => !(name == target.Part.Name
+-                        && text.Parent!.AncestorsAndSelf().Any(ancestor => ReferenceEquals(ancestor, target.Trigger))))
++                        && text.Parent is { } parent && parent.AncestorsAndSelf().Any(ancestor => ReferenceEquals(ancestor, target.Trigger))))
+                     .Any(text => ContainsSourceReference(text.Value, identity)))
+                 throw new NotSupportedException("This trigger identity is referenced elsewhere in project XML. Referenced trigger deletion is not mapped.");
+         }
+--- a/src/StoryCanvas.Core/StoryVariableDeletion.cs
++++ b/src/StoryCanvas.Core/StoryVariableDeletion.cs
+@@ -21,7 +21,7 @@
+             }
+             foreach (var text in xml.Document.DescendantNodes().OfType<XText>())
+             {
+-                if (partName == target.Part.Name && text.Parent!.AncestorsAndSelf().Any(ancestor => ReferenceEquals(ancestor, target.Variable))) continue;
++                if (partName == target.Part.Name && text.Parent is { } parent && parent.AncestorsAndSelf().Any(ancestor => ReferenceEquals(ancestor, target.Variable))) continue;
+                 if (owned.Any(value => value.Length > 0 && (Guid.TryParse(value, out _) ? ContainsSourceReference(text.Value, value)
+                         : text.Value.Contains(value, StringComparison.OrdinalIgnoreCase))))
+                     throw new NotSupportedException("This variable name or identity appears in project text. Referenced deletion is not mapped.");
+--- a/tests/StoryCanvas.InitialStateChecks/Program.cs
++++ b/tests/StoryCanvas.InitialStateChecks/Program.cs
+@@ -38,11 +38,11 @@
+         {
+             var p=StoryProject.Open(seed);var part=p.Slides.Single().PartName;var xml=XDocument.Parse(Encoding.UTF8.GetString(p.GetPackagePartBytes(part)).TrimStart('\uFEFF'));var node=xml.Descendants().Single(n=>n.Attribute("initState")!=null);var ns=node.Name.Namespace;node.Name=ns+"btn";var list=node.Elements().Single(e=>e.Name.LocalName=="stateLst");list.RemoveNodes();
+             XElement State(string name,string text){var state=Guid.NewGuid().ToString();var id=Guid.NewGuid().ToString();var fill=name switch{"Normal"=>"245A8D","Hover"=>"4B86B4",_=>"7A4D91"};var spans=multipleRuns&&name=="Selected"?new[]{new XElement("Span",new XAttribute("Text","SELECT"),new XElement("Style",new XAttribute("FontFamily","Arial"),new XAttribute("FontSize","20"),new XAttribute("ForegroundColor","#111111"))),new XElement("Span",new XAttribute("Text","ED"),new XElement("Style",new XAttribute("FontFamily","Georgia"),new XAttribute("FontSize","24"),new XAttribute("ForegroundColor","#222222")))}:new[]{new XElement("Span",new XAttribute("Text",text),new XElement("Style",new XAttribute("FontFamily","Arial"),new XAttribute("FontSize","20")))};var authored=name=="Selected"?new XElement("Document",new XElement("Content",new XElement("Block",new XElement("Style"),spans))).ToString(SaveOptions.DisableFormatting):text;return new XElement(ns+"state",new XAttribute("g",state),new XAttribute("name",name),new XAttribute("defG",id),new XElement(ns+"shapeLst",new XElement(ns+"textBox",new XAttribute("g",id),new XAttribute("name",name),new XAttribute("initState",""),new XAttribute("editCtx","Normal"),new XElement(ns+"bG",new XElement(ns+"solidFill",new XElement(ns+"clr",new XElement(ns+"srgbClr",new XAttribute("val",fill)))),new XElement(ns+"noLine")),new XElement(ns+"childLst"),new XElement(ns+"trigLst"),new XElement(ns+"stateLst"),new XElement(ns+"loc",new XAttribute("l","0"),new XAttribute("t","0"),new XAttribute("r","700"),new XAttribute("b","100")),new XElement(ns+"text",authored),name=="Selected"?new XElement(ns+"fmtText",authored):null,new XElement(ns+"plain",text))));}
+-            list.Add(State("Normal","PLAY"),State("Hover","HOVER"),State("Selected","SELECTED"));p.ApplyPackageChanges(new Dictionary<string,byte[]>{{part,Encoding.UTF8.GetBytes(xml.ToString(SaveOptions.DisableFormatting))}},new Dictionary<string,byte[]>(),[]);var file=Path.Combine(temporary,"stateful.story");p.SaveCopy(file);return StoryProject.Open(file);
++            list.Add(State("Normal","PLAY"),State("Hover","HOVER"),State("Selected","SELECTED"));p.ApplyPackageChanges(new Dictionary<string,byte[]>{{part,Encoding.UTF8.GetBytes(xml.ToString(SaveOptions.DisableFormatting))}},new Dictionary<string,byte[]>(),[]);var file=Path.Combine(temporary,"stateful-"+Guid.NewGuid().ToString("N")+".story");p.SaveCopy(file);return StoryProject.Open(file);
+         }
+         StoryProject CustomStateful()
+         {
+-            var p=Stateful();var part=p.Slides.Single().PartName;var xml=XDocument.Parse(Encoding.UTF8.GetString(p.GetPackagePartBytes(part)).TrimStart('\uFEFF'));var owner=xml.Descendants().Single(n=>n.Attribute("initState")!=null);var state=owner.Elements().Single(e=>e.Name.LocalName=="stateLst").Elements().Single(e=>(string?)e.Attribute("name")=="Hover");state.SetAttributeValue("name","Review");state.Elements().Single(e=>e.Name.LocalName=="shapeLst").Elements().Single(e=>(string?)e.Attribute("g")==((string?)state.Attribute("defG"))).SetAttributeValue("name","Artwork");p.ApplyPackageChanges(new Dictionary<string,byte[]>{{part,Encoding.UTF8.GetBytes(xml.ToString(SaveOptions.DisableFormatting))}},new Dictionary<string,byte[]>(),[]);var file=Path.Combine(temporary,"custom-stateful.story");p.SaveCopy(file);return StoryProject.Open(file);
++            var p=Stateful();var part=p.Slides.Single().PartName;var xml=XDocument.Parse(Encoding.UTF8.GetString(p.GetPackagePartBytes(part)).TrimStart('\uFEFF'));var owner=xml.Descendants().Single(n=>n.Attribute("initState")!=null);var state=owner.Elements().Single(e=>e.Name.LocalName=="stateLst").Elements().Single(e=>(string?)e.Attribute("name")=="Hover");state.SetAttributeValue("name","CourseReview_7B2D9F");state.Elements().Single(e=>e.Name.LocalName=="shapeLst").Elements().Single(e=>(string?)e.Attribute("g")==((string?)state.Attribute("defG"))).SetAttributeValue("name","Artwork");p.ApplyPackageChanges(new Dictionary<string,byte[]>{{part,Encoding.UTF8.GetBytes(xml.ToString(SaveOptions.DisableFormatting))}},new Dictionary<string,byte[]>(),[]);var file=Path.Combine(temporary,"custom-stateful-"+Guid.NewGuid().ToString("N")+".story");p.SaveCopy(file);return StoryProject.Open(file);
+         }
+         Select();
+         Check("Actual initial Hidden action retains selected editable Normal artwork and saves one Undo", () =>
+@@ -74,15 +74,15 @@
+         });
+         Check("Stored-state Duplicate control creates a fresh custom state and selects its preview", () =>
+         {
+-            project=Stateful();Target();Select();var order=Control<ComboBox>(window,"StateOrderCombo");order.SelectedItem="Normal";Layout(window);var source=project.GetPackagePartBytes(project.Slides.Single().PartName);var duplicate=Control<Button>(window,"DuplicateStateButton");Require(duplicate.IsEnabled && AutomationProperties.GetName(duplicate)=="Duplicate selected stored state","Mapped state Duplicate control unavailable or unnamed");Set(window,"_showStateDuplicateDialog",new Func<StateDuplicateDialog,bool?>(d=>{Require(AutomationProperties.GetName(d.NameInput)=="New duplicate state name" && d.NameInput.Text=="Normal copy","Duplicate dialog did not suggest a custom destination name");d.NameInput.Text="Review";return d.TryAccept();}));Click("DuplicateStateButton");Layout(window);var current=project.Slides.Single().Objects.Single();Require(current.StateNames.SequenceEqual(new[]{"Normal","Review","Hover","Selected"}) && current.StateTexts["Review"].Text=="PLAY" && Field<string?>(window,"_statePreviewName")=="Review" && (string)Control<ComboBox>(window,"StateOrderCombo").SelectedItem=="Review" && Descendants(Control<Canvas>(window,"Stage")).OfType<TextBlock>().Any(t=>new System.Windows.Documents.TextRange(t.ContentStart,t.ContentEnd).Text.Contains("PLAY")),"Routed state duplication lost its block, authoring preview or selection");Click("UndoButton");Layout(window);Require(source.SequenceEqual(project.GetPackagePartBytes(project.Slides.Single().PartName)) && project.Slides.Single().Objects.Single().StateNames.SequenceEqual(new[]{"Normal","Hover","Selected"}),"Routed state duplication Undo did not restore exact source");project=StoryProject.Open(seed);Target();Select();
++            project=Stateful();Target();Select();var order=Control<ComboBox>(window,"StateOrderCombo");order.SelectedItem="Normal";Layout(window);var source=project.GetPackagePartBytes(project.Slides.Single().PartName);var duplicate=Control<Button>(window,"DuplicateStateButton");Require(duplicate.IsEnabled && AutomationProperties.GetName(duplicate)=="Duplicate selected stored state","Mapped state Duplicate control unavailable or unnamed");Set(window,"_showStateDuplicateDialog",new Func<StateDuplicateDialog,bool?>(d=>{Require(AutomationProperties.GetName(d.NameInput)=="New duplicate state name" && d.NameInput.Text=="Normal copy","Duplicate dialog did not suggest a custom destination name");d.NameInput.Text="CourseReview_7B2D9F";return d.TryAccept();}));Click("DuplicateStateButton");Layout(window);var current=project.Slides.Single().Objects.Single();Require(current.StateNames.SequenceEqual(new[]{"Normal","CourseReview_7B2D9F","Hover","Selected"}) && current.StateTexts["CourseReview_7B2D9F"].Text=="PLAY" && Field<string?>(window,"_statePreviewName")=="CourseReview_7B2D9F" && (string)Control<ComboBox>(window,"StateOrderCombo").SelectedItem=="CourseReview_7B2D9F" && Descendants(Control<Canvas>(window,"Stage")).OfType<TextBlock>().Any(t=>new System.Windows.Documents.TextRange(t.ContentStart,t.ContentEnd).Text.Contains("PLAY")),"Routed state duplication lost its block, authoring preview or selection");Click("UndoButton");Layout(window);Require(source.SequenceEqual(project.GetPackagePartBytes(project.Slides.Single().PartName)) && project.Slides.Single().Objects.Single().StateNames.SequenceEqual(new[]{"Normal","Hover","Selected"}),"Routed state duplication Undo did not restore exact source");project=StoryProject.Open(seed);Target();Select();
+         });
+         Check("Stored-state Delete control removes one exact unreferenced block and clears its preview", () =>
+         {
+-            project=Stateful();Target();Select();var preview=Control<ComboBox>(window,"StatePreviewCombo");preview.SelectedItem="Hover";var order=Control<ComboBox>(window,"StateOrderCombo");order.SelectedItem="Hover";Layout(window);var source=project.GetPackagePartBytes(project.Slides.Single().PartName);var delete=Control<Button>(window,"DeleteStateButton");Require(delete.IsEnabled && AutomationProperties.GetName(delete)=="Delete selected stored state","Mapped state Delete control unavailable or unnamed");Click("DeleteStateButton");Layout(window);Require(project.Slides.Single().Objects.Single().StateNames.SequenceEqual(new[]{"Normal","Selected"}) && Field<string?>(window,"_statePreviewName")==null && !project.Slides.Single().Objects.Single().StatePreviews.ContainsKey("Hover"),"Routed state deletion retained its block or stale preview");Click("UndoButton");Layout(window);Require(source.SequenceEqual(project.GetPackagePartBytes(project.Slides.Single().PartName)) && project.Slides.Single().Objects.Single().StateNames.SequenceEqual(new[]{"Normal","Hover","Selected"}),"Routed state deletion Undo did not restore exact source");var initial=Control<ComboBox>(window,"InitialStateCombo");initial.SelectedItem="Hover";Click("ApplyInitialStateButton");Layout(window);order=Control<ComboBox>(window,"StateOrderCombo");order.SelectedItem="Hover";Layout(window);Require(!delete.IsEnabled,"Current initial state remained deletable in the editor");project=StoryProject.Open(seed);Target();Select();
++            project=CustomStateful();Target();Select();var preview=Control<ComboBox>(window,"StatePreviewCombo");preview.SelectedItem="CourseReview_7B2D9F";var order=Control<ComboBox>(window,"StateOrderCombo");order.SelectedItem="CourseReview_7B2D9F";Layout(window);var source=project.GetPackagePartBytes(project.Slides.Single().PartName);var delete=Control<Button>(window,"DeleteStateButton");Require(delete.IsEnabled && AutomationProperties.GetName(delete)=="Delete selected stored state","Mapped state Delete control unavailable or unnamed");Click("DeleteStateButton");Layout(window);Require(project.Slides.Single().Objects.Single().StateNames.SequenceEqual(new[]{"Normal","Selected"}) && Field<string?>(window,"_statePreviewName")==null && !project.Slides.Single().Objects.Single().StatePreviews.ContainsKey("CourseReview_7B2D9F"),"Routed state deletion retained its block or stale preview");Click("UndoButton");Layout(window);Require(source.SequenceEqual(project.GetPackagePartBytes(project.Slides.Single().PartName)) && project.Slides.Single().Objects.Single().StateNames.SequenceEqual(new[]{"Normal","CourseReview_7B2D9F","Selected"}),"Routed state deletion Undo did not restore exact source");var initial=Control<ComboBox>(window,"InitialStateCombo");initial.SelectedItem="CourseReview_7B2D9F";Click("ApplyInitialStateButton");Layout(window);order=Control<ComboBox>(window,"StateOrderCombo");order.SelectedItem="CourseReview_7B2D9F";Layout(window);Require(!delete.IsEnabled,"Current initial state remained deletable in the editor");project=StoryProject.Open(seed);Target();Select();
+         });
+         Check("Custom-state Rename control updates the exact name and retains its authoring preview", () =>
+         {
+-            project=CustomStateful();Target();Select();var preview=Control<ComboBox>(window,"StatePreviewCombo");preview.SelectedItem="Review";var order=Control<ComboBox>(window,"StateOrderCombo");order.SelectedItem="Review";Layout(window);var source=project.GetPackagePartBytes(project.Slides.Single().PartName);var rename=Control<Button>(window,"RenameStateButton");Require(rename.IsEnabled && AutomationProperties.GetName(rename)=="Rename selected custom state","Custom-state Rename control unavailable or unnamed");Set(window,"_showStateRenameDialog",new Func<StateRenameDialog,bool?>(d=>{Require(AutomationProperties.GetName(d.NameInput)=="New custom state name" && d.NameInput.Text=="Review","Rename dialog did not expose the selected custom state");d.NameInput.Text="Revisited";return d.TryAccept();}));Click("RenameStateButton");Layout(window);var current=project.Slides.Single().Objects.Single();Require(current.StateNames.SequenceEqual(new[]{"Normal","Revisited","Selected"}) && current.StatePreviews.ContainsKey("Revisited") && Field<string?>(window,"_statePreviewName")=="Revisited" && (string)Control<ComboBox>(window,"StateOrderCombo").SelectedItem=="Revisited","Routed custom-state rename lost its source model, preview or selection");Click("UndoButton");Layout(window);Require(source.SequenceEqual(project.GetPackagePartBytes(project.Slides.Single().PartName)) && project.Slides.Single().Objects.Single().StateNames.Contains("Review"),"Routed custom-state rename Undo did not restore exact source");order=Control<ComboBox>(window,"StateOrderCombo");order.SelectedItem="Selected";Layout(window);Require(!rename.IsEnabled,"Built-in state Rename control was enabled");project=StoryProject.Open(seed);Target();Select();
++            project=CustomStateful();Target();Select();var preview=Control<ComboBox>(window,"StatePreviewCombo");preview.SelectedItem="CourseReview_7B2D9F";var order=Control<ComboBox>(window,"StateOrderCombo");order.SelectedItem="CourseReview_7B2D9F";Layout(window);var source=project.GetPackagePartBytes(project.Slides.Single().PartName);var rename=Control<Button>(window,"RenameStateButton");Require(rename.IsEnabled && AutomationProperties.GetName(rename)=="Rename selected custom state","Custom-state Rename control unavailable or unnamed");Set(window,"_showStateRenameDialog",new Func<StateRenameDialog,bool?>(d=>{Require(AutomationProperties.GetName(d.NameInput)=="New custom state name" && d.NameInput.Text=="CourseReview_7B2D9F","Rename dialog did not expose the selected custom state");d.NameInput.Text="CourseRevisited_7B2D9F";return d.TryAccept();}));Click("RenameStateButton");Layout(window);var current=project.Slides.Single().Objects.Single();Require(current.StateNames.SequenceEqual(new[]{"Normal","CourseRevisited_7B2D9F","Selected"}) && current.StatePreviews.ContainsKey("CourseRevisited_7B2D9F") && Field<string?>(window,"_statePreviewName")=="CourseRevisited_7B2D9F" && (string)Control<ComboBox>(window,"StateOrderCombo").SelectedItem=="CourseRevisited_7B2D9F","Routed custom-state rename lost its source model, preview or selection");Click("UndoButton");Layout(window);Require(source.SequenceEqual(project.GetPackagePartBytes(project.Slides.Single().PartName)) && project.Slides.Single().Objects.Single().StateNames.Contains("CourseReview_7B2D9F"),"Routed custom-state rename Undo did not restore exact source");order=Control<ComboBox>(window,"StateOrderCombo");order.SelectedItem="Selected";Layout(window);Require(!rename.IsEnabled,"Built-in state Rename control was enabled");project=StoryProject.Open(seed);Target();Select();
+         });
+         Check("State formatting dialog exposes all-runs and exact-run targets with accessible selection", () =>
+         {
+--- a/tests/StoryCanvas.LayerCreationChecks/Program.cs
++++ b/tests/StoryCanvas.LayerCreationChecks/Program.cs
+@@ -94,7 +94,7 @@
+         Check("Actual properties button renames and changes visibility in one Undo while keeping the layer selected", () =>
+         {
+             Options(); Click("NewLayerButton"); var id = project.Slides.Single().Layers.Single().Id; var before = project.GetLayerProperties(project.Slides.Single(), id);var beforeDuration=project.GetLayerTimelineDuration(project.Slides.Single(),id);
+-            Set(window, "_showLayerPropertiesDialog", new Func<LayerPropertiesDialog, bool?>(d => { Require(d.SourceEvidenceText.Text.Contains("resetMode=auto",StringComparison.Ordinal)&&d.SourceEvidenceText.Text.Contains("seek=auto",StringComparison.Ordinal)&&d.SourceEvidenceText.Text.Contains("uninterpreted",StringComparison.OrdinalIgnoreCase)&&AutomationProperties.GetName(d.SourceEvidenceText)=="Stored layer revisit and seeking source evidence"&&AutomationProperties.GetHelpText(d.SourceEvidenceText).Contains("does not interpret",StringComparison.OrdinalIgnoreCase),"Layer Properties lost accessible explicitly uninterpreted source evidence");Require(d.TransitionEvidenceText.Text.Contains("0 attributes, 0 children",StringComparison.Ordinal)&&d.TransitionEvidenceText.Text.Contains("uninterpreted",StringComparison.OrdinalIgnoreCase)&&AutomationProperties.GetName(d.TransitionEvidenceText)=="Stored layer transition source evidence"&&AutomationProperties.GetHelpText(d.TransitionEvidenceText).Contains("does not interpret",StringComparison.OrdinalIgnoreCase),"Layer Properties lost accessible uninterpreted transition evidence");Require(d.DurationInput.IsEnabled&&d.DurationInput.Text=="5","Layer Properties lost the exact current duration");d.DurationInput.Text="6.5";d.NameInput.Text = "Edited details"; d.HideBaseInput.IsChecked = false; d.HideOthersInput.IsChecked = false; d.PauseInput.IsChecked = true; return d.TryAccept(); }));
++            Set(window, "_showLayerPropertiesDialog", new Func<LayerPropertiesDialog, bool?>(d => { Require(d.SourceEvidenceText.Text.Contains("resetMode=auto",StringComparison.Ordinal)&&d.SourceEvidenceText.Text.Contains("seek=auto",StringComparison.Ordinal)&&d.SourceEvidenceText.Text.Contains("uninterpreted",StringComparison.OrdinalIgnoreCase)&&AutomationProperties.GetName(d.SourceEvidenceText)=="Stored layer revisit and seeking source evidence"&&AutomationProperties.GetHelpText(d.SourceEvidenceText).Contains("does not interpret",StringComparison.OrdinalIgnoreCase),"Layer Properties lost accessible explicitly uninterpreted source evidence");Require(d.TransitionEvidenceText.Text.Contains("0 attributes, 0 children",StringComparison.Ordinal)&&d.TransitionEvidenceText.Text.Contains("uninterpreted",StringComparison.OrdinalIgnoreCase)&&AutomationProperties.GetName(d.TransitionEvidenceText)=="Stored layer transition source evidence"&&AutomationProperties.GetHelpText(d.TransitionEvidenceText).Contains("does not interpret",StringComparison.OrdinalIgnoreCase),"Layer Properties lost accessible uninterpreted transition evidence");Require(d.DurationInput.IsEnabled&&d.DurationInput.Text=="8.5","Layer Properties lost the exact current duration");d.DurationInput.Text="6.5";d.NameInput.Text = "Edited details"; d.HideBaseInput.IsChecked = false; d.HideOthersInput.IsChecked = false; d.PauseInput.IsChecked = true; return d.TryAccept(); }));
+             Require(Control<Button>(window, "LayerPropertiesButton").IsEnabled, "Properties button disabled for new mapped layer"); Click("LayerPropertiesButton");
+             var changed = project.GetLayerProperties(project.Slides.Single(), id); Require(changed.Name == "Edited details" && !changed.HideBaseObjects && !changed.HideOtherLayers && changed.PauseBaseTimeline && project.GetLayerTimelineDuration(project.Slides.Single(),id)==6500&&Field<string>(window, "_layerId") == id, "Routed properties lost selected layer/settings/duration");
+             Click("UndoButton"); Require(project.GetLayerProperties(project.Slides.Single(), id) == before&&project.GetLayerTimelineDuration(project.Slides.Single(),id)==beforeDuration, "Properties and duration were not one Undo"); Click("RedoButton"); Require(project.GetLayerProperties(project.Slides.Single(), id) == changed&&project.GetLayerTimelineDuration(project.Slides.Single(),id)==6500, "Property Redo lost settings/duration"); Restore();
+--- a/tests/StoryCanvas.NewProjectChecks/Program.cs
++++ b/tests/StoryCanvas.NewProjectChecks/Program.cs
+@@ -18,6 +18,7 @@
+ internal static class NewProjectUIChecks
+ {
+     private static readonly List<object> Cases = []; private static int _failed;
++    private static MainWindow? _observedWindow;
+     [STAThread]
+     public static int Main(string[] args)
+     {
+@@ -28,7 +29,7 @@
+         XNamespace ns = "http://schemas.microsoft.com/winfx/2006/xaml/presentation"; XNamespace x = "http://schemas.microsoft.com/winfx/2006/xaml";
+         var xml = XDocument.Load(Path.Combine(root, "src/StoryCanvas.App/App.xaml"));
+         app.Resources = (ResourceDictionary)XamlReader.Parse(new XElement(ns + "ResourceDictionary", new XAttribute(XNamespace.Xmlns + "x", x), xml.Root!.Element(ns + "Application.Resources")!.Elements()).ToString());
+-        var window = new MainWindow { Width = 1440, Height = 900 }; Set(window, "_readObjectClipboard", new Func<string?>(() => null));
++        var window = new MainWindow { Width = 1440, Height = 900 }; _observedWindow = window; Set(window, "_readObjectClipboard", new Func<string?>(() => null));
+         var serial = 0; string Next() => Path.Combine(temporary, "new-" + (++serial) + ".story");
+         void Options(string title = "Independent course") => Set(window, "_showNewProjectDialog", new Func<NewProjectDialog, bool?>(d => { d.TitleInput.Text = title; d.SceneInput.Text = "Introduction"; d.SlideInput.Text = "Welcome"; return d.TryAccept(); }));
+         void Destination(string? path) => Set(window, "_pickNewProjectPath", new Func<string, string?>(_ => path));
+@@ -54,7 +55,7 @@
+         Check("Mapped plain slide notes edit once through an accessible explicit dialog", () =>
+         {
+             var p=Field<StoryProject>(window,"_project");var slide=p.Slides.Single();var part=slide.PartName;var baseBytes=p.GetPackagePartBytes(part);
+-            var doc=XDocument.Parse(Encoding.UTF8.GetString(baseBytes).TrimStart('\uFEFF'),LoadOptions.PreserveWhitespace);var rootElement=doc.Root!;rootElement.AddFirst(new XElement(rootElement.Name.Namespace+"note","Original notes"));
++            var doc=XDocument.Parse(Encoding.UTF8.GetString(baseBytes).TrimStart('\uFEFF'),LoadOptions.PreserveWhitespace);var rootElement=doc.Root!;rootElement.Elements().Where(element=>element.Name.LocalName is "note" or "notes").Remove();rootElement.AddFirst(new XElement(rootElement.Name.Namespace+"note","Original notes"));
+             p.ApplyPackageChanges(new Dictionary<string,byte[]>{{part,new UTF8Encoding(false,true).GetBytes(doc.ToString(SaveOptions.DisableFormatting))}},new Dictionary<string,byte[]>(),[]);Call(window,"RefreshProject",part,null,"",null);Layout(window);
+             var injected=p.GetPackagePartBytes(part);var edit=Control<Button>(window,"EditNotesButton");var notes=Control<TextBox>(window,"NotesBox");
+             Require(edit.IsEnabled&&notes.IsReadOnly&&notes.Text=="Original notes"&&AutomationProperties.GetName(edit)=="Edit slide notes"&&AutomationProperties.GetName(notes)=="Stored slide notes","Mapped notes controls are unavailable, editable inline or unnamed");
+@@ -174,7 +175,7 @@
+         });
+         Check("Mapped project variable creates through an accessible routed dialog", () =>
+         {
+-            var p=Field<StoryProject>(window,"_project");var part="story/story.xml";var baseBytes=p.GetPackagePartBytes(part);Control<TabControl>(window,"InspectorTabs").SelectedItem=Control<TabItem>(window,"DataInspectorTab");Call(window,"RefreshVariables",(object?)null);Layout(window);var create=Control<Button>(window,"NewVariableButton");Require(create.IsEnabled&&AutomationProperties.GetName(create)=="Create project variable","New variable control unavailable or unnamed");Set(window,"_showVariableCreationDialog",new Func<VariableCreationDialog,bool?>(dialog=>{Require(AutomationProperties.GetName(dialog.NameInput)=="New variable name"&&AutomationProperties.GetName(dialog.TypeInput)=="New variable type"&&AutomationProperties.GetName(dialog.DefaultInput)=="New variable default value","Variable creation fields were not accessible");dialog.NameInput.Text="Score";dialog.TypeInput.SelectedIndex=1;dialog.DefaultInput.Text="4.50";return dialog.TryAccept();}));Click("NewVariableButton");Layout(window);var combo=Control<ComboBox>(window,"EditableVariableCombo");var created=p.Variables.Single(variable=>variable.Name=="Score");Require(created.DataType=="number"&&created.Value=="4.5"&&created.Kind=="user"&&combo.SelectedItem is StoryVariable selected&&selected.Name=="Score"&&p.CanUndo,"Routed variable creation lost type/default/selection/history");var node=XDocument.Parse(Encoding.UTF8.GetString(p.GetPackagePartBytes(part)).TrimStart('\uFEFF')).Descendants().Single(e=>e.Name.LocalName=="var"&&(string?)e.Attribute("name")=="Score");Require(Guid.TryParseExact((string?)node.Attribute("g"),"D",out var id)&&id!=Guid.Empty&&Guid.TryParseExact((string?)node.Attribute("verG"),"D",out var version)&&version!=Guid.Empty&&id!=version&&(string?)node.Attribute("isRandom")=="false"&&(string?)node.Attribute("defaultEmptyIfZero")=="false","Routed variable creation emitted incomplete ownership fields");var createdBytes=p.GetPackagePartBytes(part);var delete=Control<Button>(window,"DeleteVariableButton");Require(delete.IsEnabled&&AutomationProperties.GetName(delete)=="Delete selected mapped variable"&&AutomationProperties.GetHelpText(delete).Contains("unused",StringComparison.OrdinalIgnoreCase),"Unused-variable Delete control unavailable or unnamed");Click("DeleteVariableButton");Layout(window);Require(p.Variables.All(variable=>variable.Name!="Score")&&p.CanUndo,"Routed variable deletion did not remove the selected complete record");Click("UndoButton");Layout(window);Require(createdBytes.SequenceEqual(p.GetPackagePartBytes(part))&&p.Variables.Any(variable=>variable.Name=="Score"),"Variable deletion Undo did not restore exact created source");Click("UndoButton");Layout(window);Require(baseBytes.SequenceEqual(p.GetPackagePartBytes(part))&&p.Variables.All(variable=>variable.Name!="Score"),"Variable creation Undo did not restore exact project source");
++            var p=Field<StoryProject>(window,"_project");var part="story/story.xml";var baseBytes=p.GetPackagePartBytes(part);Control<TabControl>(window,"InspectorTabs").SelectedItem=Control<TabItem>(window,"DataInspectorTab");Call(window,"RefreshVariables",(object?)null);Layout(window);var create=Control<Button>(window,"NewVariableButton");Require(create.IsEnabled&&AutomationProperties.GetName(create)=="Create project variable","New variable control unavailable or unnamed");Set(window,"_showVariableCreationDialog",new Func<VariableCreationDialog,bool?>(dialog=>{Require(AutomationProperties.GetName(dialog.NameInput)=="New variable name"&&AutomationProperties.GetName(dialog.TypeInput)=="New variable type"&&AutomationProperties.GetName(dialog.DefaultInput)=="New variable default value","Variable creation fields were not accessible");dialog.NameInput.Text="CoursePoints7B2D9F";dialog.TypeInput.SelectedIndex=1;dialog.DefaultInput.Text="4.50";return dialog.TryAccept();}));Click("NewVariableButton");Layout(window);var combo=Control<ComboBox>(window,"EditableVariableCombo");var created=p.Variables.Single(variable=>variable.Name=="CoursePoints7B2D9F");Require(created.DataType=="number"&&created.Value=="4.5"&&created.Kind=="user"&&combo.SelectedItem is StoryVariable selected&&selected.Name=="CoursePoints7B2D9F"&&p.CanUndo,"Routed variable creation lost type/default/selection/history");var node=XDocument.Parse(Encoding.UTF8.GetString(p.GetPackagePartBytes(part)).TrimStart('\uFEFF')).Descendants().Single(e=>e.Name.LocalName=="var"&&(string?)e.Attribute("name")=="CoursePoints7B2D9F");Require(Guid.TryParseExact((string?)node.Attribute("g"),"D",out var id)&&id!=Guid.Empty&&Guid.TryParseExact((string?)node.Attribute("verG"),"D",out var version)&&version!=Guid.Empty&&id!=version&&(string?)node.Attribute("isRandom")=="false"&&(string?)node.Attribute("defaultEmptyIfZero")=="false","Routed variable creation emitted incomplete ownership fields");var createdBytes=p.GetPackagePartBytes(part);var delete=Control<Button>(window,"DeleteVariableButton");Require(delete.IsEnabled&&AutomationProperties.GetName(delete)=="Delete selected mapped variable"&&AutomationProperties.GetHelpText(delete).Contains("unused",StringComparison.OrdinalIgnoreCase),"Unused-variable Delete control unavailable or unnamed");Click("DeleteVariableButton");Layout(window);Require(p.Variables.All(variable=>variable.Name!="CoursePoints7B2D9F")&&p.CanUndo,"Routed variable deletion did not remove the selected complete record");Click("UndoButton");Layout(window);Require(createdBytes.SequenceEqual(p.GetPackagePartBytes(part))&&p.Variables.Any(variable=>variable.Name=="CoursePoints7B2D9F"),"Variable deletion Undo did not restore exact created source");Click("UndoButton");Layout(window);Require(baseBytes.SequenceEqual(p.GetPackagePartBytes(part))&&p.Variables.All(variable=>variable.Name!="CoursePoints7B2D9F"),"Variable creation Undo did not restore exact project source");
+         });
+         Check("Mapped user variable default edits through the Data tab and keeps type and identity", () =>
+         {
+@@ -317,7 +318,31 @@
+     private static T Control<T>(MainWindow w, string n) where T : class => (T)w.FindName(n);
+     private static string Hash(string p) => Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(p)));
+     private static void Require(bool b, string m) { if (!b) throw new InvalidDataException(m); }
+-    private static void Check(string n, Action a) { try { a(); Cases.Add(new { name = n, passed = true }); } catch (Exception e) { _failed++; Cases.Add(new { name = n, passed = false, detail = e.ToString() }); } }
++    private static void Check(string n, Action a)
++    {
++        try { a(); Cases.Add(new { name = n, passed = true }); }
++        catch (Exception e)
++        {
++            _failed++; object? context = null;
++            try
++            {
++                if (_observedWindow is { } window)
++                {
++                    var project = Field<StoryProject>(window,"_project");
++                    var error = Control<TextBlock>(window,"ErrorText").Text;
++                    context = new { slides = project?.Slides.Count, pending_changes = project?.PendingChanges,
++                        can_undo = project?.CanUndo, can_redo = project?.CanRedo,
++                        variable_names = project?.Variables.Select(variable=>variable.Name).Take(256).ToArray(),
++                        selected_layer = Field<string>(window,"_layerId"),
++                        error_banner_visible = Control<Border>(window,"ErrorBanner").Visibility.ToString(),
++                        error_title = Control<TextBlock>(window,"ErrorTitle").Text,
++                        error_text = error.Length > 4000 ? error[..4000] : error };
++                }
++            }
++            catch (Exception diagnosticError) { context = new { diagnostic_error = diagnosticError.Message }; }
++            Cases.Add(new { name = n, passed = false, detail = e.ToString(), context });
++        }
++    }
+     private static void Wait(Func<bool> done)
+     {
+         var frame = new DispatcherFrame(); var clock = System.Diagnostics.Stopwatch.StartNew(); var timer = new DispatcherTimer { Interval = TimeSpan.FromMilliseconds(10) };
+--- a/tests/groups/Program.cs
++++ b/tests/groups/Program.cs
+@@ -171,7 +171,7 @@
+     var reopened = StoryProject.Open(saved); Require(reopened.CanResizeGroup(Group(reopened)), "Saved group lost resize capability");
+     Near(Group(reopened).X, 50); Near(Group(reopened).Width, 800); Near(Item(reopened, "C").Height, 160);
+     Require(Hash(path) == sourceHash, "Original resize fixture changed");
+-    p.Undo(); Require(!p.IsDirty && p.PendingChanges == 0 && Hash(Save(p, "state-free-resize-restored")) == sourceHash, "Resize did not undo exactly");
++    p.Undo(); Require(p.IsDirty && p.PendingChanges == 0 && !p.CanUndo && p.CanRedo && Hash(Save(p, "state-free-resize-restored")) == sourceHash, "Resize did not undo exactly");
+     p.Redo(); Near(Group(p).Width, 800);
+ });
+ Check("Group resize rejects stateful, rotated, foreign and invalid ownership without partial edits", () =>
+--- a/tests/html-player/browser-check.mjs
++++ b/tests/html-player/browser-check.mjs
+@@ -78,9 +78,11 @@
+   await context.close();
+   console.log(JSON.stringify({ browser: "Chromium", runtime: path.relative(process.cwd(), runtimePath), assertions, networkRequests: network.length, status: "passed" }));
+ } catch (error) {
+-  const detail = String(error?.message || error)
++  const lines = String(error?.message || error)
+     .replace(/\u001b\[[0-9;]*m/g, "")
+-    .split(/\r?\n/).slice(0, 10).join("\n").slice(0, 1600);
++    .split(/\r?\n/)
++    .filter(line => !/^\s*(?:-\s*)?<launching>/.test(line));
++  const detail = lines.slice(0, 14).join("\n").slice(0, 2000);
+   console.error(JSON.stringify({
+     browser: "Chromium",
+     runtime: path.relative(process.cwd(), runtimePath),
+--- a/tests/initial-state/Program.cs
++++ b/tests/initial-state/Program.cs
+@@ -38,9 +38,9 @@
+ }
+ StoryProject CustomStateful(bool initial = false, bool secondCustom = false) => Alter(Stateful(), n =>
+ {
+-    var states=n.Elements().Single(e=>e.Name.LocalName=="stateLst").Elements().ToArray();var review=states.Single(e=>(string?)e.Attribute("name")=="Hover");review.SetAttributeValue("name","Review");review.Elements().Single(e=>e.Name.LocalName=="shapeLst").Elements().Single(e=>(string?)e.Attribute("g")==((string?)review.Attribute("defG"))).SetAttributeValue("name","Artwork");
++    var states=n.Elements().Single(e=>e.Name.LocalName=="stateLst").Elements().ToArray();var review=states.Single(e=>(string?)e.Attribute("name")=="Hover");review.SetAttributeValue("name","CourseReview_7B2D9F");review.Elements().Single(e=>e.Name.LocalName=="shapeLst").Elements().Single(e=>(string?)e.Attribute("g")==((string?)review.Attribute("defG"))).SetAttributeValue("name","Artwork");
+     if(secondCustom){var archive=states.Single(e=>(string?)e.Attribute("name")=="Selected");archive.SetAttributeValue("name","Archive");archive.Elements().Single(e=>e.Name.LocalName=="shapeLst").Elements().Single(e=>(string?)e.Attribute("g")==((string?)archive.Attribute("defG"))).SetAttributeValue("name","Artwork 2");}
+-    if(initial)n.SetAttributeValue("initState","Review");
++    if(initial)n.SetAttributeValue("initState","CourseReview_7B2D9F");
+ });
+ Check("Hidden changes only initState; Normal artwork, source identity and timing remain editable", () =>
+ {
+@@ -111,10 +111,10 @@
+ Check("One complete mapped state duplicates with fresh local identities and shared resources",()=>
+ {
+     var shared=Guid.NewGuid().ToString();var p=Alter(Stateful(),n=>{var state=n.Elements().Single(e=>e.Name.LocalName=="stateLst").Elements().Single(e=>(string?)e.Attribute("name")=="Hover");state.SetAttributeValue("sharedStyleG",shared);});var item=p.Slides.Single().Objects.Single();var original=p.GetPackagePartBytes(item.PartName);var before=Xml(p);var owner=Node(before,item.Id);var source=new XElement(owner.Elements().Single(e=>e.Name.LocalName=="stateLst").Elements().Single(e=>(string?)e.Attribute("name")=="Hover"));
+-    Require(p.GetDuplicableStateNames(item).SequenceEqual(new[]{"Normal","Hover","Selected"}) && p.CanDuplicateObjectState(item,"Hover"),"Closed state duplication capability is wrong");var name=p.DuplicateObjectState(item,"Hover"," Review ");Require(name=="Review","Duplicate name was not normalized");var current=p.Slides.Single().Objects.Single();Require(current.StateNames.SequenceEqual(new[]{"Normal","Hover","Review","Selected"}) && current.InitialState=="Normal" && current.StateTexts["Review"].Text=="HOVER" && current.StateAppearances["Review"].FillColor=="#4B86B4","Duplicated state did not refresh its complete source-backed model");
+-    var afterOwner=Node(Xml(p),item.Id);var states=afterOwner.Elements().Single(e=>e.Name.LocalName=="stateLst").Elements().ToArray();var clone=states.Single(e=>(string?)e.Attribute("name")=="Review");var sourceIds=source.DescendantsAndSelf().Attributes().Where(a=>a.Name.Namespace==XNamespace.None && a.Name.LocalName is "g" or "verG").Select(a=>a.Value).ToArray();var cloneIds=clone.DescendantsAndSelf().Attributes().Where(a=>a.Name.Namespace==XNamespace.None && a.Name.LocalName is "g" or "verG").Select(a=>a.Value).ToArray();Require(sourceIds.Length==cloneIds.Length && cloneIds.Distinct(StringComparer.OrdinalIgnoreCase).Count()==cloneIds.Length && !cloneIds.Intersect(sourceIds,StringComparer.OrdinalIgnoreCase).Any() && (string?)clone.Attribute("sharedStyleG")==shared,"Duplicate reused a local identity or changed a shared resource reference");
++    Require(p.GetDuplicableStateNames(item).SequenceEqual(new[]{"Normal","Hover","Selected"}) && p.CanDuplicateObjectState(item,"Hover"),"Closed state duplication capability is wrong");var name=p.DuplicateObjectState(item,"Hover"," Review ");Require(name=="CourseReview_7B2D9F","Duplicate name was not normalized");var current=p.Slides.Single().Objects.Single();Require(current.StateNames.SequenceEqual(new[]{"Normal","Hover","CourseReview_7B2D9F","Selected"}) && current.InitialState=="Normal" && current.StateTexts["CourseReview_7B2D9F"].Text=="HOVER" && current.StateAppearances["CourseReview_7B2D9F"].FillColor=="#4B86B4","Duplicated state did not refresh its complete source-backed model");
++    var afterOwner=Node(Xml(p),item.Id);var states=afterOwner.Elements().Single(e=>e.Name.LocalName=="stateLst").Elements().ToArray();var clone=states.Single(e=>(string?)e.Attribute("name")=="CourseReview_7B2D9F");var sourceIds=source.DescendantsAndSelf().Attributes().Where(a=>a.Name.Namespace==XNamespace.None && a.Name.LocalName is "g" or "verG").Select(a=>a.Value).ToArray();var cloneIds=clone.DescendantsAndSelf().Attributes().Where(a=>a.Name.Namespace==XNamespace.None && a.Name.LocalName is "g" or "verG").Select(a=>a.Value).ToArray();Require(sourceIds.Length==cloneIds.Length && cloneIds.Distinct(StringComparer.OrdinalIgnoreCase).Count()==cloneIds.Length && !cloneIds.Intersect(sourceIds,StringComparer.OrdinalIgnoreCase).Any() && (string?)clone.Attribute("sharedStyleG")==shared,"Duplicate reused a local identity or changed a shared resource reference");
+     var normalized=new XElement(clone);var reverse=cloneIds.Select((id,index)=>(id,sourceIds[index])).ToDictionary(pair=>pair.id,pair=>pair.Item2,StringComparer.OrdinalIgnoreCase);foreach(var attribute in normalized.DescendantsAndSelf().Attributes())if(reverse.TryGetValue(attribute.Value,out var sourceId))attribute.Value=sourceId;normalized.SetAttributeValue("name","Hover");Require(XNode.DeepEquals(normalized,source) && XNode.DeepEquals(states[0],owner.Elements().Single(e=>e.Name.LocalName=="stateLst").Elements().ElementAt(0)) && XNode.DeepEquals(states[1],source),"Duplicate changed unknown state payload or existing blocks");
+-    var saved=Next();p.SaveCopy(saved);var reopened=StoryProject.Open(saved).Slides.Single().Objects.Single();Require(reopened.StateNames.SequenceEqual(new[]{"Normal","Hover","Review","Selected"}) && reopened.StateTexts["Review"].Text=="HOVER","Duplicated state did not save/reopen");p.Undo();Require(!p.CanUndo && original.SequenceEqual(p.GetPackagePartBytes(item.PartName)),"State duplication was not one exact Undo");p.Redo();Require(p.Slides.Single().Objects.Single().StateNames.Contains("Review"),"State duplication Redo failed");
++    var saved=Next();p.SaveCopy(saved);var reopened=StoryProject.Open(saved).Slides.Single().Objects.Single();Require(reopened.StateNames.SequenceEqual(new[]{"Normal","Hover","CourseReview_7B2D9F","Selected"}) && reopened.StateTexts["CourseReview_7B2D9F"].Text=="HOVER","Duplicated state did not save/reopen");p.Undo();Require(!p.CanUndo && original.SequenceEqual(p.GetPackagePartBytes(item.PartName)),"State duplication was not one exact Undo");p.Redo();Require(p.Slides.Single().Objects.Single().StateNames.Contains("CourseReview_7B2D9F"),"State duplication Redo failed");
+ });
+ Check("Colliding names and ambiguous state identity ownership reject duplication before mutation",()=>
+ {
+@@ -125,34 +125,35 @@
+         n=>{var state=n.Elements().Single(e=>e.Name.LocalName=="stateLst").Elements().Single(e=>(string?)e.Attribute("name")=="Hover");var root=state.Elements().Single(e=>e.Name.LocalName=="shapeLst").Elements().Single();root.SetAttributeValue("g",(string)state.Attribute("g")!);state.SetAttributeValue("defG",(string)state.Attribute("g")!);},
+         n=>{var state=n.Elements().Single(e=>e.Name.LocalName=="stateLst").Elements().Single(e=>(string?)e.Attribute("name")=="Hover");state.SetAttributeValue("styleG",(string)state.Attribute("g")!);} })
+     {
+-        var guarded=Alter(Stateful(),change);var target=guarded.Slides.Single().Objects.Single();var bytes=guarded.GetPackagePartBytes(target.PartName);Require(!guarded.CanDuplicateObjectState(target,"Hover"),"Ambiguous state ownership remained duplicable");Reject(()=>guarded.DuplicateObjectState(target,"Hover","Review"));Require(bytes.SequenceEqual(guarded.GetPackagePartBytes(target.PartName)) && !guarded.CanUndo,"Guarded state duplication changed source/history");
++        var guarded=Alter(Stateful(),change);var target=guarded.Slides.Single().Objects.Single();var bytes=guarded.GetPackagePartBytes(target.PartName);Require(!guarded.CanDuplicateObjectState(target,"Hover"),"Ambiguous state ownership remained duplicable");Reject(()=>guarded.DuplicateObjectState(target,"Hover","CourseReview_7B2D9F"));Require(bytes.SequenceEqual(guarded.GetPackagePartBytes(target.PartName)) && !guarded.CanUndo,"Guarded state duplication changed source/history");
+     }
+ });
+ Check("One unreferenced non-Normal stored state deletes as an exact reversible block",()=>
+ {
+-    var p=Stateful();var item=p.Slides.Single().Objects.Single();var original=p.GetPackagePartBytes(item.PartName);var before=Xml(p);var owner=Node(before,item.Id);var state=owner.Elements().Single(e=>e.Name.LocalName=="stateLst").Elements().Single(e=>(string?)e.Attribute("name")=="Hover");var sibling=owner.Elements().Single(e=>e.Name.LocalName=="stateLst").Elements().Single(e=>(string?)e.Attribute("name")=="Selected");var selected=new XElement(sibling);
+-    Require(p.GetDeletableStateNames(item).SequenceEqual(new[]{"Hover","Selected"}) && p.CanDeleteObjectState(item,"Hover") && !p.CanDeleteObjectState(item,"Normal"),"State-delete capability exposed the wrong blocks");p.DeleteObjectState(item,"Hover");var current=p.Slides.Single().Objects.Single();Require(current.StateNames.SequenceEqual(new[]{"Normal","Selected"}) && current.InitialState=="Normal" && current.StateTexts["Normal"].Text=="PLAY" && current.StateTexts["Selected"].Text=="SELECTED","State deletion changed the initial or sibling state");var afterOwner=Node(Xml(p),item.Id);Require(afterOwner.Elements().Single(e=>e.Name.LocalName=="stateLst").Elements().Select(e=>(string)e.Attribute("name")!).SequenceEqual(new[]{"Normal","Selected"}) && XNode.DeepEquals(afterOwner.Elements().Single(e=>e.Name.LocalName=="stateLst").Elements().Last(),selected),"State deletion rewrote the retained native block");
++    var p=CustomStateful();var item=p.Slides.Single().Objects.Single();var original=p.GetPackagePartBytes(item.PartName);var before=Xml(p);var owner=Node(before,item.Id);var state=owner.Elements().Single(e=>e.Name.LocalName=="stateLst").Elements().Single(e=>(string?)e.Attribute("name")=="CourseReview_7B2D9F");var sibling=owner.Elements().Single(e=>e.Name.LocalName=="stateLst").Elements().Single(e=>(string?)e.Attribute("name")=="Selected");var selected=new XElement(sibling);
++    Require(p.GetDeletableStateNames(item).SequenceEqual(new[]{"CourseReview_7B2D9F","Selected"}) && p.CanDeleteObjectState(item,"CourseReview_7B2D9F") && !p.CanDeleteObjectState(item,"Normal"),"State-delete capability exposed the wrong blocks");p.DeleteObjectState(item,"CourseReview_7B2D9F");var current=p.Slides.Single().Objects.Single();Require(current.StateNames.SequenceEqual(new[]{"Normal","Selected"}) && current.InitialState=="Normal" && current.StateTexts["Normal"].Text=="PLAY" && current.StateTexts["Selected"].Text=="SELECTED","State deletion changed the initial or sibling state");var afterOwner=Node(Xml(p),item.Id);Require(afterOwner.Elements().Single(e=>e.Name.LocalName=="stateLst").Elements().Select(e=>(string)e.Attribute("name")!).SequenceEqual(new[]{"Normal","Selected"}) && XNode.DeepEquals(afterOwner.Elements().Single(e=>e.Name.LocalName=="stateLst").Elements().Last(),selected),"State deletion rewrote the retained native block");
+     var saved=Next();p.SaveCopy(saved);Require(StoryProject.Open(saved).Slides.Single().Objects.Single().StateNames.SequenceEqual(new[]{"Normal","Selected"}),"State deletion did not save/reopen");p.Undo();Require(!p.CanUndo && original.SequenceEqual(p.GetPackagePartBytes(item.PartName)),"State deletion was not one exact Undo");p.Redo();Require(p.Slides.Single().Objects.Single().StateNames.SequenceEqual(new[]{"Normal","Selected"}),"State deletion Redo failed");
+ });
+ Check("Current, referenced and Normal stored states reject deletion before mutation",()=>
+ {
++    var templateReferenced=Stateful();var templateItem=templateReferenced.Slides.Single().Objects.Single();var templateSource=templateReferenced.GetPackagePartBytes(templateItem.PartName);Reject(()=>templateReferenced.DeleteObjectState(templateItem,"Hover"));Require(templateSource.SequenceEqual(templateReferenced.GetPackagePartBytes(templateItem.PartName))&&!templateReferenced.CanUndo,"Shared template Hover references were not protected");
+     var current=Stateful();var item=current.Slides.Single().Objects.Single();current.SetInitialState([item],"Hover");var source=current.GetPackagePartBytes(item.PartName);Require(!current.CanDeleteObjectState(current.Slides.Single().Objects.Single(),"Hover"),"Current initial state was deletable");Reject(()=>current.DeleteObjectState(current.Slides.Single().Objects.Single(),"Hover"));Reject(()=>current.DeleteObjectState(current.Slides.Single().Objects.Single(),"Normal"));Require(source.SequenceEqual(current.GetPackagePartBytes(item.PartName)) && current.CanUndo,"Rejected current/Normal deletion changed source/history");
+     var referenced=Alter(Stateful(),n=>n.SetAttributeValue("customStateRef","Hover"));var target=referenced.Slides.Single().Objects.Single();var referencedSource=referenced.GetPackagePartBytes(target.PartName);Reject(()=>referenced.DeleteObjectState(target,"Hover"));Require(referencedSource.SequenceEqual(referenced.GetPackagePartBytes(target.PartName)) && !referenced.CanUndo,"Referenced state deletion changed source/history");
+ });
+ Check("One closed custom state renames without rewriting artwork, identities or sibling states",()=>
+ {
+-    var p=CustomStateful();var item=p.Slides.Single().Objects.Single();var original=p.GetPackagePartBytes(item.PartName);var before=Xml(p);var owner=Node(before,item.Id);var states=owner.Elements().Single(e=>e.Name.LocalName=="stateLst").Elements().ToArray();var expected=new XElement(states.Single(e=>(string?)e.Attribute("name")=="Review"));expected.SetAttributeValue("name","Revisited");var siblings=states.Where(e=>(string?)e.Attribute("name")!="Review").ToDictionary(e=>(string)e.Attribute("name")!,e=>new XElement(e));
+-    Require(p.GetRenamableStateNames(item).SequenceEqual(new[]{"Review"}) && p.CanRenameObjectState(item,"Review") && !p.CanRenameObjectState(item,"Selected"),"Custom-state rename capability exposed built-in or missing states");p.RenameObjectState(item,"Review"," Revisited ");var current=p.Slides.Single().Objects.Single();Require(current.StateNames.SequenceEqual(new[]{"Normal","Revisited","Selected"}) && current.InitialState=="Normal" && current.StatePreviews.ContainsKey("Revisited") && !current.StatePreviews.ContainsKey("Review"),"Custom-state rename did not refresh exact state models");var afterStates=Node(Xml(p),item.Id).Elements().Single(e=>e.Name.LocalName=="stateLst").Elements().ToArray();Require(XNode.DeepEquals(afterStates.Single(e=>(string?)e.Attribute("name")=="Revisited"),expected) && afterStates.Where(e=>(string?)e.Attribute("name")!="Revisited").All(e=>XNode.DeepEquals(e,siblings[(string)e.Attribute("name")!])),"Custom-state rename rewrote artwork, identities or siblings");
+-    var saved=Next();p.SaveCopy(saved);Require(StoryProject.Open(saved).Slides.Single().Objects.Single().StateNames.SequenceEqual(new[]{"Normal","Revisited","Selected"}),"Custom-state rename did not save/reopen");p.Undo();Require(!p.CanUndo && original.SequenceEqual(p.GetPackagePartBytes(item.PartName)),"Custom-state rename was not one exact Undo");p.RenameObjectState(p.Slides.Single().Objects.Single(),"Review","Review");Require(p.CanRedo && !p.CanUndo,"Custom-state rename no-op consumed Redo");p.Redo();Require(p.Slides.Single().Objects.Single().StateNames.Contains("Revisited"),"Custom-state rename Redo failed");
++    var p=CustomStateful();var item=p.Slides.Single().Objects.Single();var original=p.GetPackagePartBytes(item.PartName);var before=Xml(p);var owner=Node(before,item.Id);var states=owner.Elements().Single(e=>e.Name.LocalName=="stateLst").Elements().ToArray();var expected=new XElement(states.Single(e=>(string?)e.Attribute("name")=="CourseReview_7B2D9F"));expected.SetAttributeValue("name","CourseRevisited_7B2D9F");var siblings=states.Where(e=>(string?)e.Attribute("name")!="CourseReview_7B2D9F").ToDictionary(e=>(string)e.Attribute("name")!,e=>new XElement(e));
++    Require(p.GetRenamableStateNames(item).SequenceEqual(new[]{"CourseReview_7B2D9F"}) && p.CanRenameObjectState(item,"CourseReview_7B2D9F") && !p.CanRenameObjectState(item,"Selected"),"Custom-state rename capability exposed built-in or missing states");p.RenameObjectState(item,"CourseReview_7B2D9F"," Revisited ");var current=p.Slides.Single().Objects.Single();Require(current.StateNames.SequenceEqual(new[]{"Normal","CourseRevisited_7B2D9F","Selected"}) && current.InitialState=="Normal" && current.StatePreviews.ContainsKey("CourseRevisited_7B2D9F") && !current.StatePreviews.ContainsKey("CourseReview_7B2D9F"),"Custom-state rename did not refresh exact state models");var afterStates=Node(Xml(p),item.Id).Elements().Single(e=>e.Name.LocalName=="stateLst").Elements().ToArray();Require(XNode.DeepEquals(afterStates.Single(e=>(string?)e.Attribute("name")=="CourseRevisited_7B2D9F"),expected) && afterStates.Where(e=>(string?)e.Attribute("name")!="CourseRevisited_7B2D9F").All(e=>XNode.DeepEquals(e,siblings[(string)e.Attribute("name")!])),"Custom-state rename rewrote artwork, identities or siblings");
++    var saved=Next();p.SaveCopy(saved);Require(StoryProject.Open(saved).Slides.Single().Objects.Single().StateNames.SequenceEqual(new[]{"Normal","CourseRevisited_7B2D9F","Selected"}),"Custom-state rename did not save/reopen");p.Undo();Require(!p.CanUndo && original.SequenceEqual(p.GetPackagePartBytes(item.PartName)),"Custom-state rename was not one exact Undo");p.RenameObjectState(p.Slides.Single().Objects.Single(),"CourseReview_7B2D9F","CourseReview_7B2D9F");Require(p.CanRedo && !p.CanUndo,"Custom-state rename no-op consumed Redo");p.Redo();Require(p.Slides.Single().Objects.Single().StateNames.Contains("CourseRevisited_7B2D9F"),"Custom-state rename Redo failed");
+ });
+ Check("Custom-state rename updates its initial-state reference in the same exact Undo",()=>
+ {
+-    var p=CustomStateful(true);var item=p.Slides.Single().Objects.Single();var original=p.GetPackagePartBytes(item.PartName);p.RenameObjectState(item,"Review","Revisited");var current=p.Slides.Single().Objects.Single();Require(current.InitialState=="Revisited" && current.StateNames.Contains("Revisited") && !current.StateNames.Contains("Review"),"Renamed initial state left its owner reference stale");var saved=Next();p.SaveCopy(saved);Require(StoryProject.Open(saved).Slides.Single().Objects.Single().InitialState=="Revisited","Renamed initial state did not save/reopen");p.Undo();Require(original.SequenceEqual(p.GetPackagePartBytes(item.PartName)) && !p.CanUndo,"Initial custom-state rename was not one exact Undo");
++    var p=CustomStateful(true);var item=p.Slides.Single().Objects.Single();var original=p.GetPackagePartBytes(item.PartName);p.RenameObjectState(item,"CourseReview_7B2D9F","CourseRevisited_7B2D9F");var current=p.Slides.Single().Objects.Single();Require(current.InitialState=="CourseRevisited_7B2D9F" && current.StateNames.Contains("CourseRevisited_7B2D9F") && !current.StateNames.Contains("CourseReview_7B2D9F"),"Renamed initial state left its owner reference stale");var saved=Next();p.SaveCopy(saved);Require(StoryProject.Open(saved).Slides.Single().Objects.Single().InitialState=="CourseRevisited_7B2D9F","Renamed initial state did not save/reopen");p.Undo();Require(original.SequenceEqual(p.GetPackagePartBytes(item.PartName)) && !p.CanUndo,"Initial custom-state rename was not one exact Undo");
+ });
+ Check("Built-in, colliding, referenced and invalid custom-state renames reject before mutation",()=>
+ {
+-    var built=Stateful();var builtItem=built.Slides.Single().Objects.Single();var builtSource=built.GetPackagePartBytes(builtItem.PartName);Reject(()=>built.RenameObjectState(builtItem,"Hover","Other"));Require(builtSource.SequenceEqual(built.GetPackagePartBytes(builtItem.PartName)) && !built.CanUndo,"Rejected built-in rename changed source/history");var p=CustomStateful(false,true);var item=p.Slides.Single().Objects.Single();var original=p.GetPackagePartBytes(item.PartName);Reject(()=>p.RenameObjectState(item,"Review","Archive"));Reject(()=>p.RenameObjectState(item,"Review","Hover"));Reject(()=>p.RenameObjectState(item,"Review",new string('x',129)));Require(original.SequenceEqual(p.GetPackagePartBytes(item.PartName)) && !p.CanUndo,"Rejected colliding/invalid rename changed source/history");
+-    foreach(var change in new Action<XElement>[] { n=>n.SetAttributeValue("customStateRef","Review"), n=>n.SetAttributeValue("futureStateRef","Revisited") }){var guarded=Alter(CustomStateful(),change);var target=guarded.Slides.Single().Objects.Single();var source=guarded.GetPackagePartBytes(target.PartName);Reject(()=>guarded.RenameObjectState(target,"Review","Revisited"));Require(source.SequenceEqual(guarded.GetPackagePartBytes(target.PartName)) && !guarded.CanUndo,"Referenced custom-state rename changed source/history");}
++    var built=Stateful();var builtItem=built.Slides.Single().Objects.Single();var builtSource=built.GetPackagePartBytes(builtItem.PartName);Reject(()=>built.RenameObjectState(builtItem,"Hover","Other"));Require(builtSource.SequenceEqual(built.GetPackagePartBytes(builtItem.PartName)) && !built.CanUndo,"Rejected built-in rename changed source/history");var p=CustomStateful(false,true);var item=p.Slides.Single().Objects.Single();var original=p.GetPackagePartBytes(item.PartName);Reject(()=>p.RenameObjectState(item,"CourseReview_7B2D9F","Archive"));Reject(()=>p.RenameObjectState(item,"CourseReview_7B2D9F","Hover"));Reject(()=>p.RenameObjectState(item,"CourseReview_7B2D9F",new string('x',129)));Require(original.SequenceEqual(p.GetPackagePartBytes(item.PartName)) && !p.CanUndo,"Rejected colliding/invalid rename changed source/history");
++    foreach(var change in new Action<XElement>[] { n=>n.SetAttributeValue("customStateRef","CourseReview_7B2D9F"), n=>n.SetAttributeValue("futureStateRef","CourseRevisited_7B2D9F") }){var guarded=Alter(CustomStateful(),change);var target=guarded.Slides.Single().Objects.Single();var source=guarded.GetPackagePartBytes(target.PartName);Reject(()=>guarded.RenameObjectState(target,"CourseReview_7B2D9F","CourseRevisited_7B2D9F"));Require(source.SequenceEqual(guarded.GetPackagePartBytes(target.PartName)) && !guarded.CanUndo,"Referenced custom-state rename changed source/history");}
+ });
+ Check("Unknown, ambiguous and structurally invalid authored states reject before mutation",()=>
+ {
+--- a/tests/package-history/Program.cs
++++ b/tests/package-history/Program.cs
+@@ -31,7 +31,7 @@
+     return StoryProject.Open(path);
+ }
+ string Text(StoryProject p,string name)=>Encoding.UTF8.GetString(p.GetPackagePartBytes(name));
+-void AddSlide(StoryProject p)=>p.ApplyPackageChanges(Plan((StoryName,Story.Replace("</sldIdLst>","<sldId>r2</sldId></sldIdLst>")),(RelsName,Rels.Replace("</Relationships>","<Relationship Id='r2' Target='slides/two.xml' Type='urn:test:slide'/></Relationships>"))),Plan((Two,Second)),Array.Empty<string>());
++void AddSlide(StoryProject p)=>p.ApplyPackageChanges(Plan((StoryName,Text(p,StoryName).Replace("</sldIdLst>","<sldId>r2</sldId></sldIdLst>")),(RelsName,Text(p,RelsName).Replace("</Relationships>","<Relationship Id='r2' Target='slides/two.xml' Type='urn:test:slide'/></Relationships>"))),Plan((Two,Second)),Array.Empty<string>());
+ string Hash(string path) {using var f=File.OpenRead(path);return Convert.ToHexString(SHA256.HashData(f));}
+ void ExactOriginal(StoryProject p) {var output=Target();p.SaveCopy(output);Require(Hash(output)==Hash(p.FilePath),"Undo did not restore every original package byte");}
+ string VariableStory(string extra="")=>Story.Replace("</story>","<varLst>"
+@@ -46,6 +46,28 @@
+ string NumberActionTrigger(string id="aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaa1",string variable="22222222-2222-4222-8222-222222222221",string literal="1")=>$"<trig g='{id}' name='Add score' type='user'><data enabled='true' event='OnClick' action='adjustVar' actSubType='next' NavigationIntent='Unspecified' NavigationState='None'><slide/><scene/><other open='' email='' js='' varG='{variable}' op='add' varVal1='' useVar='false' dblVal='{literal}' boolVal='True' positiveCompletion='true' time='PT0S' cuePoint='-2147483648' useRandom='false' randomMin='0' randomMax='0'/></data><condLst/></trig>";
+ string NumberActionSlide(string action)=>First.Replace("</shapeLst>",$"<roundRect g='bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbb1' name='Score button' zOrder='2'><loc l='300' t='100' r='450' b='150'/><trigLst>{NavTrigger("aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaa2","Route","next").Replace("OnTimelineStart","OnClick")}{action}</trigLst></roundRect></shapeLst>");
+ 
++Check("Document-level whitespace remains outside guarded trigger condition and variable ownership",()=>
++{
++    const string triggerId="77777777-7777-4777-8777-777777777771",scoreId="22222222-2222-4222-8222-222222222221";
++    var p=Open(Plan((StoryName,VariableStory()+"\r\n"),(One,TriggerSlide(NavTrigger(triggerId,"Unique route","next"))+"\r\n")));
++    Require(XDocument.Parse(Text(p,One),LoadOptions.PreserveWhitespace).Nodes().OfType<XText>().Any(text=>text.Parent==null),"Whitespace regression fixture has no document-owned text");
++    var originalStory=p.GetPackagePartBytes(StoryName);var originalSlide=p.GetPackagePartBytes(One);
++    p.RenameSlideTrigger(p.Slides.Single(),triggerId,"Renamed route");p.Undo();
++    p.DeleteSlideTrigger(p.Slides.Single(),triggerId);p.Undo();
++    var condition=p.AddNumberEqualsCondition(p.Slides.Single(),triggerId,scoreId,3);
++    p.DeleteNumberEqualsCondition(p.Slides.Single(),condition.Id);p.Undo();p.Undo();
++    p.DeleteUnusedVariable("Greeting");p.Undo();
++    Require(originalStory.SequenceEqual(p.GetPackagePartBytes(StoryName))&&originalSlide.SequenceEqual(p.GetPackagePartBytes(One))&&!p.CanUndo,"Whitespace-safe guarded operations did not restore every exact part");
++});
++Check("Slide fixture extension preserves current variables and unknown root attributes",()=>
++{
++    var story=VariableStory().Replace("<story>","<story fixture='preserve'>",StringComparison.Ordinal);
++    var p=Open(Plan((StoryName,story)));var before=p.GetPackagePartBytes(StoryName);
++    AddSlide(p);
++    Require(Text(p,StoryName)==story.Replace("</sldIdLst>","<sldId>r2</sldId></sldIdLst>",StringComparison.Ordinal)
++        &&p.Variables.Any(variable=>variable.Name=="Score")&&p.Slides.Count==2,"Slide fixture extension discarded current variable or unknown XML data");
++    p.Undo();Require(before.SequenceEqual(p.GetPackagePartBytes(StoryName))&&!p.CanUndo,"Slide fixture extension did not undo exactly");
++});
+ Check("Added slide and applied text each have independent exact Undo/Redo",()=>
+ {
+     var p=Open();var hash=Hash(p.FilePath);var count=p.EntryCount;AddSlide(p);
+@@ -80,7 +102,7 @@
+ Check("Preview object activation is accessibility-aware, visit-scoped, bounded and planner-disconnected",()=>
+ {
+     var source=NumberActionSlide(NumberActionTrigger());var p=Open(Plan((One,source)));AddSlide(p);
+-    var beforeOne=p.GetPackagePartBytes(One);var beforeTwo=p.GetPackagePartBytes(Two);var target=p.Slides[0].Objects.Single(item=>item.Name=="Score button");
++    var pendingBefore=p.PendingChanges;var dirtyBefore=p.IsDirty;var undoBefore=p.CanUndo;var redoBefore=p.CanRedo;var beforeOne=p.GetPackagePartBytes(One);var beforeTwo=p.GetPackagePartBytes(Two);var target=p.Slides[0].Objects.Single(item=>item.Name=="Score button");
+     var session=new StoryPreviewSession(p);var lifecycle=session.Snapshot.PendingEvents;
+     Require(!session.TryObserveObjectActivation(target,StoryPreviewObjectActivationSource.MousePrimary,false,true)
+         &&!session.TryObserveObjectActivation(target,StoryPreviewObjectActivationSource.KeyboardEnter,true,false)
+@@ -108,7 +130,7 @@
+     var duplicate=source.Replace("</shapeLst>","<roundRect g='bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbb1' name='Duplicate owner' zOrder='3'><loc l='470' t='100' r='620' b='150'/></roundRect></shapeLst>");
+     var ambiguous=Open(Plan((One,duplicate)));var ambiguousSession=new StoryPreviewSession(ambiguous);
+     Require(!ambiguousSession.TryObserveObjectActivation(ambiguous.Slides[0].Objects.First(item=>item.Name=="Score button"),StoryPreviewObjectActivationSource.MousePrimary,true,true),"Ambiguous duplicate object identity entered activation observations");
+-    Require(beforeOne.SequenceEqual(p.GetPackagePartBytes(One))&&beforeTwo.SequenceEqual(p.GetPackagePartBytes(Two))&&!p.IsDirty&&!p.CanUndo,"Activation observation changed package bytes or history");
++    Require(beforeOne.SequenceEqual(p.GetPackagePartBytes(One))&&beforeTwo.SequenceEqual(p.GetPackagePartBytes(Two))&&p.PendingChanges==pendingBefore&&p.IsDirty==dirtyBefore&&p.CanUndo==undoBefore&&p.CanRedo==redoBefore,"Activation observation changed package bytes or history");
+ });
+ Check("Synthetic object activation Number-add evaluation is pure, typed, provenance-specific and bounded",()=>
+ {

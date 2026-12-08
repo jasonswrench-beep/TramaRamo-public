@@ -1,0 +1,9 @@
+# Legacy byte-identical working-copy editor route — UNTESTED SOURCE
+
+StoryCanvas now exposes one accessible **Legacy copy…** command independently of normal ZIP project opening. It first asks for one existing legacy `.story` source, then runs the bounded OLE container/allocation/fingerprint inventory on a worker task. Inspection changes nothing and creates no destination.
+
+Only after successful inspection does the route ask for a separate `.story` destination. Cancellation writes nothing. The default workflow passes the exact current-process inventory to `PlanWorkingCopy()` and its single-use plan to `WriteWorkingCopy()`. Core independently re-inspects the source, requires a fresh non-reparse destination distinct from the original, copies through owned staging, flushes and verifies exact size/SHA-256 twice, and atomically renames without overwrite.
+
+Success displays the final destination, byte count and SHA-256 and explicitly says the output was not converted or opened automatically. The editor's current project, selection, dirty state and Undo/Redo are not touched. The command never interprets payload streams, repairs or converts the legacy container, replaces/deletes the source, overwrites a destination, opens either file, publishes or sends content.
+
+The routed WPF source fixture injects opaque bytes plus bounded inventory/result evidence and verifies inspection precedes destination choice/write, exact source/copy bytes and SHA-256, accessible name/help, exact completion language and unchanged active project/source. The existing LegacyOle Core suite remains the authority for real CFB inventory and working-copy attestation. Windows compilation, real picker/layout/focus/screen-reader inspection and the three retained legacy-corpus checks remain pending; actual payload mapping/conversion is still absent.

@@ -1,0 +1,6 @@
+﻿10:38:15  app build start
+10:38:27  app build exit=0 seconds=12
+10:38:27  test project builds start
+10:40:11  test project builds done seconds=104
+10:40:11  suite run start
+10:53:17  suite run done seconds=786

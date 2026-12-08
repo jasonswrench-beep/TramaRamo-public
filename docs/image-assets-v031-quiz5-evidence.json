@@ -1,0 +1,325 @@
+{
+  "quizSummary": [
+    {
+      "file": "Sample Quiz Module 1.story",
+      "picReferencesIncludingStatesTemplates": 509,
+      "noMd5References": 509,
+      "guidLeafUnique": 509,
+      "guidLeafNoMatch": 0,
+      "guidLeafAmbiguous": 0,
+      "imageMedia": 102
+    },
+    {
+      "file": "Sample Quiz Module 2.story",
+      "picReferencesIncludingStatesTemplates": 0,
+      "noMd5References": 0,
+      "guidLeafUnique": 0,
+      "guidLeafNoMatch": 0,
+      "guidLeafAmbiguous": 0,
+      "imageMedia": 69
+    },
+    {
+      "file": "Sample Quiz Module 3.story",
+      "picReferencesIncludingStatesTemplates": 224,
+      "noMd5References": 224,
+      "guidLeafUnique": 224,
+      "guidLeafNoMatch": 0,
+      "guidLeafAmbiguous": 0,
+      "imageMedia": 57
+    },
+    {
+      "file": "Sample Quiz Module 4.story",
+      "picReferencesIncludingStatesTemplates": 0,
+      "noMd5References": 0,
+      "guidLeafUnique": 0,
+      "guidLeafNoMatch": 0,
+      "guidLeafAmbiguous": 0,
+      "imageMedia": 26
+    },
+    {
+      "file": "Sample Quiz Module 5.story",
+      "picReferencesIncludingStatesTemplates": 23,
+      "noMd5References": 23,
+      "guidLeafUnique": 23,
+      "guidLeafNoMatch": 0,
+      "guidLeafAmbiguous": 0,
+      "imageMedia": 33
+    },
+    {
+      "file": "Sample Quiz Module 6.story",
+      "picReferencesIncludingStatesTemplates": 517,
+      "noMd5References": 517,
+      "guidLeafUnique": 517,
+      "guidLeafNoMatch": 0,
+      "guidLeafAmbiguous": 0,
+      "imageMedia": 217
+    },
+    {
+      "file": "Sample Quiz Module 7.story",
+      "picReferencesIncludingStatesTemplates": 33,
+      "noMd5References": 33,
+      "guidLeafUnique": 33,
+      "guidLeafNoMatch": 0,
+      "guidLeafAmbiguous": 0,
+      "imageMedia": 35
+    },
+    {
+      "file": "Sample Quiz Module 8.story",
+      "picReferencesIncludingStatesTemplates": 34,
+      "noMd5References": 34,
+      "guidLeafUnique": 34,
+      "guidLeafNoMatch": 0,
+      "guidLeafAmbiguous": 0,
+      "imageMedia": 38
+    }
+  ],
+  "quiz5Details": [
+    {
+      "part": "story/slides/slide.xml",
+      "object": "f6bf0122-0370-4ffe-ae05-40f8d83da9e6",
+      "name": "line",
+      "asset": "8b04ddee-f14d-453f-80c7-0ee309a21461",
+      "predictedLeaf": "R5wc7nLlr4d4",
+      "metadataBytes": "20240",
+      "candidates": [
+        {
+          "part": "story/media/R5wc7nLlr4d4.png",
+          "bytes": 20240,
+          "md5": "20FB26FEEECC1F235A17918E12F3843A"
+        }
+      ]
+    },
+    {
+      "part": "story/slides/slide2.xml",
+      "object": "fde98a4a-8b65-4c62-b63d-09e161b17d57",
+      "name": "Green_monster",
+      "asset": "0f911a83-e068-4d45-affc-d62e33faacbe",
+      "predictedLeaf": "R6dJyGEu8FJj",
+      "metadataBytes": "195113",
+      "candidates": [
+        {
+          "part": "story/media/R6dJyGEu8FJj.png",
+          "bytes": 195113,
+          "md5": "2402F77235885C831DACC4C49E1903CC"
+        }
+      ]
+    },
+    {
+      "part": "story/slides/slide2.xml",
+      "object": "2f4ca74f-d56e-4536-a106-7657397a276a",
+      "name": "Blue_monster",
+      "asset": "97382b28-ab20-43b2-8311-9cfbe074aedb",
+      "predictedLeaf": "R5oLyXZhFPNQ",
+      "metadataBytes": "222084",
+      "candidates": [
+        {
+          "part": "story/media/R5oLyXZhFPNQ.png",
+          "bytes": 222084,
+          "md5": "6966A277BAA0878B0FB75EBF2F97BDE4"
+        }
+      ]
+    },
+    {
+      "part": "story/slides/slide3.xml",
+      "object": "8a006d13-7995-44db-ac6f-352e6e5dba66",
+      "name": "smile_monster",
+      "asset": "c3ca5f67-1431-4218-95db-32d3c99818c1",
+      "predictedLeaf": "R5fof0iQIcFT",
+      "metadataBytes": "447399",
+      "candidates": [
+        {
+          "part": "story/media/R5fof0iQIcFT.png",
+          "bytes": 447399,
+          "md5": "5232B44B0DDA59F284ADE2094C23A320"
+        }
+      ]
+    },
+    {
+      "part": "story/slides/slide3.xml",
+      "object": "f34a471f-b5ff-4d33-b173-757fb7a2d216",
+      "name": "line",
+      "asset": "54023ab7-fc64-497c-8688-404272505a1a",
+      "predictedLeaf": "R6JAuwQSVYk3",
+      "metadataBytes": "21469",
+      "candidates": [
+        {
+          "part": "story/media/R6JAuwQSVYk3.png",
+          "bytes": 21469,
+          "md5": "8FAD35F38F4C445E51F270059F002515"
+        }
+      ]
+    },
+    {
+      "part": "story/slides/slide4.xml",
+      "object": "1c2de13c-b47a-4025-84e0-37e5cb0cdd1c",
+      "name": "line",
+      "asset": "b5b4a301-87c7-4ca7-b2d7-1296eb3c23f8",
+      "predictedLeaf": "R6a1pzjU1DO5",
+      "metadataBytes": "24378",
+      "candidates": [
+        {
+          "part": "story/media/R6a1pzjU1DO5.png",
+          "bytes": 11780,
+          "md5": "F22AF0EDB5BFAC528023C7F4FC0593CC"
+        }
+      ]
+    },
+    {
+      "part": "story/slides/slide4.xml",
+      "object": "e88166ae-2601-4e30-854e-57ceb79f2a43",
+      "name": "smile_point_monster",
+      "asset": "d51ae60c-fd73-4f62-af04-56c5049c35b3",
+      "predictedLeaf": "R6oZYHQ7gW5s",
+      "metadataBytes": "316502",
+      "candidates": [
+        {
+          "part": "story/media/R6oZYHQ7gW5s.png",
+          "bytes": 316502,
+          "md5": "C8C92F49883BF48427F8389C4A474ED2"
+        }
+      ]
+    }
+  ],
+  "quiz5TitleAndDirections": [
+    {
+      "part": "story/slides/slide.xml",
+      "kind": "pic",
+      "object": "f6bf0122-0370-4ffe-ae05-40f8d83da9e6",
+      "name": "line",
+      "field": "assetG",
+      "asset": "8b04ddee-f14d-453f-80c7-0ee309a21461",
+      "metadata": {
+        "g": "8b04ddee-f14d-453f-80c7-0ee309a21461",
+        "verG": "03c6c731-3ef8-4f3a-8c36-921c45b7fce7",
+        "type": "Png",
+        "displayName": "Picture 3.png",
+        "origFile": "{temp}\\Articulate\\Storyline\\PowerPointExport\\e9374cbe-13da-4a96-beff-91da12332554\\Slide1\\Picture 3.png",
+        "source": "{temp}\\Articulate\\Storyline\\PowerPointExport\\e9374cbe-13da-4a96-beff-91da12332554\\Slide1\\Picture 3.png",
+        "useCnt": "1",
+        "bytes": "20240",
+        "modDT": "2017-10-21T12:18:41.0672511-04:00",
+        "addDT": "2017-10-21T12:19:08.5355084-04:00"
+      },
+      "candidate": [
+        {
+          "part": "story/media/R5wc7nLlr4d4.png",
+          "bytes": 20240,
+          "md5": "20FB26FEEECC1F235A17918E12F3843A"
+        }
+      ]
+    },
+    {
+      "part": "story/slides/slide.xml",
+      "kind": "sound",
+      "object": "071b9257-f972-4839-93c3-1ba36bed6a97",
+      "name": "6T86zKmGIKY.mp3",
+      "field": "assetG",
+      "asset": "0108b582-be53-4b5b-a7df-5a649df8e6dc",
+      "metadata": null,
+      "candidate": [
+        {
+          "part": "story/media/R6T86zKmGIKY.mp3",
+          "bytes": 379425,
+          "md5": "2643AB3F353CF6D41AC1875205F2478B"
+        }
+      ]
+    },
+    {
+      "part": "story/slides/slide.xml",
+      "kind": "video",
+      "object": "1cd5fad4-0445-42e8-a29b-b7edb85d5a43",
+      "name": "Video",
+      "field": "assetG",
+      "asset": "4ab98e88-1ec9-435c-8a98-561ca2cee781",
+      "metadata": null,
+      "candidate": [
+        {
+          "part": "story/media/R5mYOvms4584.mpeg",
+          "bytes": 124672,
+          "md5": "C808FEDC1FE66D04EC19AB3B18237F79"
+        }
+      ]
+    },
+    {
+      "part": "story/slides/slide.xml",
+      "kind": "video",
+      "object": "1cd5fad4-0445-42e8-a29b-b7edb85d5a43",
+      "name": "Video",
+      "field": "thumbG",
+      "asset": "824646f2-af6b-4ec3-a1c2-2a5aed4fcf14",
+      "metadata": {
+        "g": "824646f2-af6b-4ec3-a1c2-2a5aed4fcf14",
+        "verG": "c68ded3e-4ce4-4efd-a815-de4713790595",
+        "type": "Jpeg",
+        "displayName": "",
+        "origFile": "",
+        "source": "Pasted Image (400x220)",
+        "useCnt": "1",
+        "bytes": "0",
+        "modDT": "0001-01-01T00:00:00",
+        "addDT": "2017-10-21T12:29:34.8680285-04:00"
+      },
+      "candidate": [
+        {
+          "part": "story/media/R6lGBOSYJshe.jpg",
+          "bytes": 11673,
+          "md5": "FAFB8831F5CE99E7A6A3E70759D7FD15"
+        }
+      ]
+    },
+    {
+      "part": "story/slides/slide2.xml",
+      "kind": "pic",
+      "object": "fde98a4a-8b65-4c62-b63d-09e161b17d57",
+      "name": "Green_monster",
+      "field": "assetG",
+      "asset": "0f911a83-e068-4d45-affc-d62e33faacbe",
+      "metadata": {
+        "g": "0f911a83-e068-4d45-affc-d62e33faacbe",
+        "verG": "26bb829d-bd86-4a3e-8d4e-4ad46fa895ba",
+        "type": "Png",
+        "displayName": "Picture 1.png",
+        "origFile": "{temp}\\Articulate\\Storyline\\PowerPointExport\\e9374cbe-13da-4a96-beff-91da12332554\\Slide3\\Picture 1.png",
+        "source": "{temp}\\Articulate\\Storyline\\PowerPointExport\\e9374cbe-13da-4a96-beff-91da12332554\\Slide3\\Picture 1.png",
+        "useCnt": "1",
+        "bytes": "195113",
+        "modDT": "2017-10-21T12:18:42.2002861-04:00",
+        "addDT": "2017-10-21T12:19:08.793197-04:00"
+      },
+      "candidate": [
+        {
+          "part": "story/media/R6dJyGEu8FJj.png",
+          "bytes": 195113,
+          "md5": "2402F77235885C831DACC4C49E1903CC"
+        }
+      ]
+    },
+    {
+      "part": "story/slides/slide2.xml",
+      "kind": "pic",
+      "object": "2f4ca74f-d56e-4536-a106-7657397a276a",
+      "name": "Blue_monster",
+      "field": "assetG",
+      "asset": "97382b28-ab20-43b2-8311-9cfbe074aedb",
+      "metadata": {
+        "g": "97382b28-ab20-43b2-8311-9cfbe074aedb",
+        "verG": "bfc4411c-4c1d-4c8a-8d3b-d9cd89b8527b",
+        "type": "Png",
+        "displayName": "Picture 2.png",
+        "origFile": "{temp}\\Articulate\\Storyline\\PowerPointExport\\e9374cbe-13da-4a96-beff-91da12332554\\Slide3\\Picture 2.png",
+        "source": "{temp}\\Articulate\\Storyline\\PowerPointExport\\e9374cbe-13da-4a96-beff-91da12332554\\Slide3\\Picture 2.png",
+        "useCnt": "1",
+        "bytes": "222084",
+        "modDT": "2017-10-21T12:18:42.3306329-04:00",
+        "addDT": "2017-10-21T12:19:08.8142503-04:00"
+      },
+      "candidate": [
+        {
+          "part": "story/media/R5oLyXZhFPNQ.png",
+          "bytes": 222084,
+          "md5": "6966A277BAA0878B0FB75EBF2F97BDE4"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,303 @@
+﻿{
+  "timestamp_utc": "2026-11-22T19:05:37.4389364+00:00",
+  "core_sha256": "30282BC9792E158DEE36EFF6F0785CCEC40366F1E37B435D81E2D21167F0C529",
+  "passed": 41,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "Creation uses independent owned IDs, exact placement, matching text and timeline metadata",
+      "passed": true
+    },
+    {
+      "name": "Four actual factories work without a source template or external resources",
+      "passed": true
+    },
+    {
+      "name": "Decorative empty shapes preserve accessibility choice and become editable labels",
+      "passed": true
+    },
+    {
+      "name": "Target layer receives only its new object and preserves its source namespace",
+      "passed": true
+    },
+    {
+      "name": "Names and stacking are fresh and later editing/duplication/deletion remain independent",
+      "passed": true
+    },
+    {
+      "name": "Invalid content/geometry/style rejects before mutation and retains Redo",
+      "passed": true
+    },
+    {
+      "name": "Foreign/stale/missing-layer and ambiguous target ownership cannot partly create",
+      "passed": true
+    },
+    {
+      "name": "UTF16 target BOM and unknown source XML are retained byte for byte",
+      "passed": true
+    },
+    {
+      "name": "A failing outer transaction restores creations and the previous saved state",
+      "passed": true
+    },
+    {
+      "name": "Creation corpus: call-center-source.story",
+      "passed": true
+    },
+    {
+      "name": "Creation corpus: e-learning-battleship-game.story",
+      "passed": true
+    },
+    {
+      "name": "Creation corpus: GetTheBananas-JeanetteBrooks.story",
+      "passed": true
+    },
+    {
+      "name": "Creation corpus: multiplechoice - SL2 Backup.story",
+      "passed": true
+    },
+    {
+      "name": "Creation corpus: multiplechoice.story",
+      "passed": true
+    },
+    {
+      "name": "Creation corpus: multiple_dots.story",
+      "passed": true
+    },
+    {
+      "name": "Creation corpus: PirateWars-Saglam.story",
+      "passed": true
+    },
+    {
+      "name": "Creation corpus: RandomDiceGameDownload-DianaMyers.story",
+      "passed": true
+    },
+    {
+      "name": "Creation corpus: scoreboard-results-template.story",
+      "passed": true
+    },
+    {
+      "name": "Creation corpus: shootout - SL2 Backup.story",
+      "passed": true
+    },
+    {
+      "name": "Creation corpus: shootout.story",
+      "passed": true
+    },
+    {
+      "name": "Creation corpus: SL360-JEOPARDY.story",
+      "passed": true
+    },
+    {
+      "name": "Creation corpus: Module 1 - CA.story",
+      "passed": true
+    },
+    {
+      "name": "Creation corpus: Sample Quiz Module 1.story",
+      "passed": true
+    },
+    {
+      "name": "Creation corpus: Module 2 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Creation corpus: Sample Quiz Module 2.story",
+      "passed": true
+    },
+    {
+      "name": "Creation corpus: Module 3 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Creation corpus: Sample Quiz Module 3.story",
+      "passed": true
+    },
+    {
+      "name": "Creation corpus: Module 4 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Creation corpus: Sample Quiz Module 4.story",
+      "passed": true
+    },
+    {
+      "name": "Creation corpus: Module 5 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Creation corpus: Sample Quiz Module 5.story",
+      "passed": true
+    },
+    {
+      "name": "Creation corpus: Module 6 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Creation corpus: Sample Quiz Module 6.story",
+      "passed": true
+    },
+    {
+      "name": "Creation corpus: Module 7 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Creation corpus: Sample Quiz Module 7.story",
+      "passed": true
+    },
+    {
+      "name": "Creation corpus: Module 8 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Creation corpus: Sample Quiz Module 8.story",
+      "passed": true
+    },
+    {
+      "name": "Creation corpus: Coronavirus Presentation - backup.story",
+      "passed": true
+    },
+    {
+      "name": "Creation corpus: T\u0026D Skill Assessment - SL2 Backup.story",
+      "passed": true
+    },
+    {
+      "name": "Creation corpus: T\u0026D Skill Assessment.story",
+      "passed": true
+    },
+    {
+      "name": "Creation corpus: Understanding the 7th Edition of APA Style.story",
+      "passed": true
+    }
+  ],
+  "corpus": [
+    {
+      "file": "call-center-source.story",
+      "created": 2
+    },
+    {
+      "file": "e-learning-battleship-game.story",
+      "created": 2
+    },
+    {
+      "file": "GetTheBananas-JeanetteBrooks.story",
+      "created": 2
+    },
+    {
+      "file": "multiplechoice - SL2 Backup.story",
+      "created": 2
+    },
+    {
+      "file": "multiplechoice.story",
+      "created": 2
+    },
+    {
+      "file": "multiple_dots.story",
+      "created": 2
+    },
+    {
+      "file": "PirateWars-Saglam.story",
+      "created": 2
+    },
+    {
+      "file": "RandomDiceGameDownload-DianaMyers.story",
+      "created": 2
+    },
+    {
+      "file": "scoreboard-results-template.story",
+      "created": 2
+    },
+    {
+      "file": "shootout - SL2 Backup.story",
+      "created": 2
+    },
+    {
+      "file": "shootout.story",
+      "created": 2
+    },
+    {
+      "file": "SL360-JEOPARDY.story",
+      "created": 2
+    },
+    {
+      "file": "Module 1 - CA.story",
+      "created": 2
+    },
+    {
+      "file": "Sample Quiz Module 1.story",
+      "created": 2
+    },
+    {
+      "file": "Module 2 Storyline.story",
+      "created": 2
+    },
+    {
+      "file": "Sample Quiz Module 2.story",
+      "created": 2
+    },
+    {
+      "file": "Module 3 Storyline.story",
+      "created": 2
+    },
+    {
+      "file": "Sample Quiz Module 3.story",
+      "created": 2
+    },
+    {
+      "file": "Module 4 Storyline.story",
+      "created": 2
+    },
+    {
+      "file": "Sample Quiz Module 4.story",
+      "created": 2
+    },
+    {
+      "file": "Module 5 Storyline.story",
+      "created": 2
+    },
+    {
+      "file": "Sample Quiz Module 5.story",
+      "created": 2
+    },
+    {
+      "file": "Module 6 Storyline.story",
+      "created": 2
+    },
+    {
+      "file": "Sample Quiz Module 6.story",
+      "created": 2
+    },
+    {
+      "file": "Module 7 Storyline.story",
+      "created": 2
+    },
+    {
+      "file": "Sample Quiz Module 7.story",
+      "created": 2
+    },
+    {
+      "file": "Module 8 Storyline.story",
+      "created": 2
+    },
+    {
+      "file": "Sample Quiz Module 8.story",
+      "created": 2
+    },
+    {
+      "file": "Coronavirus Presentation - backup.story",
+      "created": 2
+    },
+    {
+      "file": "T\u0026D Skill Assessment - SL2 Backup.story",
+      "created": 2
+    },
+    {
+      "file": "T\u0026D Skill Assessment.story",
+      "created": 2
+    },
+    {
+      "file": "Understanding the 7th Edition of APA Style.story",
+      "created": 2
+    }
+  ],
+  "limitations": "New independent text/rectangle/rounded-rectangle/oval declarations. Source-backed checks do not certify native Storyline or accessibility runtime output."
+}

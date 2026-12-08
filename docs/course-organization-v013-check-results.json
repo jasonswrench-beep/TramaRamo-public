@@ -1,0 +1,383 @@
+{
+  "timestamp_utc": "2026-11-23T12:33:29.5390253+00:00",
+  "core_sha256": "05AADFABAF18FEF5BB2F9A12FB2BD77D2E144224D077E401BD595E6CBAAE9978",
+  "passed": 53,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "Scene rename escapes XML, preserves unknown source and has exact one-step Undo",
+      "passed": true
+    },
+    {
+      "name": "Scene order changes preserve starting scene and exact scene fragments",
+      "passed": true
+    },
+    {
+      "name": "Starting scene changes independently of scene order and rejects empty starts",
+      "passed": true
+    },
+    {
+      "name": "Slide reordering changes inferred Next while explicit slide source stays untouched",
+      "passed": true
+    },
+    {
+      "name": "Cross-scene movement preserves part identity, unknown source and save/reopen graph",
+      "passed": true
+    },
+    {
+      "name": "Empty self-closing scene lists expand and can receive a slide",
+      "passed": true
+    },
+    {
+      "name": "Moving the starting scene\u0027s last slide rejects without losing content or Redo",
+      "passed": true
+    },
+    {
+      "name": "New scene uses independent identities and moves its selected slide in one history action",
+      "passed": true
+    },
+    {
+      "name": "Empty-scene deletion keeps all parts and is exactly reversible",
+      "passed": true
+    },
+    {
+      "name": "References from other parts and embedded XML text block empty-scene deletion",
+      "passed": true
+    },
+    {
+      "name": "Foreign and removed scene models reject; current stale models resolve by owned identity",
+      "passed": true
+    },
+    {
+      "name": "Question banks and synthetic unassigned slide ownership stay read-only",
+      "passed": true
+    },
+    {
+      "name": "Duplicate slide/scene/relationship ownership rejects atomically",
+      "passed": true
+    },
+    {
+      "name": "Invalid names/indexes and absent start metadata preserve dirty state and Redo",
+      "passed": true
+    },
+    {
+      "name": "Namespace scope is sealed when moving a source reference to another scene",
+      "passed": true
+    },
+    {
+      "name": "UTF-16/BOM root source and unrelated bytes survive scene creation and Undo",
+      "passed": true
+    },
+    {
+      "name": "Outer transaction failure restores source, saved state, new identities and Redo",
+      "passed": true
+    },
+    {
+      "name": "Unmapped primary entry identities block cross-scene movement without guessing",
+      "passed": true
+    },
+    {
+      "name": "Starting-scene guards compare GUID identities without case sensitivity",
+      "passed": true
+    },
+    {
+      "name": "Missing or duplicate slide identities reject before organization",
+      "passed": true
+    },
+    {
+      "name": "Absent or unresolved explicit start fields cannot empty the fallback first scene",
+      "passed": true
+    },
+    {
+      "name": "Course organization corpus: call-center-source.story",
+      "passed": true
+    },
+    {
+      "name": "Course organization corpus: e-learning-battleship-game.story",
+      "passed": true
+    },
+    {
+      "name": "Course organization corpus: GetTheBananas-JeanetteBrooks.story",
+      "passed": true
+    },
+    {
+      "name": "Course organization corpus: multiplechoice - SL2 Backup.story",
+      "passed": true
+    },
+    {
+      "name": "Course organization corpus: multiplechoice.story",
+      "passed": true
+    },
+    {
+      "name": "Course organization corpus: multiple_dots.story",
+      "passed": true
+    },
+    {
+      "name": "Course organization corpus: PirateWars-Saglam.story",
+      "passed": true
+    },
+    {
+      "name": "Course organization corpus: RandomDiceGameDownload-DianaMyers.story",
+      "passed": true
+    },
+    {
+      "name": "Course organization corpus: scoreboard-results-template.story",
+      "passed": true
+    },
+    {
+      "name": "Course organization corpus: shootout - SL2 Backup.story",
+      "passed": true
+    },
+    {
+      "name": "Course organization corpus: shootout.story",
+      "passed": true
+    },
+    {
+      "name": "Course organization corpus: SL360-JEOPARDY.story",
+      "passed": true
+    },
+    {
+      "name": "Course organization corpus: Module 1 - CA.story",
+      "passed": true
+    },
+    {
+      "name": "Course organization corpus: Sample Quiz Module 1.story",
+      "passed": true
+    },
+    {
+      "name": "Course organization corpus: Module 2 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Course organization corpus: Sample Quiz Module 2.story",
+      "passed": true
+    },
+    {
+      "name": "Course organization corpus: Module 3 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Course organization corpus: Sample Quiz Module 3.story",
+      "passed": true
+    },
+    {
+      "name": "Course organization corpus: Module 4 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Course organization corpus: Sample Quiz Module 4.story",
+      "passed": true
+    },
+    {
+      "name": "Course organization corpus: Module 5 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Course organization corpus: Sample Quiz Module 5.story",
+      "passed": true
+    },
+    {
+      "name": "Course organization corpus: Module 6 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Course organization corpus: Sample Quiz Module 6.story",
+      "passed": true
+    },
+    {
+      "name": "Course organization corpus: Module 7 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Course organization corpus: Sample Quiz Module 7.story",
+      "passed": true
+    },
+    {
+      "name": "Course organization corpus: Module 8 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Course organization corpus: Sample Quiz Module 8.story",
+      "passed": true
+    },
+    {
+      "name": "Course organization corpus: Coronavirus Presentation - backup.story",
+      "passed": true
+    },
+    {
+      "name": "Course organization corpus: T\u0026D Skill Assessment - SL2 Backup.story",
+      "passed": true
+    },
+    {
+      "name": "Course organization corpus: T\u0026D Skill Assessment.story",
+      "passed": true
+    },
+    {
+      "name": "Course organization corpus: Understanding the 7th Edition of APA Style.story",
+      "passed": true
+    }
+  ],
+  "corpus": [
+    {
+      "file": "call-center-source.story",
+      "scene_count": 20,
+      "created_scene": true
+    },
+    {
+      "file": "e-learning-battleship-game.story",
+      "scene_count": 2,
+      "created_scene": true
+    },
+    {
+      "file": "GetTheBananas-JeanetteBrooks.story",
+      "scene_count": 5,
+      "created_scene": true
+    },
+    {
+      "file": "multiplechoice - SL2 Backup.story",
+      "scene_count": 2,
+      "created_scene": true
+    },
+    {
+      "file": "multiplechoice.story",
+      "scene_count": 2,
+      "created_scene": true
+    },
+    {
+      "file": "multiple_dots.story",
+      "scene_count": 2,
+      "created_scene": true
+    },
+    {
+      "file": "PirateWars-Saglam.story",
+      "scene_count": 2,
+      "created_scene": true
+    },
+    {
+      "file": "RandomDiceGameDownload-DianaMyers.story",
+      "scene_count": 3,
+      "created_scene": true
+    },
+    {
+      "file": "scoreboard-results-template.story",
+      "scene_count": 2,
+      "created_scene": true
+    },
+    {
+      "file": "shootout - SL2 Backup.story",
+      "scene_count": 2,
+      "created_scene": true
+    },
+    {
+      "file": "shootout.story",
+      "scene_count": 2,
+      "created_scene": true
+    },
+    {
+      "file": "SL360-JEOPARDY.story",
+      "scene_count": 6,
+      "created_scene": true
+    },
+    {
+      "file": "Module 1 - CA.story",
+      "scene_count": 2,
+      "created_scene": true
+    },
+    {
+      "file": "Sample Quiz Module 1.story",
+      "scene_count": 3,
+      "created_scene": true
+    },
+    {
+      "file": "Module 2 Storyline.story",
+      "scene_count": 2,
+      "created_scene": true
+    },
+    {
+      "file": "Sample Quiz Module 2.story",
+      "scene_count": 6,
+      "created_scene": true
+    },
+    {
+      "file": "Module 3 Storyline.story",
+      "scene_count": 2,
+      "created_scene": true
+    },
+    {
+      "file": "Sample Quiz Module 3.story",
+      "scene_count": 2,
+      "created_scene": true
+    },
+    {
+      "file": "Module 4 Storyline.story",
+      "scene_count": 2,
+      "created_scene": true
+    },
+    {
+      "file": "Sample Quiz Module 4.story",
+      "scene_count": 2,
+      "created_scene": true
+    },
+    {
+      "file": "Module 5 Storyline.story",
+      "scene_count": 2,
+      "created_scene": true
+    },
+    {
+      "file": "Sample Quiz Module 5.story",
+      "scene_count": 2,
+      "created_scene": true
+    },
+    {
+      "file": "Module 6 Storyline.story",
+      "scene_count": 2,
+      "created_scene": true
+    },
+    {
+      "file": "Sample Quiz Module 6.story",
+      "scene_count": 2,
+      "created_scene": true
+    },
+    {
+      "file": "Module 7 Storyline.story",
+      "scene_count": 2,
+      "created_scene": true
+    },
+    {
+      "file": "Sample Quiz Module 7.story",
+      "scene_count": 2,
+      "created_scene": true
+    },
+    {
+      "file": "Module 8 Storyline.story",
+      "scene_count": 2,
+      "created_scene": true
+    },
+    {
+      "file": "Sample Quiz Module 8.story",
+      "scene_count": 2,
+      "created_scene": true
+    },
+    {
+      "file": "Coronavirus Presentation - backup.story",
+      "scene_count": 15,
+      "created_scene": true
+    },
+    {
+      "file": "T\u0026D Skill Assessment - SL2 Backup.story",
+      "scene_count": 2,
+      "created_scene": true
+    },
+    {
+      "file": "T\u0026D Skill Assessment.story",
+      "scene_count": 2,
+      "created_scene": true
+    },
+    {
+      "file": "Understanding the 7th Edition of APA Style.story",
+      "scene_count": 8,
+      "created_scene": true
+    }
+  ],
+  "limitations": "Source-backed regular scene organization. Native Storyline acceptance is not certified. No blank-slide/project creation, scene duplication, nonempty deletion or question-bank organization."
+}

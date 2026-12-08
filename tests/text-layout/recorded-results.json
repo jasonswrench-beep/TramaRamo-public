@@ -1,0 +1,50 @@
+{
+  "passed": true,
+  "assertions": 178,
+  "actualSource": "{articulate-projects}\\Coronavirus Presentation - backup.story",
+  "sourceUnchanged": true,
+  "cases": [
+    {
+      "label": "corona-title",
+      "status": "passed",
+      "family": "Articulate Extrabold",
+      "size": 24,
+      "matchingFormat": true
+    },
+    {
+      "label": "matching-unknown-style",
+      "status": "passed",
+      "family": "Courier New",
+      "size": 31,
+      "matchingFormat": true
+    },
+    {
+      "label": "stale-text",
+      "status": "passed",
+      "family": "Arial",
+      "size": 13,
+      "matchingFormat": false
+    },
+    {
+      "label": "different-blocks",
+      "status": "passed",
+      "family": "Arial",
+      "size": 13,
+      "matchingFormat": false
+    },
+    {
+      "label": "no-format",
+      "status": "passed",
+      "family": "Arial",
+      "size": 13,
+      "matchingFormat": false
+    },
+    {
+      "label": "plain-label",
+      "status": "passed",
+      "family": "Arial",
+      "size": 13,
+      "matchingFormat": false
+    }
+  ]
+}

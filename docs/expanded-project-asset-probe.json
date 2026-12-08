@@ -1,0 +1,15 @@
+{
+  "timestamp_utc": "2026-11-21T18:47:17.1023069+00:00",
+  "source": "{articulate-projects}\\Understanding the 7th Edition of APA Style.story",
+  "asset": "asset:287767d5-b86d-40f3-bb1e-e1c617f7fc4d",
+  "status": "passed",
+  "bytes_resolved": true,
+  "size_bytes": 48704,
+  "expected_md5": "d7a00bcc2362aa3ca9065b4eb1403eac",
+  "actual_md5": "D7A00BCC2362AA3CA9065B4EB1403EAC",
+  "sha256": "9E9F907BF2D4F93412ACB28BA011C6AA56BB67EAAEF070531AEAC25A7A226A60",
+  "original_sha256": "55128FD344665915753FF38BB23CFE9BAD19DF4DD4562AD0184549BB6D75DDAC",
+  "source_unchanged": true,
+  "core_assembly_sha256": "EB1E089C67ADC2313ACB3E1398F3503D02299AAB07681DF9FA74B34A880C8DAD",
+  "preview_validation": "native codec preview QA pending; this probe verifies bytes only"
+}

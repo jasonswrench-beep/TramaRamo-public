@@ -1,0 +1,229 @@
+{
+  "timestamp_utc": "2026-11-23T12:30:47.4488972+00:00",
+  "core_sha256": "05AADFABAF18FEF5BB2F9A12FB2BD77D2E144224D077E401BD595E6CBAAE9978",
+  "passed": 55,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "PNG container: Valid grayscale-alpha PNG",
+      "passed": true
+    },
+    {
+      "name": "PNG container: Valid consecutive split data chunks",
+      "passed": true
+    },
+    {
+      "name": "PNG container: Valid optional resolution metadata",
+      "passed": true
+    },
+    {
+      "name": "PNG container: Valid indexed palette with transparency",
+      "passed": true
+    },
+    {
+      "name": "PNG container: Bad data CRC despite valid envelope hash",
+      "passed": true
+    },
+    {
+      "name": "PNG container: Truncated chunk",
+      "passed": true
+    },
+    {
+      "name": "PNG container: Missing end record",
+      "passed": true
+    },
+    {
+      "name": "PNG container: Trailing data",
+      "passed": true
+    },
+    {
+      "name": "PNG container: Repeated header",
+      "passed": true
+    },
+    {
+      "name": "PNG container: Data before header",
+      "passed": true
+    },
+    {
+      "name": "PNG container: Nonconsecutive data chunks",
+      "passed": true
+    },
+    {
+      "name": "PNG container: No image data",
+      "passed": true
+    },
+    {
+      "name": "PNG container: Only empty image data",
+      "passed": true
+    },
+    {
+      "name": "PNG container: Indexed pixels without palette",
+      "passed": true
+    },
+    {
+      "name": "PNG container: Palette after data",
+      "passed": true
+    },
+    {
+      "name": "PNG container: Illegal depth/color combination",
+      "passed": true
+    },
+    {
+      "name": "PNG container: Unsupported compression",
+      "passed": true
+    },
+    {
+      "name": "PNG container: Unsupported filtering",
+      "passed": true
+    },
+    {
+      "name": "PNG container: Invalid interlace flag",
+      "passed": true
+    },
+    {
+      "name": "PNG container: Unknown critical chunk",
+      "passed": true
+    },
+    {
+      "name": "PNG container: Reserved chunk bit set",
+      "passed": true
+    },
+    {
+      "name": "PNG container: Nonletter chunk type",
+      "passed": true
+    },
+    {
+      "name": "PNG container: Animated PNG",
+      "passed": true
+    },
+    {
+      "name": "PNG container: Forbidden alpha transparency chunk",
+      "passed": true
+    },
+    {
+      "name": "PNG container: Palette exceeds indexed depth",
+      "passed": true
+    },
+    {
+      "name": "PNG container: Transparency before palette",
+      "passed": true
+    },
+    {
+      "name": "PNG container: Excessive chunk count",
+      "passed": true
+    },
+    {
+      "name": "PNG container: Oversized declared chunk length",
+      "passed": true
+    },
+    {
+      "name": "Resource snapshot survives JSON round-trip and source removal without opening a source path",
+      "passed": true
+    },
+    {
+      "name": "Import gives fresh asset/part/link identities and one exact Undo/Redo with independent Save Copy",
+      "passed": true
+    },
+    {
+      "name": "Registry namespaces, content types, encoding and unrelated source remain owned by the target",
+      "passed": true
+    },
+    {
+      "name": "Existing destination asset and relationship collisions cannot overwrite shared media",
+      "passed": true
+    },
+    {
+      "name": "Closed registry capture rejects unknown metadata and foreign/stale ownership",
+      "passed": true
+    },
+    {
+      "name": "Malformed/hash-tampered and unknown/duplicate snapshot metadata reject before import",
+      "passed": true
+    },
+    {
+      "name": "PNG header/dimension bounds and aggregate decoded-byte budgets are enforced",
+      "passed": true
+    },
+    {
+      "name": "Missing/ambiguous destination registries and catalogs reject without changing Redo",
+      "passed": true
+    },
+    {
+      "name": "Late package validation and outer transaction failure restore catalog, history and imported identities",
+      "passed": true
+    },
+    {
+      "name": "Imported resource mappings resolve an independently authored fixture picture and share outer history",
+      "passed": true
+    },
+    {
+      "name": "Selected-object clipboard transports optional bounded resources and still reads legacy envelopes",
+      "passed": true
+    },
+    {
+      "name": "Optional snapshots preserve same-session Copy for unknown and oversized resources",
+      "passed": true
+    },
+    {
+      "name": "Foreign closed PNG picture paste imports and remaps the object and resource atomically",
+      "passed": true
+    },
+    {
+      "name": "Foreign picture paste supports target layers and collision-safe repeated imports",
+      "passed": true
+    },
+    {
+      "name": "Foreign Cut snapshot creates independent target history and leaves source Cut ownership separate",
+      "passed": true
+    },
+    {
+      "name": "Foreign picture rejects unknown appearance, resources and literal relationships at its actual paste boundary",
+      "passed": true
+    },
+    {
+      "name": "Foreign picture rejects ambiguous repeated sections and nested timing ownership",
+      "passed": true
+    },
+    {
+      "name": "Foreign picture rejects unresolved state and unsupported appearance flags",
+      "passed": true
+    },
+    {
+      "name": "Foreign picture rejects nonpositive and excessive source geometry before importing media",
+      "passed": true
+    },
+    {
+      "name": "Foreign picture rejects unmapped timing numbers and flags without importing resources",
+      "passed": true
+    },
+    {
+      "name": "Foreign picture late insertion and outer failures roll back resources, content types and Redo",
+      "passed": true
+    },
+    {
+      "name": "Standalone PNG bytes import without any donor project or source filename",
+      "passed": true
+    },
+    {
+      "name": "Standalone snapshots have independent identities and can be imported repeatedly",
+      "passed": true
+    },
+    {
+      "name": "Standalone PNG capture rejects empty, invalid and oversized input without rewriting bytes",
+      "passed": true
+    },
+    {
+      "name": "Mapped media uses identify base and layer objects without changing source or history",
+      "passed": true
+    },
+    {
+      "name": "Preloaded unused media reports no mapped object use and unknown part names reject",
+      "passed": true
+    },
+    {
+      "name": "Mapped usage updates after deletion, Undo, Redo and independent Save Copy",
+      "passed": true
+    }
+  ],
+  "scope": "Closed PNG resource capture/import, guarded foreign picture objects and mapped usage. File bitmap decoding and native acceptance have separate reports/gates."
+}

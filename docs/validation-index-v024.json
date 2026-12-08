@@ -1,0 +1,275 @@
+{
+  "version": "0.24.0",
+  "checkpoint_kind": "windows-checked-native-pending",
+  "timestamp_utc": "2026-11-23T12:49:17.430157+00:00",
+  "core_sha256": "05AADFABAF18FEF5BB2F9A12FB2BD77D2E144224D077E401BD595E6CBAAE9978",
+  "app_sha256": "EFDC336228034284370F8904EB4306CDD5E5D30D9D8D3437FC1EB382F70065AE",
+  "total_passed": 1684,
+  "failed": 0,
+  "suite_count": 32,
+  "suites": [
+    {
+      "suite": "ClipboardImageChecks",
+      "passed": 45,
+      "failed": 0,
+      "log": "check-results/release-v024/ClipboardImageChecks.run.log",
+      "log_sha256": "72506E8C6FEFE1B1E4476B4F4672952FC82756B01A58D32FFDD2221552D2A1AE",
+      "check_assembly_sha256": "8AC04B5F4FEA9D0482349032040819BBA285FBCCCDBF66F62F4AF2331740EF21"
+    },
+    {
+      "suite": "CourseOrganizationChecks",
+      "passed": 53,
+      "failed": 0,
+      "log": "check-results/release-v024/CourseOrganizationChecks.run.log",
+      "log_sha256": "49FDC1E02DA820A024DB75B30E862D2EEF32207C86FB9B6F3F3D45EF3452C578",
+      "check_assembly_sha256": "0506FB4EE69E9554FC01AEBA8241FFCE8E2F239A21CCA3A9324154A9D18BD3E8"
+    },
+    {
+      "suite": "CourseStructureChecks",
+      "passed": 48,
+      "failed": 0,
+      "log": "check-results/release-v024/CourseStructureChecks.run.log",
+      "log_sha256": "EAA5EE0644B6F248CEA641393EDE0C8A179A170FECB2CFBD2473A79F43DEB6B6",
+      "check_assembly_sha256": "41B7BA4166366D1EC2EADB4638651FF277FC997CB7EF327DF57B75C4DD1F77B5"
+    },
+    {
+      "suite": "GroupChecks",
+      "passed": 42,
+      "failed": 0,
+      "log": "check-results/release-v024/GroupChecks.run.log",
+      "log_sha256": "BFFCCE379A19FAB240E6069C82EA49CBDA547816D0FF4A714E2C2C115C2F3EFF",
+      "check_assembly_sha256": "85659A09B20BF0289FA6350223A4BDB34059CCCC1FE87D5067E5D9498173EF51"
+    },
+    {
+      "suite": "InitialStateChecks",
+      "passed": 46,
+      "failed": 0,
+      "log": "check-results/release-v024/InitialStateChecks.run.log",
+      "log_sha256": "A6DF573D6B805F5AAC7F93D2F86F77C167BFFED4D6D3DFE9F87D9B43CEB75A15",
+      "check_assembly_sha256": "5C4FDB696AA905D421CC06A6E40BFA57791FF74F21859D2D665E88EDF965D085"
+    },
+    {
+      "suite": "LayerCreationChecks",
+      "passed": 60,
+      "failed": 0,
+      "log": "check-results/release-v024/LayerCreationChecks.run.log",
+      "log_sha256": "F17E63E86292D686CC8F2FF641C9F4A30E61150ED60C4E6175A8FC0E88519D0B",
+      "check_assembly_sha256": "CDA835FE8F9C2C1FEF84B9DFE302BC350CC98B09A0DA0F36CBF1BD386EAD4F1D"
+    },
+    {
+      "suite": "ObjectArrangementChecks",
+      "passed": 41,
+      "failed": 0,
+      "log": "check-results/release-v024/ObjectArrangementChecks.run.log",
+      "log_sha256": "14D04BB83765F42DBD65B35261D7E271F1D1D29BE791405EC3163A6A8AC14AF8",
+      "check_assembly_sha256": "7E353A8FCAF9032F496D92F12EFFC62B52AA213AC26F9A59B442ED3D933D6299"
+    },
+    {
+      "suite": "ObjectClipboardChecks",
+      "passed": 45,
+      "failed": 0,
+      "log": "check-results/release-v024/ObjectClipboardChecks.run.log",
+      "log_sha256": "8684965E5331EFB762D4DA18D027C4067819DA43248DC8492A32016388EDCF2C",
+      "check_assembly_sha256": "E3725F1FFA78B925632FBAF087DE47D03F3E602E888F9449EACFCF5A71D075BE"
+    },
+    {
+      "suite": "ObjectCreationChecks",
+      "passed": 41,
+      "failed": 0,
+      "log": "check-results/release-v024/ObjectCreationChecks.run.log",
+      "log_sha256": "5080FE39703AAABD197BA08F6A55875340CD2B0E28C57640C9E751F14585696F",
+      "check_assembly_sha256": "5CE1DD0AF3863DEBD727307BF0BBD4513EEBC54647E05D82A649BE1EE0D7B015"
+    },
+    {
+      "suite": "ObjectStructureChecks",
+      "passed": 45,
+      "failed": 0,
+      "log": "check-results/release-v024/ObjectStructureChecks.run.log",
+      "log_sha256": "9BF17EA026099FEA8DFB53227152D11E99740A37C646241E8C00E19F21B5CA48",
+      "check_assembly_sha256": "0C4C085189A7D2BE2026CE4FA15B783AB047841A7507CC3FF1F28096C89BD543"
+    },
+    {
+      "suite": "PackageHistoryChecks",
+      "passed": 48,
+      "failed": 0,
+      "log": "check-results/release-v024/PackageHistoryChecks.run.log",
+      "log_sha256": "E115C51306C9D7D5D7D970B537E9DD0021B43DF9B1C29525AAE4AD50633BF5B8",
+      "check_assembly_sha256": "776D2A93864811B1DD75FBCC9693B757C9E2D0B9D79C5C812F19C1DB9A6CD82E"
+    },
+    {
+      "suite": "PackagePartChecks",
+      "passed": 10,
+      "failed": 0,
+      "log": "check-results/release-v024/PackagePartChecks.run.log",
+      "log_sha256": "760189B85E6BED68DC23F4F4131ABB18A63274E70DE0DDAB46267451D20018CF",
+      "check_assembly_sha256": "57DE5060FB20FD32E2AAE9EB5674B76C687920B1A80C090EBBCE98218166D882"
+    },
+    {
+      "suite": "PackageWriterChecks",
+      "passed": 800,
+      "failed": 0,
+      "log": "check-results/release-v024/PackageWriterChecks.run.log",
+      "log_sha256": "3F59884E4FF5DFCDF600FA26B057BA7505DADA368AA00475DD9F217B7507FCFF",
+      "check_assembly_sha256": "16324C4D0831ACF7452EADCD92BD0D914591D0A6A309C77E2BDEA5A35AB84429"
+    },
+    {
+      "suite": "PortableClipboardChecks",
+      "passed": 18,
+      "failed": 0,
+      "log": "check-results/release-v024/PortableClipboardChecks.run.log",
+      "log_sha256": "A5122E50251485C8DCE6E8927A1421F3B075643D46EAADA2FD6896CB567F45E3",
+      "check_assembly_sha256": "927107E2EABA94827B04FB6EAC86BEE52771B559E6EDC3BC73917316E2F98FD8"
+    },
+    {
+      "suite": "PortableImageResourceChecks",
+      "passed": 55,
+      "failed": 0,
+      "log": "check-results/release-v024/PortableImageResourceChecks.run.log",
+      "log_sha256": "75FE3E156B30EFEF48CF36C1E665952EB8A7635242E826EEE90C8815FC53C06C",
+      "check_assembly_sha256": "254A9AE681701473E2F59CDD4E431463846C112A3A1BECABC8BE6BD9315110B0"
+    },
+    {
+      "suite": "ProjectCreationChecks",
+      "passed": 11,
+      "failed": 0,
+      "log": "check-results/release-v024/ProjectCreationChecks.run.log",
+      "log_sha256": "0AAE9446B72E58B3EDCD9762E06573AFC8D1C213C12A7270BA21B6DD1BF509A3",
+      "check_assembly_sha256": "43E4A9F55CD6DBC0A1D153A42795F56209776F17468CA0D347BC59A247065B4F"
+    },
+    {
+      "suite": "SaveReliabilityChecks",
+      "passed": 9,
+      "failed": 0,
+      "log": "check-results/release-v024/SaveReliabilityChecks.run.log",
+      "log_sha256": "0EDE1CC6DBCF8C97D0E3541392B74FC1B41105B7398D63E497C541DFC6A5C440",
+      "check_assembly_sha256": "DF2E066102ED4D4FCC97C7F6C1B16AE9B5EEBC67B639F20117184C3FB86E1A5A"
+    },
+    {
+      "suite": "SlideCreationChecks",
+      "passed": 48,
+      "failed": 0,
+      "log": "check-results/release-v024/SlideCreationChecks.run.log",
+      "log_sha256": "2ED7DB9E174CC9E9616CC2D3D231F1E8E55D39451AE220B5F49BEBD50EFEF9AF",
+      "check_assembly_sha256": "E5847C2A020DA6D5CE1CCB67154CFD394E0C9E64A2CD1279268B17326B8065E3"
+    },
+    {
+      "suite": "StoryCanvas.ArrangementChecks",
+      "passed": 28,
+      "failed": 0,
+      "log": "check-results/release-v024/StoryCanvas.ArrangementChecks.run.log",
+      "log_sha256": "1C5B5DE08742B34E3692F56F6B4959F248085EE77AB2D40F605F96857CAF3636",
+      "check_assembly_sha256": "79116085A6E1AF055486A58387CC64BFB698206AF5909962EF7F05EE90E3C63D"
+    },
+    {
+      "suite": "StoryCanvas.AuthoringChecks",
+      "passed": 8,
+      "failed": 0,
+      "log": "check-results/release-v024/StoryCanvas.AuthoringChecks.run.log",
+      "log_sha256": "2B54AA3E0A075503B6E8E492C96EB6E54B7E5F5C57E4A91FC697FA832A6E782F",
+      "check_assembly_sha256": "1669FC95CE269444EF129EEC4403012DE22FE5B6BF0858753AF98AE9660C7469"
+    },
+    {
+      "suite": "StoryCanvas.CourseOrganizationChecks",
+      "passed": 8,
+      "failed": 0,
+      "log": "check-results/release-v024/StoryCanvas.CourseOrganizationChecks.run.log",
+      "log_sha256": "B45D3A8A6E8801C15C746FC81990DB3D04DC47B66333E46438ECE9CE8ADB27DC",
+      "check_assembly_sha256": "6AE9DDA8C1EEC3AA9759A12DFD302EFABC421C7DA292F789524B41B76AE681AF"
+    },
+    {
+      "suite": "StoryCanvas.CourseStructureChecks",
+      "passed": 6,
+      "failed": 0,
+      "log": "check-results/release-v024/StoryCanvas.CourseStructureChecks.run.log",
+      "log_sha256": "A4023F4F0BF1FF85CD7B767E042EB0FC1359F6ACC4A5FFA6C844EF67C5806E8D",
+      "check_assembly_sha256": "A508B944DD54798517989A5908BE30E2D9B1D9ABECDE716722F55FCDEC336B36"
+    },
+    {
+      "suite": "StoryCanvas.CreationChecks",
+      "passed": 7,
+      "failed": 0,
+      "log": "check-results/release-v024/StoryCanvas.CreationChecks.run.log",
+      "log_sha256": "AA754A0963F2E699E40E5ECA6A2E22D13F9EAAE1C4B5F3F3638D4EBC9B4E0A16",
+      "check_assembly_sha256": "A8EC4F32E2C20605CCAF367CF8773F45C9AF39808D92F0596D7A8771051E8A75"
+    },
+    {
+      "suite": "StoryCanvas.DesktopChecks",
+      "passed": 24,
+      "failed": 0,
+      "log": "check-results/release-v024/StoryCanvas.DesktopChecks.run.log",
+      "log_sha256": "E28C661F2355BED1AC22FA1C3F84A751A8AB95A8351E53551A1CE1B5DECE9877",
+      "check_assembly_sha256": "8C925B6654F2AE0F193241FEAE3C312AEE7C83C9046B5132B058B964E3A41625"
+    },
+    {
+      "suite": "StoryCanvas.FlowChecks",
+      "passed": 18,
+      "failed": 0,
+      "log": "check-results/release-v024/StoryCanvas.FlowChecks.run.log",
+      "log_sha256": "8B59A1E09B2AA30556902983AFCC9FD747EB546B8ABBAD0422B985267B20AE10",
+      "check_assembly_sha256": "9433F91D652AC5A3EA1666E69DF0113EE22CC60E4FB864E184B7ACEF99A15A34"
+    },
+    {
+      "suite": "StoryCanvas.ImageResourceChecks",
+      "passed": 15,
+      "failed": 0,
+      "log": "check-results/release-v024/StoryCanvas.ImageResourceChecks.run.log",
+      "log_sha256": "063C04CF22D49581E3FF50420A9C59F4EBFFB5E7E0E38C78051D62129D0BF9B5",
+      "check_assembly_sha256": "4718A95D31C755D4DE012DDE1AE68666A7E621438CA64F1BF5B4F20E4F6671FC"
+    },
+    {
+      "suite": "StoryCanvas.InitialStateChecks",
+      "passed": 6,
+      "failed": 0,
+      "log": "check-results/release-v024/StoryCanvas.InitialStateChecks.run.log",
+      "log_sha256": "927E83DC69F8413FAD16358F5FB35CFAE2902EFEC9A8A96DD01D5A858DE8AF0B",
+      "check_assembly_sha256": "EE803F43BD269705DFC9EBBD6CD78B8B14E6CF58A76243EFD64DE369AE35665E"
+    },
+    {
+      "suite": "StoryCanvas.LayerCreationChecks",
+      "passed": 26,
+      "failed": 0,
+      "log": "check-results/release-v024/StoryCanvas.LayerCreationChecks.run.log",
+      "log_sha256": "C247F4339D7E8AF9FD4CAB28A33F5CB513F3062DDC28859D9ABEED53901766E4",
+      "check_assembly_sha256": "0E7307C21BA5114073513719D4AF5EDF96E245BE9212A1B7C5EEB52A5AB8D2FD"
+    },
+    {
+      "suite": "StoryCanvas.NewProjectChecks",
+      "passed": 9,
+      "failed": 0,
+      "log": "check-results/release-v024/StoryCanvas.NewProjectChecks.run.log",
+      "log_sha256": "2CE0F1564B7462EC34F90B115982D70785E7061D89276BCC888130B867695F36",
+      "check_assembly_sha256": "CE6DEA32FACE5AA2DCD3F04CF415AB37B0DB7420817763839365724A11A3C6AA"
+    },
+    {
+      "suite": "StoryCanvas.SlideCreationChecks",
+      "passed": 9,
+      "failed": 0,
+      "log": "check-results/release-v024/StoryCanvas.SlideCreationChecks.run.log",
+      "log_sha256": "795EF9D5B2697ED881FFE8A2B8E00E802B4FE2A0A2D1C0872977A38440E0F7C8",
+      "check_assembly_sha256": "FDBD18B59E33FE1390E9DAD020004B94D0B8D13216079ADE694C88792C79064E"
+    },
+    {
+      "suite": "StoryCanvas.SlideTabChecks",
+      "passed": 11,
+      "failed": 0,
+      "log": "check-results/release-v024/StoryCanvas.SlideTabChecks.run.log",
+      "log_sha256": "E15E52C6F23CF92C8A88A304C099D1560FD42148D68BD378A11DDDD602A8D966",
+      "check_assembly_sha256": "9349C79650330EED4005C02D4B149527A05AB2C46164B59326F134EE1672DAA1"
+    },
+    {
+      "suite": "TextAuthoringChecks",
+      "passed": 44,
+      "failed": 0,
+      "log": "check-results/release-v024/TextAuthoringChecks.run.log",
+      "log_sha256": "5F9C20C7A59AECBC242F24D8DDC6F1D1984447F7AA73266333A9FEF324F60C45",
+      "check_assembly_sha256": "C51B9D96F3D10092CD2191B265138401D01BD949D0515D02BC24F4EE0A8A54F1"
+    }
+  ],
+  "native_state_acceptance_passed": false,
+  "primary_promotion_allowed": false,
+  "limitations": [
+    "Live editor launch approval timed out.",
+    "Fresh native Storyline360 open/separate-save/reopen of new state edits remains pending.",
+    "No runtime playback, assessment or publishing equivalence claim."
+  ]
+}

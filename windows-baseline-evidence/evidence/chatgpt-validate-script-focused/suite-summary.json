@@ -1,0 +1,64 @@
+{
+    "schema":  "storycanvas-validation-suites-v1",
+    "started_utc":  "\/Date(1795618955647)\/",
+    "updated_utc":  "\/Date(1795619178111)\/",
+    "source_root":  "{temp}\\claude\\d95a43fc6403a097\\9af3c392-c8df-4f1e-8806-dd3604fbe02b\\scratchpad\\final",
+    "continue_on_failure":  true,
+    "suites":  [
+                   {
+                       "name":  "InitialStateChecks",
+                       "status":  "passed",
+                       "started_utc":  "\/Date(1795618955649)\/",
+                       "ended_utc":  "\/Date(1795619012193)\/",
+                       "run_log":  "C:\\Dev\\StoryCanvas-validation\\2026-11-25-empty-notes-source\\final-run\\chatgpt-validate-script-focused-results\\InitialStateChecks.run.log",
+                       "checker_sha256":  "0A49DBE24BAE00233A8363DD89593CB127A0323DE17634551F80EBBD06B8381A",
+                       "core_sha256":  "98A5C1D6C70D54136E3F4D978393ED24E5B48B22DB1AE5D180FFB1295ACBAAD4"
+                   },
+                   {
+                       "name":  "StoryCanvas.InitialStateChecks",
+                       "status":  "passed",
+                       "started_utc":  "\/Date(1795619012377)\/",
+                       "ended_utc":  "\/Date(1795619021770)\/",
+                       "run_log":  "C:\\Dev\\StoryCanvas-validation\\2026-11-25-empty-notes-source\\final-run\\chatgpt-validate-script-focused-results\\StoryCanvas.InitialStateChecks.run.log",
+                       "checker_sha256":  "77CB49D7CB454A03AC060572065A8B5CE880ADC160BC3DA8AC9B283A1175396D",
+                       "core_sha256":  "98A5C1D6C70D54136E3F4D978393ED24E5B48B22DB1AE5D180FFB1295ACBAAD4"
+                   },
+                   {
+                       "name":  "StoryCanvas.LayerCreationChecks",
+                       "status":  "passed",
+                       "started_utc":  "\/Date(1795619021785)\/",
+                       "ended_utc":  "\/Date(1795619029210)\/",
+                       "run_log":  "C:\\Dev\\StoryCanvas-validation\\2026-11-25-empty-notes-source\\final-run\\chatgpt-validate-script-focused-results\\StoryCanvas.LayerCreationChecks.run.log",
+                       "checker_sha256":  "FDEA19F680FDF8955F09AFDA3E63CD06E31525B3F2CE4A3026043FF8DA08E0CD",
+                       "core_sha256":  "98A5C1D6C70D54136E3F4D978393ED24E5B48B22DB1AE5D180FFB1295ACBAAD4"
+                   },
+                   {
+                       "name":  "StoryCanvas.NewProjectChecks",
+                       "status":  "passed",
+                       "started_utc":  "\/Date(1795619029232)\/",
+                       "ended_utc":  "\/Date(1795619078383)\/",
+                       "run_log":  "C:\\Dev\\StoryCanvas-validation\\2026-11-25-empty-notes-source\\final-run\\chatgpt-validate-script-focused-results\\StoryCanvas.NewProjectChecks.run.log",
+                       "checker_sha256":  "36338C86372C522A3A388FA799685F1BA67D9C9953C3FA0ABE04C8E7878D5529",
+                       "core_sha256":  "98A5C1D6C70D54136E3F4D978393ED24E5B48B22DB1AE5D180FFB1295ACBAAD4"
+                   },
+                   {
+                       "name":  "GroupChecks",
+                       "status":  "passed",
+                       "started_utc":  "\/Date(1795619078401)\/",
+                       "ended_utc":  "\/Date(1795619120617)\/",
+                       "run_log":  "C:\\Dev\\StoryCanvas-validation\\2026-11-25-empty-notes-source\\final-run\\chatgpt-validate-script-focused-results\\GroupChecks.run.log",
+                       "checker_sha256":  "35A41B61D8B1868428AA65BDE8D41A7908A4C7021FDBD7ACFB85FAB4EAB20A63",
+                       "core_sha256":  "98A5C1D6C70D54136E3F4D978393ED24E5B48B22DB1AE5D180FFB1295ACBAAD4"
+                   },
+                   {
+                       "name":  "PackageHistoryChecks",
+                       "status":  "passed",
+                       "started_utc":  "\/Date(1795619120632)\/",
+                       "ended_utc":  "\/Date(1795619178097)\/",
+                       "run_log":  "C:\\Dev\\StoryCanvas-validation\\2026-11-25-empty-notes-source\\final-run\\chatgpt-validate-script-focused-results\\PackageHistoryChecks.run.log",
+                       "checker_sha256":  "F015D65CE28F83F0F4AF4F4AE502F1EAF47C1590FD3F29906F22D25CFBBBB219",
+                       "core_sha256":  "98A5C1D6C70D54136E3F4D978393ED24E5B48B22DB1AE5D180FFB1295ACBAAD4"
+                   }
+               ],
+    "limitation":  "Suite exit results only; no derived check total, native acceptance or release promotion."
+}

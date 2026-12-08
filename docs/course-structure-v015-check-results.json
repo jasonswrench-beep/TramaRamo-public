@@ -1,0 +1,363 @@
+{
+  "timestamp_utc": "2026-11-23T12:31:28.8212538+00:00",
+  "core_sha256": "05AADFABAF18FEF5BB2F9A12FB2BD77D2E144224D077E401BD595E6CBAAE9978",
+  "passed": 48,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "Slide copies preserve content, notes, background and media while replacing owned identities",
+      "passed": true
+    },
+    {
+      "name": "Default and explicit duplicate insertion positions stay within the chosen scene",
+      "passed": true
+    },
+    {
+      "name": "Nonblank layouts are retained without requiring an eligible blank layout",
+      "passed": true
+    },
+    {
+      "name": "Media relationships use independent part ownership and retain exact shared payload bytes",
+      "passed": true
+    },
+    {
+      "name": "Unknown or external slide relationships reject without changes or lost Redo",
+      "passed": true
+    },
+    {
+      "name": "Triggers, layers, quiz, groups and unknown identity declarations cannot be silently cloned",
+      "passed": true
+    },
+    {
+      "name": "Owned exact attribute references remap but embedded reference strings reject",
+      "passed": true
+    },
+    {
+      "name": "Scene duplication preserves slide names and order with one atomic Undo action",
+      "passed": true
+    },
+    {
+      "name": "A mixed unsupported scene rejects before adding any scene or slide",
+      "passed": true
+    },
+    {
+      "name": "Deleting a content slide removes its source graph while retaining shared media",
+      "passed": true
+    },
+    {
+      "name": "Deleting a populated scene removes all its slides together and restores exact content",
+      "passed": true
+    },
+    {
+      "name": "Last starting slide, starting scene and fallback first scene remain usable",
+      "passed": true
+    },
+    {
+      "name": "External GUID references, embedded scripts and alternate package owners block deletion",
+      "passed": true
+    },
+    {
+      "name": "Foreign and removed slide/scene models reject; stale owned models still resolve",
+      "passed": true
+    },
+    {
+      "name": "Outer failure restores source, dirty state and Redo across duplication/deletion",
+      "passed": true
+    },
+    {
+      "name": "Namespaced and UTF-16 slide copies preserve source encoding and independent XML",
+      "passed": true
+    },
+    {
+      "name": "Course structure corpus: call-center-source.story",
+      "passed": true
+    },
+    {
+      "name": "Course structure corpus: e-learning-battleship-game.story",
+      "passed": true
+    },
+    {
+      "name": "Course structure corpus: GetTheBananas-JeanetteBrooks.story",
+      "passed": true
+    },
+    {
+      "name": "Course structure corpus: multiplechoice - SL2 Backup.story",
+      "passed": true
+    },
+    {
+      "name": "Course structure corpus: multiplechoice.story",
+      "passed": true
+    },
+    {
+      "name": "Course structure corpus: multiple_dots.story",
+      "passed": true
+    },
+    {
+      "name": "Course structure corpus: PirateWars-Saglam.story",
+      "passed": true
+    },
+    {
+      "name": "Course structure corpus: RandomDiceGameDownload-DianaMyers.story",
+      "passed": true
+    },
+    {
+      "name": "Course structure corpus: scoreboard-results-template.story",
+      "passed": true
+    },
+    {
+      "name": "Course structure corpus: shootout - SL2 Backup.story",
+      "passed": true
+    },
+    {
+      "name": "Course structure corpus: shootout.story",
+      "passed": true
+    },
+    {
+      "name": "Course structure corpus: SL360-JEOPARDY.story",
+      "passed": true
+    },
+    {
+      "name": "Course structure corpus: Module 1 - CA.story",
+      "passed": true
+    },
+    {
+      "name": "Course structure corpus: Sample Quiz Module 1.story",
+      "passed": true
+    },
+    {
+      "name": "Course structure corpus: Module 2 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Course structure corpus: Sample Quiz Module 2.story",
+      "passed": true
+    },
+    {
+      "name": "Course structure corpus: Module 3 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Course structure corpus: Sample Quiz Module 3.story",
+      "passed": true
+    },
+    {
+      "name": "Course structure corpus: Module 4 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Course structure corpus: Sample Quiz Module 4.story",
+      "passed": true
+    },
+    {
+      "name": "Course structure corpus: Module 5 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Course structure corpus: Sample Quiz Module 5.story",
+      "passed": true
+    },
+    {
+      "name": "Course structure corpus: Module 6 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Course structure corpus: Sample Quiz Module 6.story",
+      "passed": true
+    },
+    {
+      "name": "Course structure corpus: Module 7 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Course structure corpus: Sample Quiz Module 7.story",
+      "passed": true
+    },
+    {
+      "name": "Course structure corpus: Module 8 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Course structure corpus: Sample Quiz Module 8.story",
+      "passed": true
+    },
+    {
+      "name": "Course structure corpus: Coronavirus Presentation - backup.story",
+      "passed": true
+    },
+    {
+      "name": "Course structure corpus: T\u0026D Skill Assessment - SL2 Backup.story",
+      "passed": true
+    },
+    {
+      "name": "Course structure corpus: T\u0026D Skill Assessment.story",
+      "passed": true
+    },
+    {
+      "name": "Course structure corpus: Understanding the 7th Edition of APA Style.story",
+      "passed": true
+    }
+  ],
+  "corpus": [
+    {
+      "file": "call-center-source.story",
+      "slides": 46,
+      "duplicated_deleted": 0
+    },
+    {
+      "file": "e-learning-battleship-game.story",
+      "slides": 11,
+      "duplicated_deleted": 0
+    },
+    {
+      "file": "GetTheBananas-JeanetteBrooks.story",
+      "slides": 38,
+      "duplicated_deleted": 0
+    },
+    {
+      "file": "multiplechoice - SL2 Backup.story",
+      "slides": 8,
+      "duplicated_deleted": 0
+    },
+    {
+      "file": "multiplechoice.story",
+      "slides": 8,
+      "duplicated_deleted": 0
+    },
+    {
+      "file": "multiple_dots.story",
+      "slides": 6,
+      "duplicated_deleted": 0
+    },
+    {
+      "file": "PirateWars-Saglam.story",
+      "slides": 4,
+      "duplicated_deleted": 0
+    },
+    {
+      "file": "RandomDiceGameDownload-DianaMyers.story",
+      "slides": 65,
+      "duplicated_deleted": 0
+    },
+    {
+      "file": "scoreboard-results-template.story",
+      "slides": 7,
+      "duplicated_deleted": 0
+    },
+    {
+      "file": "shootout - SL2 Backup.story",
+      "slides": 12,
+      "duplicated_deleted": 0
+    },
+    {
+      "file": "shootout.story",
+      "slides": 12,
+      "duplicated_deleted": 0
+    },
+    {
+      "file": "SL360-JEOPARDY.story",
+      "slides": 22,
+      "duplicated_deleted": 0
+    },
+    {
+      "file": "Module 1 - CA.story",
+      "slides": 37,
+      "duplicated_deleted": 0
+    },
+    {
+      "file": "Sample Quiz Module 1.story",
+      "slides": 14,
+      "duplicated_deleted": 0
+    },
+    {
+      "file": "Module 2 Storyline.story",
+      "slides": 48,
+      "duplicated_deleted": 0
+    },
+    {
+      "file": "Sample Quiz Module 2.story",
+      "slides": 22,
+      "duplicated_deleted": 0
+    },
+    {
+      "file": "Module 3 Storyline.story",
+      "slides": 56,
+      "duplicated_deleted": 0
+    },
+    {
+      "file": "Sample Quiz Module 3.story",
+      "slides": 12,
+      "duplicated_deleted": 0
+    },
+    {
+      "file": "Module 4 Storyline.story",
+      "slides": 43,
+      "duplicated_deleted": 0
+    },
+    {
+      "file": "Sample Quiz Module 4.story",
+      "slides": 8,
+      "duplicated_deleted": 0
+    },
+    {
+      "file": "Module 5 Storyline.story",
+      "slides": 42,
+      "duplicated_deleted": 0
+    },
+    {
+      "file": "Sample Quiz Module 5.story",
+      "slides": 13,
+      "duplicated_deleted": 0
+    },
+    {
+      "file": "Module 6 Storyline.story",
+      "slides": 48,
+      "duplicated_deleted": 0
+    },
+    {
+      "file": "Sample Quiz Module 6.story",
+      "slides": 13,
+      "duplicated_deleted": 0
+    },
+    {
+      "file": "Module 7 Storyline.story",
+      "slides": 56,
+      "duplicated_deleted": 0
+    },
+    {
+      "file": "Sample Quiz Module 7.story",
+      "slides": 8,
+      "duplicated_deleted": 0
+    },
+    {
+      "file": "Module 8 Storyline.story",
+      "slides": 24,
+      "duplicated_deleted": 0
+    },
+    {
+      "file": "Sample Quiz Module 8.story",
+      "slides": 7,
+      "duplicated_deleted": 0
+    },
+    {
+      "file": "Coronavirus Presentation - backup.story",
+      "slides": 105,
+      "duplicated_deleted": 0
+    },
+    {
+      "file": "T\u0026D Skill Assessment - SL2 Backup.story",
+      "slides": 22,
+      "duplicated_deleted": 0
+    },
+    {
+      "file": "T\u0026D Skill Assessment.story",
+      "slides": 22,
+      "duplicated_deleted": 0
+    },
+    {
+      "file": "Understanding the 7th Edition of APA Style.story",
+      "slides": 195,
+      "duplicated_deleted": 0
+    }
+  ],
+  "limitations": "Independent simple content slide/scene duplication; guarded slide/nonstarting-scene deletion. Core checks do not certify native behavior; see the separate native-storyline360-v015-results.json workflow proof. Trigger/layer/state/group/quiz duplication is unsupported; shared media retained."
+}

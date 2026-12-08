@@ -1,0 +1,34 @@
+{
+  "timestamp_utc": "2026-11-23T12:31:37.5455345+00:00",
+  "app_sha256": "EFDC336228034284370F8904EB4306CDD5E5D30D9D8D3437FC1EB382F70065AE",
+  "core_sha256": "05AADFABAF18FEF5BB2F9A12FB2BD77D2E144224D077E401BD595E6CBAAE9978",
+  "passed": 6,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "Routed duplicate slide selects the independent copy and refreshes navigation counts",
+      "passed": true
+    },
+    {
+      "name": "Routed scene duplication retains slide labels and selects the added scene",
+      "passed": true
+    },
+    {
+      "name": "Routed slide deletion restores content through editor Undo and survives save/reopen",
+      "passed": true
+    },
+    {
+      "name": "Routed nonempty scene deletion repairs selection and restores the whole scene",
+      "passed": true
+    },
+    {
+      "name": "Guarded actions leave source history and a useful explanation on rejected routed input",
+      "passed": true
+    },
+    {
+      "name": "Structure dialog arranges its real controls at minimum width and retains accessible labels",
+      "passed": true
+    }
+  ],
+  "approach": "Actual WPF toolbar/dialog controls, invalid drafts, destination/position selection, source creation, object authoring, save/reopen, history, accessibility names, minimum-width layout and arranged-client captures. OS pointer injection and native Storyline acceptance remain separate."
+}

@@ -1,0 +1,379 @@
+{
+  "timestamp_utc": "2026-11-22T19:06:24.2163345+00:00",
+  "core_sha256": "30282BC9792E158DEE36EFF6F0785CCEC40366F1E37B435D81E2D21167F0C529",
+  "passed": 44,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "Normal state label ownership and synchronized independent state text",
+      "passed": true
+    },
+    {
+      "name": "Whole text preserves mixed styles before and after a replacement",
+      "passed": true
+    },
+    {
+      "name": "Add, remove, clear and restore paragraphs with Unicode and XML characters",
+      "passed": true
+    },
+    {
+      "name": "Run edits still address the correct span after whole-object paragraph changes",
+      "passed": true
+    },
+    {
+      "name": "Plain labels and quiz choices remain editable after empty and multiline edits",
+      "passed": true
+    },
+    {
+      "name": "Invalid text, foreign models and mismatched mirrors do not change edits",
+      "passed": true
+    },
+    {
+      "name": "Multi-field transaction is one undo action and failed actions restore redo",
+      "passed": true
+    },
+    {
+      "name": "Find and replace crosses formatting boundaries and restores all replacements at once",
+      "passed": true
+    },
+    {
+      "name": "Formatting changes preserve text and update authored and computed styles",
+      "passed": true
+    },
+    {
+      "name": "Formatting validation and no-op formatting leave history intact",
+      "passed": true
+    },
+    {
+      "name": "State artwork permits moving and refuses unsupported parent-only resizing",
+      "passed": true
+    },
+    {
+      "name": "No-change operations and save preserve unknown package bytes",
+      "passed": true
+    },
+    {
+      "name": "Corpus text authoring: call-center-source.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus text authoring: e-learning-battleship-game.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus text authoring: GetTheBananas-JeanetteBrooks.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus text authoring: multiplechoice - SL2 Backup.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus text authoring: multiplechoice.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus text authoring: multiple_dots.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus text authoring: PirateWars-Saglam.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus text authoring: RandomDiceGameDownload-DianaMyers.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus text authoring: scoreboard-results-template.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus text authoring: shootout - SL2 Backup.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus text authoring: shootout.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus text authoring: SL360-JEOPARDY.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus text authoring: Module 1 - CA.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus text authoring: Sample Quiz Module 1.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus text authoring: Module 2 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus text authoring: Sample Quiz Module 2.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus text authoring: Module 3 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus text authoring: Sample Quiz Module 3.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus text authoring: Module 4 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus text authoring: Sample Quiz Module 4.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus text authoring: Module 5 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus text authoring: Sample Quiz Module 5.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus text authoring: Module 6 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus text authoring: Sample Quiz Module 6.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus text authoring: Module 7 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus text authoring: Sample Quiz Module 7.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus text authoring: Module 8 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus text authoring: Sample Quiz Module 8.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus text authoring: Coronavirus Presentation - backup.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus text authoring: T\u0026D Skill Assessment - SL2 Backup.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus text authoring: T\u0026D Skill Assessment.story",
+      "passed": true
+    },
+    {
+      "name": "Corpus text authoring: Understanding the 7th Edition of APA Style.story",
+      "passed": true
+    }
+  ],
+  "corpus": [
+    {
+      "source": "{chatgpt-workspace}\\{project}\\work\\storycanvas-v03\\call-center-source.story",
+      "edited_objects": 6,
+      "normal_state_labels": 3,
+      "source_unchanged": true
+    },
+    {
+      "source": "{cmm125-2017}\\Graphics\\Games\\e-learning-battleship-game.story",
+      "edited_objects": 3,
+      "normal_state_labels": 0,
+      "source_unchanged": true
+    },
+    {
+      "source": "{cmm125-2017}\\Graphics\\Games\\GetBananas-JeanetteBrooks\\GetTheBananas-JeanetteBrooks.story",
+      "edited_objects": 9,
+      "normal_state_labels": 6,
+      "source_unchanged": true
+    },
+    {
+      "source": "{cmm125-2017}\\Graphics\\Games\\multiplechoice - SL2 Backup.story",
+      "edited_objects": 6,
+      "normal_state_labels": 3,
+      "source_unchanged": true
+    },
+    {
+      "source": "{cmm125-2017}\\Graphics\\Games\\multiplechoice.story",
+      "edited_objects": 6,
+      "normal_state_labels": 3,
+      "source_unchanged": true
+    },
+    {
+      "source": "{cmm125-2017}\\Graphics\\Games\\multiple_dots.story",
+      "edited_objects": 6,
+      "normal_state_labels": 3,
+      "source_unchanged": true
+    },
+    {
+      "source": "{cmm125-2017}\\Graphics\\Games\\PirateWars-Saglam.story",
+      "edited_objects": 6,
+      "normal_state_labels": 3,
+      "source_unchanged": true
+    },
+    {
+      "source": "{cmm125-2017}\\Graphics\\Games\\RandomDiceGameDownload-DianaMyers.story",
+      "edited_objects": 8,
+      "normal_state_labels": 5,
+      "source_unchanged": true
+    },
+    {
+      "source": "{cmm125-2017}\\Graphics\\Games\\scoreboard-results-template.story",
+      "edited_objects": 9,
+      "normal_state_labels": 6,
+      "source_unchanged": true
+    },
+    {
+      "source": "{cmm125-2017}\\Graphics\\Games\\shootout - SL2 Backup.story",
+      "edited_objects": 6,
+      "normal_state_labels": 3,
+      "source_unchanged": true
+    },
+    {
+      "source": "{cmm125-2017}\\Graphics\\Games\\shootout.story",
+      "edited_objects": 6,
+      "normal_state_labels": 3,
+      "source_unchanged": true
+    },
+    {
+      "source": "{cmm125-2017}\\Graphics\\Games\\SL360-JEOPARDY.story",
+      "edited_objects": 6,
+      "normal_state_labels": 3,
+      "source_unchanged": true
+    },
+    {
+      "source": "{cmm125-2017}\\M1\\Module 1 - CA.story",
+      "edited_objects": 5,
+      "normal_state_labels": 2,
+      "source_unchanged": true
+    },
+    {
+      "source": "{cmm125-2017}\\M1\\Sample Quiz Module 1.story",
+      "edited_objects": 8,
+      "normal_state_labels": 5,
+      "source_unchanged": true
+    },
+    {
+      "source": "{cmm125-2017}\\M2\\Module 2 Storyline.story",
+      "edited_objects": 4,
+      "normal_state_labels": 1,
+      "source_unchanged": true
+    },
+    {
+      "source": "{cmm125-2017}\\M2\\Sample Quiz Module 2.story",
+      "edited_objects": 6,
+      "normal_state_labels": 3,
+      "source_unchanged": true
+    },
+    {
+      "source": "{cmm125-2017}\\M3\\Module 3 Storyline.story",
+      "edited_objects": 3,
+      "normal_state_labels": 0,
+      "source_unchanged": true
+    },
+    {
+      "source": "{cmm125-2017}\\M3\\Sample Quiz Module 3.story",
+      "edited_objects": 6,
+      "normal_state_labels": 3,
+      "source_unchanged": true
+    },
+    {
+      "source": "{cmm125-2017}\\M4\\Module 4 Storyline.story",
+      "edited_objects": 4,
+      "normal_state_labels": 1,
+      "source_unchanged": true
+    },
+    {
+      "source": "{cmm125-2017}\\M4\\Sample Quiz Module 4.story",
+      "edited_objects": 6,
+      "normal_state_labels": 3,
+      "source_unchanged": true
+    },
+    {
+      "source": "{cmm125-2017}\\M5\\Module 5 Storyline.story",
+      "edited_objects": 3,
+      "normal_state_labels": 0,
+      "source_unchanged": true
+    },
+    {
+      "source": "{cmm125-2017}\\M5\\Sample Quiz Module 5.story",
+      "edited_objects": 8,
+      "normal_state_labels": 5,
+      "source_unchanged": true
+    },
+    {
+      "source": "{cmm125-2017}\\M6\\Module 6 Storyline.story",
+      "edited_objects": 3,
+      "normal_state_labels": 0,
+      "source_unchanged": true
+    },
+    {
+      "source": "{cmm125-2017}\\M6\\Sample Quiz Module 6.story",
+      "edited_objects": 7,
+      "normal_state_labels": 4,
+      "source_unchanged": true
+    },
+    {
+      "source": "{cmm125-2017}\\M7\\Module 7 Storyline.story",
+      "edited_objects": 3,
+      "normal_state_labels": 0,
+      "source_unchanged": true
+    },
+    {
+      "source": "{cmm125-2017}\\M7\\Sample Quiz Module 7.story",
+      "edited_objects": 6,
+      "normal_state_labels": 3,
+      "source_unchanged": true
+    },
+    {
+      "source": "{cmm125-2017}\\M8\\Module 8 Storyline.story",
+      "edited_objects": 3,
+      "normal_state_labels": 0,
+      "source_unchanged": true
+    },
+    {
+      "source": "{cmm125-2017}\\M8\\Sample Quiz Module 8.story",
+      "edited_objects": 6,
+      "normal_state_labels": 3,
+      "source_unchanged": true
+    },
+    {
+      "source": "{articulate-projects}\\Coronavirus Presentation - backup.story",
+      "edited_objects": 6,
+      "normal_state_labels": 3,
+      "source_unchanged": true
+    },
+    {
+      "source": "{articulate-projects}\\T\u0026D Skill Assessment - SL2 Backup.story",
+      "edited_objects": 6,
+      "normal_state_labels": 3,
+      "source_unchanged": true
+    },
+    {
+      "source": "{articulate-projects}\\T\u0026D Skill Assessment.story",
+      "edited_objects": 6,
+      "normal_state_labels": 3,
+      "source_unchanged": true
+    },
+    {
+      "source": "{articulate-projects}\\Understanding the 7th Edition of APA Style.story",
+      "edited_objects": 3,
+      "normal_state_labels": 0,
+      "source_unchanged": true
+    }
+  ],
+  "limitations": "Native Storyline acceptance, playback and scoring are not established. Only supported source structures are edited; custom distinct state labels remain distinct."
+}

@@ -1,0 +1,96 @@
+{
+  "timestamp_utc": "2026-11-23T04:55:53.653663+00:00",
+  "core_sha256": "F0DF5798A5A27F5CD765038CA5255B10A859A2C3DA5DCDECEC2F77437A13B5B2",
+  "authored_sha256": "DBCF4409BA7DE8B79E49BDA9D14D4C54814EC5EC8BE8858044F6935E4BA0166D",
+  "native_copy_sha256": "34644D858DF8FF20A1F0D32131B4698F213D644DB8AC175D139CFDF16ADE22CA",
+  "passed": true,
+  "native_version": "Articulate Storyline 360 x64 3.130.39111.0",
+  "observed_ui": [
+    "Generated three-layer course opened; top-to-bottom Summary, Updated details, Practice, Base slide matched reversed source-list order",
+    "Updated details displayed its text and hid base content; native Properties showed HideOthers=false, HideBase/HideEnd/Pause/PreventClicks=true",
+    "Layer timeline displayed 00:08.50",
+    "Saved separately, closed, reopened, and selected Updated details again",
+    "Reopened three-layer list retained Summary/Updated details/Practice/Base order; selected layer retained text, hidden base and00:08.50"
+  ],
+  "inventory_equal": true,
+  "inventory": [
+    {
+      "part": "story/slides/slide.xml",
+      "id": "95d96c59-95c7-46f5-9ece-9d4691015192",
+      "name": "Updated details",
+      "settings": {
+        "layoutG": "eba1aaff-dc15-4380-a6e2-073f7f994c2e",
+        "hideAllInheritable": "true",
+        "stop": "false",
+        "hideEnd": "true",
+        "pause": "true",
+        "modal": "true",
+        "seek": "auto",
+        "resetMode": "auto",
+        "presentAs": "Layer"
+      },
+      "timeline": {
+        "g": "589665c4-e241-4acf-8909-65c2cc23294d",
+        "verG": "f86b24da-4c5f-4309-99ff-2d08fe59655f",
+        "min": "8500",
+        "visible": "true",
+        "hideAll": "true"
+      },
+      "objects": [
+        {
+          "id": "001613bd-5a5e-4baf-a55d-f60aab9a64c4",
+          "text": "Content on the new Details layer",
+          "bounds": {
+            "l": "100",
+            "t": "180",
+            "r": "1100",
+            "b": "280"
+          },
+          "timing": {
+            "start": "0",
+            "dur": "8500",
+            "untilEnd": "true"
+          }
+        }
+      ],
+      "base_text": [
+        "Base slide content"
+      ]
+    }
+  ],
+  "source_layer_order": [
+    [
+      "4d6b821c-38bf-4bd3-8379-f82bf792a750",
+      "Practice"
+    ],
+    [
+      "95d96c59-95c7-46f5-9ece-9d4691015192",
+      "Updated details"
+    ],
+    [
+      "d65363aa-a822-4e6b-8cd3-b89c038c2088",
+      "Summary"
+    ]
+  ],
+  "native_layer_order": [
+    [
+      "4d6b821c-38bf-4bd3-8379-f82bf792a750",
+      "Practice"
+    ],
+    [
+      "95d96c59-95c7-46f5-9ece-9d4691015192",
+      "Updated details"
+    ],
+    [
+      "d65363aa-a822-4e6b-8cd3-b89c038c2088",
+      "Summary"
+    ]
+  ],
+  "observed_native_top_to_bottom": [
+    "Summary",
+    "Updated details",
+    "Practice",
+    "Base slide"
+  ],
+  "limits": "One generated three-layer reorder workflow. Native adds caches/defaults and rewrites rich font units. No exact font-size, general rendering, playback, triggers, assessment or publishing equivalence."
+}

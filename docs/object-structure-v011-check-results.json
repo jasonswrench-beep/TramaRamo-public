@@ -1,0 +1,351 @@
+﻿{
+  "timestamp_utc": "2026-11-22T19:09:54.360428+00:00",
+  "core_sha256": "30282BC9792E158DEE36EFF6F0785CCEC40366F1E37B435D81E2D21167F0C529",
+  "passed": 45,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "Duplicate regenerates object/timeline identities, flags and stacking without rewriting unknown source",
+      "passed": true
+    },
+    {
+      "name": "Duplicate edit and delete preserve separate reversible source ownership",
+      "passed": true
+    },
+    {
+      "name": "Batch deletion removes only exact declarations and one Undo restores them",
+      "passed": true
+    },
+    {
+      "name": "External XML and encoded references block deletion without losing drafts or Redo",
+      "passed": true
+    },
+    {
+      "name": "Batch duplication remaps owned cross-references and inherited namespace aliases lexically",
+      "passed": true
+    },
+    {
+      "name": "Unsupported state, behavior, group and embedded ownership reject the whole selection",
+      "passed": true
+    },
+    {
+      "name": "Offset and stacking validation reject before any duplicate can be inserted",
+      "passed": true
+    },
+    {
+      "name": "Zero GUID sentinels and zero-offset source flags remain sentinels",
+      "passed": true
+    },
+    {
+      "name": "Layers duplicate and delete only their owned declarations",
+      "passed": true
+    },
+    {
+      "name": "UTF-16 BOM and unknown payload stay preserved through source-backed object actions",
+      "passed": true
+    },
+    {
+      "name": "Resource aliases and encoded self-identities cannot be guessed during duplication",
+      "passed": true
+    },
+    {
+      "name": "Source locks and empty geometry flags preserve their explicit editing contract",
+      "passed": true
+    },
+    {
+      "name": "Equal stored stacking values keep source order when the selection is reversed",
+      "passed": true
+    },
+    {
+      "name": "Object structure corpus: call-center-source.story",
+      "passed": true
+    },
+    {
+      "name": "Object structure corpus: e-learning-battleship-game.story",
+      "passed": true
+    },
+    {
+      "name": "Object structure corpus: GetTheBananas-JeanetteBrooks.story",
+      "passed": true
+    },
+    {
+      "name": "Object structure corpus: multiplechoice - SL2 Backup.story",
+      "passed": true
+    },
+    {
+      "name": "Object structure corpus: multiplechoice.story",
+      "passed": true
+    },
+    {
+      "name": "Object structure corpus: multiple_dots.story",
+      "passed": true
+    },
+    {
+      "name": "Object structure corpus: PirateWars-Saglam.story",
+      "passed": true
+    },
+    {
+      "name": "Object structure corpus: RandomDiceGameDownload-DianaMyers.story",
+      "passed": true
+    },
+    {
+      "name": "Object structure corpus: scoreboard-results-template.story",
+      "passed": true
+    },
+    {
+      "name": "Object structure corpus: shootout - SL2 Backup.story",
+      "passed": true
+    },
+    {
+      "name": "Object structure corpus: shootout.story",
+      "passed": true
+    },
+    {
+      "name": "Object structure corpus: SL360-JEOPARDY.story",
+      "passed": true
+    },
+    {
+      "name": "Object structure corpus: Module 1 - CA.story",
+      "passed": true
+    },
+    {
+      "name": "Object structure corpus: Sample Quiz Module 1.story",
+      "passed": true
+    },
+    {
+      "name": "Object structure corpus: Module 2 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Object structure corpus: Sample Quiz Module 2.story",
+      "passed": true
+    },
+    {
+      "name": "Object structure corpus: Module 3 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Object structure corpus: Sample Quiz Module 3.story",
+      "passed": true
+    },
+    {
+      "name": "Object structure corpus: Module 4 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Object structure corpus: Sample Quiz Module 4.story",
+      "passed": true
+    },
+    {
+      "name": "Object structure corpus: Module 5 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Object structure corpus: Sample Quiz Module 5.story",
+      "passed": true
+    },
+    {
+      "name": "Object structure corpus: Module 6 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Object structure corpus: Sample Quiz Module 6.story",
+      "passed": true
+    },
+    {
+      "name": "Object structure corpus: Module 7 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Object structure corpus: Sample Quiz Module 7.story",
+      "passed": true
+    },
+    {
+      "name": "Object structure corpus: Module 8 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Object structure corpus: Sample Quiz Module 8.story",
+      "passed": true
+    },
+    {
+      "name": "Object structure corpus: Coronavirus Presentation - backup.story",
+      "passed": true
+    },
+    {
+      "name": "Object structure corpus: T\u0026D Skill Assessment - SL2 Backup.story",
+      "passed": true
+    },
+    {
+      "name": "Object structure corpus: T\u0026D Skill Assessment.story",
+      "passed": true
+    },
+    {
+      "name": "Object structure corpus: Understanding the 7th Edition of APA Style.story",
+      "passed": true
+    }
+  ],
+  "corpus": [
+    {
+      "file": "call-center-source.story",
+      "supported": 161,
+      "sampled": 2
+    },
+    {
+      "file": "e-learning-battleship-game.story",
+      "supported": 26,
+      "sampled": 2
+    },
+    {
+      "file": "GetTheBananas-JeanetteBrooks.story",
+      "supported": 105,
+      "sampled": 2
+    },
+    {
+      "file": "multiplechoice - SL2 Backup.story",
+      "supported": 58,
+      "sampled": 2
+    },
+    {
+      "file": "multiplechoice.story",
+      "supported": 58,
+      "sampled": 2
+    },
+    {
+      "file": "multiple_dots.story",
+      "supported": 72,
+      "sampled": 2
+    },
+    {
+      "file": "PirateWars-Saglam.story",
+      "supported": 43,
+      "sampled": 2
+    },
+    {
+      "file": "RandomDiceGameDownload-DianaMyers.story",
+      "supported": 7,
+      "sampled": 2
+    },
+    {
+      "file": "scoreboard-results-template.story",
+      "supported": 1,
+      "sampled": 1
+    },
+    {
+      "file": "shootout - SL2 Backup.story",
+      "supported": 85,
+      "sampled": 2
+    },
+    {
+      "file": "shootout.story",
+      "supported": 85,
+      "sampled": 2
+    },
+    {
+      "file": "SL360-JEOPARDY.story",
+      "supported": 28,
+      "sampled": 2
+    },
+    {
+      "file": "Module 1 - CA.story",
+      "supported": 21,
+      "sampled": 2
+    },
+    {
+      "file": "Sample Quiz Module 1.story",
+      "supported": 289,
+      "sampled": 2
+    },
+    {
+      "file": "Module 2 Storyline.story",
+      "supported": 15,
+      "sampled": 2
+    },
+    {
+      "file": "Sample Quiz Module 2.story",
+      "supported": 28,
+      "sampled": 2
+    },
+    {
+      "file": "Module 3 Storyline.story",
+      "supported": 14,
+      "sampled": 2
+    },
+    {
+      "file": "Sample Quiz Module 3.story",
+      "supported": 85,
+      "sampled": 2
+    },
+    {
+      "file": "Module 4 Storyline.story",
+      "supported": 15,
+      "sampled": 2
+    },
+    {
+      "file": "Sample Quiz Module 4.story",
+      "supported": 4,
+      "sampled": 2
+    },
+    {
+      "file": "Module 5 Storyline.story",
+      "supported": 9,
+      "sampled": 2
+    },
+    {
+      "file": "Sample Quiz Module 5.story",
+      "supported": 22,
+      "sampled": 2
+    },
+    {
+      "file": "Module 6 Storyline.story",
+      "supported": 19,
+      "sampled": 2
+    },
+    {
+      "file": "Sample Quiz Module 6.story",
+      "supported": 22,
+      "sampled": 2
+    },
+    {
+      "file": "Module 7 Storyline.story",
+      "supported": 13,
+      "sampled": 2
+    },
+    {
+      "file": "Sample Quiz Module 7.story",
+      "supported": 58,
+      "sampled": 2
+    },
+    {
+      "file": "Module 8 Storyline.story",
+      "supported": 17,
+      "sampled": 2
+    },
+    {
+      "file": "Sample Quiz Module 8.story",
+      "supported": 31,
+      "sampled": 2
+    },
+    {
+      "file": "Coronavirus Presentation - backup.story",
+      "supported": 193,
+      "sampled": 2
+    },
+    {
+      "file": "T\u0026D Skill Assessment - SL2 Backup.story",
+      "supported": 8,
+      "sampled": 2
+    },
+    {
+      "file": "T\u0026D Skill Assessment.story",
+      "supported": 8,
+      "sampled": 2
+    },
+    {
+      "file": "Understanding the 7th Edition of APA Style.story",
+      "supported": 96,
+      "sampled": 2
+    }
+  ],
+  "limitations": "Independent mapped source text/shape/picture declarations only. Stateful, grouped, inherited, linked, animated and unmapped embedded ownership stay read-only. XML references are checked before deletion; opaque non-XML embedded reference semantics/native acceptance are not certified. Clipboard is covered separately by object-clipboard; new object factories and grouping remain unfinished."
+}

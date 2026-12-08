@@ -1,0 +1,11 @@
+# Independent layer creation contract
+
+StoryProject.CreateLayer accepts a current owned slide and an explicitly selected registered empty feedback layout. Layout/master relationships and namespaces are proven using the same registered-layout resolver as blank slide creation, with separate Content and Blank/Feedback roles. Missing/ambiguous ownership rejects before source or history changes.
+
+The layer receives independent g/verG and timeline g/verG, a fresh numeric ID, a unique validated name, an independent bounded duration and the native-observed metadata structure. It starts empty, without copied object dependencies or thumbnail caches. HideBaseObjects synchronizes sldLayer.hideAllInheritable and tmProps.hideAll. HideOtherLayers, HideWhenFinished, pause and modal settings use native mapped attributes. Existing unknown layer/slide data remains lexical source, never normalized wholesale. One transaction owns insertion, Undo/Redo and model refresh; outer rollback preserves Redo.
+
+The real New Layer dialog exposes layout/master choice, name, seconds and supported flags. Cancel/options validation do not apply object drafts. Draft cancellation, foreign/stale target identities, busy/pointer/story-view modes and duplicate names cannot partially insert a layer. A successful insert selects it; new text/shape creation targets that layer. Timeline duration uses its source minimum rather than a fixed five seconds. Existing controls do not claim independent interactive playback.
+
+41 Core cases include nine focused scenarios and all32 original projects; eight WPF cases cover actual routed actions, drafts, validation, save/Undo and minimum editor layout. Native360 accepted one generated Details layer with text, hidden base content and8500ms timing through separate native save/close/reopen; verify-native-layer.py independently compares its decoded inventory. Exact hashes and source-observation limits are recorded separately.
+
+This increment does not implement layer rename/order/duplicate/delete, property editing after creation, arbitrary feedback/results layers, triggers, state authoring or native font conversion. Those operations need their own source/reference contracts. Registered empty feedback layouts are required; arbitrary content layouts are not silently used for layers.

@@ -1,0 +1,319 @@
+﻿{
+  "timestamp_utc": "2026-11-23T12:34:06.5323555+00:00",
+  "core_sha256": "05AADFABAF18FEF5BB2F9A12FB2BD77D2E144224D077E401BD595E6CBAAE9978",
+  "passed": 45,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "Image paste adds a target relationship without duplicating media and undoes the complete action",
+      "passed": true
+    },
+    {
+      "name": "Existing target relationships and unknown metadata are preserved without duplicate links",
+      "passed": true
+    },
+    {
+      "name": "Target relationship IDs, namespaces, encoding and source lexical bytes survive new links",
+      "passed": true
+    },
+    {
+      "name": "A target layer uses its owning slide relationships and preserves base objects",
+      "passed": true
+    },
+    {
+      "name": "Checksum-backed resources are independently verified during copy and transfer",
+      "passed": true
+    },
+    {
+      "name": "Changed media or declarations invalidate snapshots without losing applied edits and Redo",
+      "passed": true
+    },
+    {
+      "name": "Unmapped literal IDs, missing assets and tampered image bindings cannot transfer",
+      "passed": true
+    },
+    {
+      "name": "Failure after relationship planning restores the target catalog and the Redo branch",
+      "passed": true
+    },
+    {
+      "name": "Image Cut/Paste keeps separate atomic actions and retains shared source media",
+      "passed": true
+    },
+    {
+      "name": "UTF16 relationship parts retain their encoding and untouched records",
+      "passed": true
+    },
+    {
+      "name": "New relationship targets encode URI-reserved media filenames",
+      "passed": true
+    },
+    {
+      "name": "Malformed serialized resource bindings reject during clipboard decoding",
+      "passed": true
+    },
+    {
+      "name": "Unknown target relationship namespaces reject atomically",
+      "passed": true
+    },
+    {
+      "name": "Image transfer corpus: call-center-source.story",
+      "passed": true
+    },
+    {
+      "name": "Image transfer corpus: e-learning-battleship-game.story",
+      "passed": true
+    },
+    {
+      "name": "Image transfer corpus: GetTheBananas-JeanetteBrooks.story",
+      "passed": true
+    },
+    {
+      "name": "Image transfer corpus: multiplechoice - SL2 Backup.story",
+      "passed": true
+    },
+    {
+      "name": "Image transfer corpus: multiplechoice.story",
+      "passed": true
+    },
+    {
+      "name": "Image transfer corpus: multiple_dots.story",
+      "passed": true
+    },
+    {
+      "name": "Image transfer corpus: PirateWars-Saglam.story",
+      "passed": true
+    },
+    {
+      "name": "Image transfer corpus: RandomDiceGameDownload-DianaMyers.story",
+      "passed": true
+    },
+    {
+      "name": "Image transfer corpus: scoreboard-results-template.story",
+      "passed": true
+    },
+    {
+      "name": "Image transfer corpus: shootout - SL2 Backup.story",
+      "passed": true
+    },
+    {
+      "name": "Image transfer corpus: shootout.story",
+      "passed": true
+    },
+    {
+      "name": "Image transfer corpus: SL360-JEOPARDY.story",
+      "passed": true
+    },
+    {
+      "name": "Image transfer corpus: Module 1 - CA.story",
+      "passed": true
+    },
+    {
+      "name": "Image transfer corpus: Sample Quiz Module 1.story",
+      "passed": true
+    },
+    {
+      "name": "Image transfer corpus: Module 2 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Image transfer corpus: Sample Quiz Module 2.story",
+      "passed": true
+    },
+    {
+      "name": "Image transfer corpus: Module 3 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Image transfer corpus: Sample Quiz Module 3.story",
+      "passed": true
+    },
+    {
+      "name": "Image transfer corpus: Module 4 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Image transfer corpus: Sample Quiz Module 4.story",
+      "passed": true
+    },
+    {
+      "name": "Image transfer corpus: Module 5 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Image transfer corpus: Sample Quiz Module 5.story",
+      "passed": true
+    },
+    {
+      "name": "Image transfer corpus: Module 6 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Image transfer corpus: Sample Quiz Module 6.story",
+      "passed": true
+    },
+    {
+      "name": "Image transfer corpus: Module 7 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Image transfer corpus: Sample Quiz Module 7.story",
+      "passed": true
+    },
+    {
+      "name": "Image transfer corpus: Module 8 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Image transfer corpus: Sample Quiz Module 8.story",
+      "passed": true
+    },
+    {
+      "name": "Image transfer corpus: Coronavirus Presentation - backup.story",
+      "passed": true
+    },
+    {
+      "name": "Image transfer corpus: T\u0026D Skill Assessment - SL2 Backup.story",
+      "passed": true
+    },
+    {
+      "name": "Image transfer corpus: T\u0026D Skill Assessment.story",
+      "passed": true
+    },
+    {
+      "name": "Image transfer corpus: Understanding the 7th Edition of APA Style.story",
+      "passed": true
+    }
+  ],
+  "corpus": [
+    {
+      "file": "call-center-source.story",
+      "transferred": true
+    },
+    {
+      "file": "e-learning-battleship-game.story",
+      "transferred": false
+    },
+    {
+      "file": "GetTheBananas-JeanetteBrooks.story",
+      "transferred": true
+    },
+    {
+      "file": "multiplechoice - SL2 Backup.story",
+      "transferred": true
+    },
+    {
+      "file": "multiplechoice.story",
+      "transferred": true
+    },
+    {
+      "file": "multiple_dots.story",
+      "transferred": true
+    },
+    {
+      "file": "PirateWars-Saglam.story",
+      "transferred": true
+    },
+    {
+      "file": "RandomDiceGameDownload-DianaMyers.story",
+      "transferred": true
+    },
+    {
+      "file": "scoreboard-results-template.story",
+      "transferred": false
+    },
+    {
+      "file": "shootout - SL2 Backup.story",
+      "transferred": true
+    },
+    {
+      "file": "shootout.story",
+      "transferred": true
+    },
+    {
+      "file": "SL360-JEOPARDY.story",
+      "transferred": false
+    },
+    {
+      "file": "Module 1 - CA.story",
+      "transferred": true
+    },
+    {
+      "file": "Sample Quiz Module 1.story",
+      "transferred": true
+    },
+    {
+      "file": "Module 2 Storyline.story",
+      "transferred": true
+    },
+    {
+      "file": "Sample Quiz Module 2.story",
+      "transferred": false
+    },
+    {
+      "file": "Module 3 Storyline.story",
+      "transferred": true
+    },
+    {
+      "file": "Sample Quiz Module 3.story",
+      "transferred": true
+    },
+    {
+      "file": "Module 4 Storyline.story",
+      "transferred": true
+    },
+    {
+      "file": "Sample Quiz Module 4.story",
+      "transferred": false
+    },
+    {
+      "file": "Module 5 Storyline.story",
+      "transferred": true
+    },
+    {
+      "file": "Sample Quiz Module 5.story",
+      "transferred": true
+    },
+    {
+      "file": "Module 6 Storyline.story",
+      "transferred": true
+    },
+    {
+      "file": "Sample Quiz Module 6.story",
+      "transferred": true
+    },
+    {
+      "file": "Module 7 Storyline.story",
+      "transferred": true
+    },
+    {
+      "file": "Sample Quiz Module 7.story",
+      "transferred": true
+    },
+    {
+      "file": "Module 8 Storyline.story",
+      "transferred": true
+    },
+    {
+      "file": "Sample Quiz Module 8.story",
+      "transferred": true
+    },
+    {
+      "file": "Coronavirus Presentation - backup.story",
+      "transferred": true
+    },
+    {
+      "file": "T\u0026D Skill Assessment - SL2 Backup.story",
+      "transferred": true
+    },
+    {
+      "file": "T\u0026D Skill Assessment.story",
+      "transferred": true
+    },
+    {
+      "file": "Understanding the 7th Edition of APA Style.story",
+      "transferred": true
+    }
+  ],
+  "limitations": "Same-session registered image assets with proven source media relationships. Literal/unknown resource references, cross-project transfer and native acceptance remain separate."
+}

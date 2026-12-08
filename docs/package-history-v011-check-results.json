@@ -1,0 +1,202 @@
+﻿{
+  "timestamp_utc": "2026-11-22T19:08:37.82813+00:00",
+  "core_sha256": "30282BC9792E158DEE36EFF6F0785CCEC40366F1E37B435D81E2D21167F0C529",
+  "passed": 48,
+  "failed": 0,
+  "windows_sharing_executed": true,
+  "cases": [
+    {
+      "name": "Added slide and applied text each have independent exact Undo/Redo",
+      "passed": true
+    },
+    {
+      "name": "Structural rebase retains preceding lexical drafts and resolves stale shifted objects",
+      "passed": true
+    },
+    {
+      "name": "Referenced removal rejects atomically and preserves an existing Redo branch",
+      "passed": true
+    },
+    {
+      "name": "New media uses immutable versions in reads, replacement, Undo and saved copies",
+      "passed": true
+    },
+    {
+      "name": "Original media removal and exact restoration retain source ownership",
+      "passed": true
+    },
+    {
+      "name": "Root and last readable slide cannot be removed and failures keep applied text",
+      "passed": true
+    },
+    {
+      "name": "Content types are required for additions and override removal is coordinated",
+      "passed": true
+    },
+    {
+      "name": "Malformed XML and duplicate object IDs reject without destroying history",
+      "passed": true
+    },
+    {
+      "name": "Mixed lexical and structural actions combine into one transaction and roll back on failure",
+      "passed": true
+    },
+    {
+      "name": "Exact full-part no-ops preserve Redo and replacement with original bytes clears edits",
+      "passed": true
+    },
+    {
+      "name": "Foreign slides and removed objects cannot target current source by matching identity strings",
+      "passed": true
+    },
+    {
+      "name": "UTF-16 BOM and unknown XML stay exact through structural rebase and lexical edits",
+      "passed": true
+    },
+    {
+      "name": "Relationship mode, traversal, duplicate IDs and scene references reject coherently",
+      "passed": true
+    },
+    {
+      "name": "Root dimensions, variables, layout rendering and summary caches refresh across history",
+      "passed": true
+    },
+    {
+      "name": "Image checksum resolution sees added and replaced media without stale hashes",
+      "passed": true
+    },
+    {
+      "name": "Real Windows structural save failure retains dirty state and retryable Undo",
+      "passed": true
+    },
+    {
+      "name": "Structural snapshot corpus: call-center-source.story",
+      "passed": true
+    },
+    {
+      "name": "Structural snapshot corpus: e-learning-battleship-game.story",
+      "passed": true
+    },
+    {
+      "name": "Structural snapshot corpus: GetTheBananas-JeanetteBrooks.story",
+      "passed": true
+    },
+    {
+      "name": "Structural snapshot corpus: multiplechoice - SL2 Backup.story",
+      "passed": true
+    },
+    {
+      "name": "Structural snapshot corpus: multiplechoice.story",
+      "passed": true
+    },
+    {
+      "name": "Structural snapshot corpus: multiple_dots.story",
+      "passed": true
+    },
+    {
+      "name": "Structural snapshot corpus: PirateWars-Saglam.story",
+      "passed": true
+    },
+    {
+      "name": "Structural snapshot corpus: RandomDiceGameDownload-DianaMyers.story",
+      "passed": true
+    },
+    {
+      "name": "Structural snapshot corpus: scoreboard-results-template.story",
+      "passed": true
+    },
+    {
+      "name": "Structural snapshot corpus: shootout - SL2 Backup.story",
+      "passed": true
+    },
+    {
+      "name": "Structural snapshot corpus: shootout.story",
+      "passed": true
+    },
+    {
+      "name": "Structural snapshot corpus: SL360-JEOPARDY.story",
+      "passed": true
+    },
+    {
+      "name": "Structural snapshot corpus: Module 1 - CA.story",
+      "passed": true
+    },
+    {
+      "name": "Structural snapshot corpus: Sample Quiz Module 1.story",
+      "passed": true
+    },
+    {
+      "name": "Structural snapshot corpus: Module 2 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Structural snapshot corpus: Sample Quiz Module 2.story",
+      "passed": true
+    },
+    {
+      "name": "Structural snapshot corpus: Module 3 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Structural snapshot corpus: Sample Quiz Module 3.story",
+      "passed": true
+    },
+    {
+      "name": "Structural snapshot corpus: Module 4 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Structural snapshot corpus: Sample Quiz Module 4.story",
+      "passed": true
+    },
+    {
+      "name": "Structural snapshot corpus: Module 5 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Structural snapshot corpus: Sample Quiz Module 5.story",
+      "passed": true
+    },
+    {
+      "name": "Structural snapshot corpus: Module 6 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Structural snapshot corpus: Sample Quiz Module 6.story",
+      "passed": true
+    },
+    {
+      "name": "Structural snapshot corpus: Module 7 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Structural snapshot corpus: Sample Quiz Module 7.story",
+      "passed": true
+    },
+    {
+      "name": "Structural snapshot corpus: Module 8 Storyline.story",
+      "passed": true
+    },
+    {
+      "name": "Structural snapshot corpus: Sample Quiz Module 8.story",
+      "passed": true
+    },
+    {
+      "name": "Structural snapshot corpus: Coronavirus Presentation - backup.story",
+      "passed": true
+    },
+    {
+      "name": "Structural snapshot corpus: T\u0026D Skill Assessment - SL2 Backup.story",
+      "passed": true
+    },
+    {
+      "name": "Structural snapshot corpus: T\u0026D Skill Assessment.story",
+      "passed": true
+    },
+    {
+      "name": "Structural snapshot corpus: Understanding the 7th Edition of APA Style.story",
+      "passed": true
+    }
+  ],
+  "limitations": "Explicit structural package transactions, known scene/relationship/content-type graph checks and model/history preservation. Caller owns native source identifiers/metadata and unknown embedded references. No native Storyline acceptance, creation UI or runtime equivalence claimed."
+}

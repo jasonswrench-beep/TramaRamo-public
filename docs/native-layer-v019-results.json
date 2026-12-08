@@ -1,0 +1,62 @@
+{
+  "timestamp_utc": "2026-11-23T04:32:53.305522+00:00",
+  "core_sha256": "BCD009E87E45CC3DC943E844A748C4875651BB1304344B4A56CAF1B4E3959121",
+  "authored_sha256": "D5DF40B08C12B4C8D01420E0A5CB4FBCAAA4A52B6865EEAB2F1E99BDE28478D7",
+  "native_copy_sha256": "E344E92F0988DBC19E4149D48C2C63CA636B5ECEDD59469A710B37A3B9734D17",
+  "passed": true,
+  "native_version": "Articulate Storyline 360 x64 3.130.39111.0",
+  "observed_ui": [
+    "Generated course opened",
+    "Details layer displayed its text and hid base content",
+    "Layer timeline displayed 00:08.50",
+    "Saved separately, closed, reopened, and selected Details again",
+    "Reopened layer displayed text, hid base content and retained 00:08.50"
+  ],
+  "inventory_equal": true,
+  "inventory": [
+    {
+      "part": "story/slides/slide.xml",
+      "id": "da16580c-19e4-4be3-a438-86f9c7b5fe5f",
+      "name": "Details",
+      "settings": {
+        "layoutG": "eba1aaff-dc15-4380-a6e2-073f7f994c2e",
+        "hideAllInheritable": "true",
+        "stop": "true",
+        "hideEnd": "false",
+        "pause": "false",
+        "modal": "false",
+        "seek": "auto",
+        "resetMode": "auto",
+        "presentAs": "Layer"
+      },
+      "timeline": {
+        "g": "6acaa254-ce47-4c21-8fc4-59f031820775",
+        "verG": "363b38c1-81dc-41c6-8972-36b9892c890e",
+        "min": "8500",
+        "visible": "true",
+        "hideAll": "true"
+      },
+      "objects": [
+        {
+          "id": "2c8f7b77-969a-4ad0-bf50-74eb95f4e5ca",
+          "text": "Content on the new Details layer",
+          "bounds": {
+            "l": "100",
+            "t": "180",
+            "r": "1100",
+            "b": "280"
+          },
+          "timing": {
+            "start": "0",
+            "dur": "8500",
+            "untilEnd": "true"
+          }
+        }
+      ],
+      "base_text": [
+        "Base slide content"
+      ]
+    }
+  ],
+  "limits": "One generated layer authoring workflow. Native adds caches/defaults and rewrites rich font units. No exact font-size, general rendering, playback, triggers, assessment or publishing equivalence."
+}

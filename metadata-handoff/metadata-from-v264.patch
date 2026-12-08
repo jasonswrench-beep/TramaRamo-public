@@ -1,0 +1,861 @@
+--- a/SOURCE_CHECKPOINT.json
++++ b/SOURCE_CHECKPOINT.json
+@@ -2,8 +2,10 @@
+   "product": "StoryCanvas",
+   "version": "0.24.0",
+   "checkpoint_kind": "isolated-source-untested",
+-  "completed_increment": "First plain notes can now be authored on the blank template's existing self-closing note element through lexical expansion and the existing explicit editor dialog. Core and WPF cases cover exact expansion, no-op/clear/Undo/Redo and save/reopen; current changes remain uncompiled.",
+-  "next_incomplete_work": "Compile this repaired source serially on a Windows scratch copy with shared compilation disabled; first rerun PackageHistory, both InitialState suites, Groups, Layer UI and NewProject UI, then all 34 suites with exact hashes/logs. Rebaseline the previous 38 failures before adding features; do not derive a passing aggregate or reuse old reports.",
++  "completed_increment": "Stored title and paired author/creator edit in one bounded lexical package-history transaction; independent accessible HTML export title defaults to stored metadata. Shared/aliased ownership, UTF-16/prefixes, raw/control/output byte limits, stale-dialog safety, capability invalidation and original export API compatibility are covered by thirteen new Core/six WPF source cases plus output-title verification. Current C# remains uncompiled.",
++  "source_parent_library_version": 264,
++  "source_parent_archive_sha256": "BCDB7F154682972857066872B45584DD5E4647AD21B103771DBDE5445053005B",
++  "next_incomplete_work": "Reconcile metadata-from-v264.patch after any newer Claude Windows fixes using exact before/after file hashes; do not overwrite that branch. On a fresh Windows scratch tree, compile serially without shared compilation, run ProjectCreationChecks and NewProject UI, rebaseline the prior 38 failures, then all 34 suites with exact logs/hashes and native separate-save/reopen. If Windows is unavailable, continue an isolated next closed authoring workflow; preserve the tested app/reports and keep source marked unvalidated.",
+   "tested_baseline": {
+     "version": "0.24.0",
+     "library_version": 8,
+--- a/docs/DEVELOPMENT_STATUS.md
++++ b/docs/DEVELOPMENT_STATUS.md
+@@ -3,6 +3,16 @@
+ BUILD_STATE: idle
+ ACTIVE_BUILD_UNTIL_UTC: none
+ 
++Owner `offline-project-metadata-20261125T1444Z` released at `2026-11-25T15:16:38Z` after three source increments, two guarded active checkpoints and final preservation/patch audits. Current metadata/export source remains `[~]`; Windows and native validation are queued. First Windows step: reconcile `metadata-handoff/metadata-from-v264.patch` after newer Claude fixes using before/after hashes, then focused ProjectCreation/NewProject UI and the prior 38-failure rebaseline/full 34 suites on a fresh tree. If Windows remains unavailable, inspect `StoryPortableImageResources.cs`, `StoryPortablePictures.cs` and `StoryPortablePng.cs` plus retained JPEG resource evidence to define the next non-PNG clipboard contract; preserve the current PNG path and do not infer unsupported image ownership. Stop reason: current execution-turn context/handoff budget approaching; no user input is required.
++
++Source increment `[~]`: closed stored title and paired author editing is implemented as one lexical package transaction with exact Undo, canonical root relationship/effective content-type ownership and plain-field guards. Accessible **Course metadata…** route, eight Core and three initial WPF cases are authored. Windows/native execution remains queued; no tested report or binary was changed. See `project-metadata-edit-contract.md`. Work continues under the current lease after this save.
++
++Checkpoint 265 saved that increment with SHA-256 `0C0677A255560E0228A95558A5955590A7ED6F2D8072641B39958DD9BCDDB75F`. Immediate continuation closes shared/aliased metadata target ownership, adds UTF-16 LE/BE and alternate-prefix preservation cases, and exposes an independent accessible HTML export-title field defaulting to mapped stored metadata (filename fallback). Ten Core/six WPF cases are now authored, with the existing output workflow checking explicit static/player titles. These are source-only and uncompiled; current Windows reconciliation remains separate.
++
++Checkpoint 266 saved the export-title/ownership continuation at SHA-256 `C70ACC093FCA2F9AF6B3DFFA8BA04C1478F4EBA15D757B6D0164DFD56668452D`. The following resource review adds 1,024-character raw field bounds, 256 KiB existing/output metadata limits, bounded control XML, snapshot-invalidated capability caching and exact output-growth rejection before either part changes. The legacy two-argument export-plan API and method-group conversion remain intact. Thirteen new Core/six WPF cases are now authored (24/47 total); current C# remains uncompiled and Windows outputs untouched.
++
++Active owner `offline-project-metadata-20261125T1444Z` verified checkpoint 264 SHA-256 `BCDB7F154682972857066872B45584DD5E4647AD21B103771DBDE5445053005B` and the released prior lease, then restored an isolated copy for stored project title/paired author editing. No Windows build outputs or original courses are changed.
++
+ Owner `offline-empty-notes-authoring-20261125T1346Z` released at `2026-11-25T13:51:15Z` after saving checkpoint 263 (SHA-256 `D3D98408C4A0CA11C7A3E57E5A3C44540A0B027B67C2EC539371C68E72B1EA5C`) and immediately continuing with named Apply/polite validation automation plus qualified-prefix/foreign-note cases. No new Windows result is claimed. The first next action is to reconcile this delta after checkpoint-262 Windows repair results, compile serially, and run PackageHistory/NewProject UI before any native comparison. Preserve newer Windows fixes in overlapping files.
+ 
+ Active owner `offline-empty-notes-authoring-20261125T1346Z` verified checkpoint 262 SHA-256 `B08619532095143A3B07C64E4C374A23498F6EBD975D34049864228D8D478324` and its released prior lease, then restored a separate source copy. Work enables the current blank-slide template's one self-closing plain note through lexical expansion. This copy is isolated from the Windows repair validation and its outputs.
+--- a/docs/build-lease.json
++++ b/docs/build-lease.json
+@@ -1,9 +1,9 @@
+ {
+-  "owner": "offline-empty-notes-authoring-20261125T1346Z",
++  "owner": "offline-project-metadata-20261125T1444Z",
+   "state": "released",
+-  "started_utc": "2026-11-25T13:46:37Z",
+-  "until_utc": "2026-11-25T14:36:37Z",
+-  "released_utc": "2026-11-25T13:51:15Z",
+-  "scope": "Separate source-only continuation of exact checkpoint 262: enable mapped self-closing plain notes through the existing lexical expansion and editor route. Do not overlap Windows build outputs or modify reports, originals or the source copy undergoing Windows validation.",
+-  "result": "Released after guarded checkpoint 263 preserved empty-notes authoring, then work immediately continued with accessible dialog validation and qualified-prefix/foreign-namespace coverage. Source delta remains isolated from checkpoint-262 Windows repair testing. Final preservation/patch save follows."
++  "started_utc": "2026-11-25T14:44:09Z",
++  "until_utc": "2026-11-25T15:44:09Z",
++  "released_utc": "2026-11-25T15:16:38Z",
++  "scope": "Separate source-only continuation of exact checkpoint 264: mapped stored course title and paired author editing, package-history preservation and an accessible editor route. Do not overlap Windows build outputs or modify reports, originals or the source copy undergoing Windows validation.",
++  "result": "Completed isolated metadata authoring, detached export-title workflow and bounded payload/API review; guarded versions 265 and 266 saved, final released-lease checkpoint follows. Thirteen new Core/six WPF cases remain queued; last tested app/reports and originals preserved."
+ }
+--- a/docs/build-run-log.md
++++ b/docs/build-run-log.md
+@@ -1,4 +1,21 @@
+ # StoryCanvas build run log
++
++## 2026-11-25 stored course metadata continuation
++
++- Start: 9:44:09 AM EST (`2026-11-25T14:44:09Z`); end: 10:16:38 AM EST (`2026-11-25T15:16:38Z`); elapsed 0:32:29 through lease release, final durable-save verification follows.
++- Lease: `offline-project-metadata-20261125T1444Z`, bounded through `2026-11-25T15:44:09Z`; prior lease released, no local compiler/build process observed, exact saved checkpoint 264 restored to a separate source directory.
++- Advanced `[~]`: stored course title and paired native author/core creator editing, closed package relationship/content-type ownership, atomic lexical Undo, accessible dialog/command route and eight Core/three initial WPF cases.
++- Verified parent: checkpoint 264 archive SHA-256 `BCDB7F154682972857066872B45584DD5E4647AD21B103771DBDE5445053005B`; existing Windows reports/captures and template remain unchanged. Patch and before/after hash handoff are generated for reconciliation with the ongoing Windows branch.
++- Checks: strict UTF-8/JSON/XML, patch reconstruction, template/ZIP and unchanged-evidence audits run before save; C#/.NET/WPF/native checks deferred because this runtime has no Windows/.NET compiler. No new Windows pass counts are credited.
++- Next: immediately continue with stale-dialog/capability-route coverage and any uncovered metadata ownership edge; retain Windows rebaseline as the first gate when access returns. Saving this increment does not end the run.
++- Saved while active: guarded checkpoint 265, SHA-256 `0C0677A255560E0228A95558A5955590A7ED6F2D8072641B39958DD9BCDDB75F`; all 800 source files reconstructed exactly from the checkpoint-264 delta in an owned temporary extraction, then cleaned. Changed C# lexical delimiter smoke and unique case-name checks passed; this is not compilation.
++- Immediate next increment: shared/aliased metadata target/content-type rejection, UTF-16 LE/BE/prefix source coverage, stale accepted dialog and disabled-capability/fallback tests; separately editable accessible HTML export title, stored-title default/filename fallback, invalid-title pre-picker validation, detached Core title-plan case and explicit static/player output-title verification. Ten Core/six WPF additions are authored and queued; original tested evidence remains unchanged.
++- Saved while active: guarded checkpoint 266, SHA-256 `C70ACC093FCA2F9AF6B3DFFA8BA04C1478F4EBA15D757B6D0164DFD56668452D`, after strict encoding/XML/JSON, lexical smoke, exact patch reconstruction and unchanged-evidence audits. Immediately continued with raw-input/control-part/output-byte limits, atomic rejection at the exact metadata bound, model-version capability caching, retained two-argument export method-group compatibility and successful-run temporary course cleanup. Thirteen Core/six WPF additions are now queued; final audit/save follows.
++- Final checks: exact ZIP integrity and source/delta reconstruction, strict UTF-8/JSON/project-XAML XML, unique 24/47 authored suite names and changed-C# lexical smoke. All 165 retained parent evidence/capture/template entries and the corrected layer-test SHA-256 remain byte-identical. These are source audits, not compiled product test passes.
++- Deferred: new C# compilation, 13 Core/6 WPF additions, actual editor/keyboard/focus/AT, Save Copy/native Storyline separate-save/reopen and final binary-hash report binding. Windows folders were never written.
++- Stop: execution-turn context/handoff budget approaching after metadata editing, independent export-title authoring and bounded payload/API review. Finishing a feature/checkpoint was not the stop condition; work continued after both active saves. No cost-bearing or irreversible action occurred; no user decision is needed.
++- Exact next Windows step: reconcile the checkpoint-264 delta after Claude's newer repairs without overwriting that branch, run ProjectCreationChecks/NewProject UI serially in a fresh external results directory, rebaseline the prior 38 failures, then all 34 suites and actual/native inspection. Exact next offline step: inspect the current portable-image/picture/PNG contracts and retained JPEG bytes/relationships before defining one closed non-PNG clipboard subset; do not repeat the completed PNG transfer path.
++
+ 
+ ## 2026-11-25 empty-notes continuation
+ 
+--- a/docs/final-build-checklist.md
++++ b/docs/final-build-checklist.md
+@@ -26,6 +26,10 @@
+ - [ ] Produce final reports whose app/Core hashes match the tested binaries; refresh artifact metadata/version and retain the version guard before replacement.
+ 
+ ## Finish authoring gaps
++
++- [~] Stored course title and paired native author/core creator: closed root-relationship/content-type ownership, exact lexical package transaction/Undo, accessible **Course metadata…** dialog and eight Core/three initial WPF cases authored. Windows compilation/editor/native validation queued; see `project-metadata-edit-contract.md`.
++  - [~] Immediate continuation adds shared/aliased ownership rejection, UTF-16 LE/BE and namespace-prefix coverage, stale-dialog/capability tests and a separate accessible export-title field defaulting to stored metadata. Ten Core/six WPF cases are now authored in total, with the existing local-output case extended to verify its explicit title. Execution remains queued.
++  - [~] Payload review caps raw fields/control XML and both existing/resulting metadata bytes; over-bound growth rejects before the transaction. Capability caching follows existing model invalidation, and the original two-argument export-plan signature/method-group is retained. Thirteen new Core/six WPF cases are now queued (24/47 total in their respective suites); successful Core runs clean owned temporary courses.
+ 
+ - [~] First plain notes on new slides: one existing self-closing note/notes element now expands through the lexical editor route; exact empty/no-op/clear/Undo/Redo and first-notes WPF cases are authored. Missing, duplicate, attributed and rich notes still reject. Windows compilation/route/native validation queued; see `slide-notes-edit-contract.md`.
+   - [~] Notes dialog Apply and validation now have explicit accessible names; validation is a polite live region. Existing routed first-notes fixture checks the automation properties; Windows/AT review queued.
+--- /dev/null
++++ b/docs/project-metadata-edit-contract.md
+@@ -0,0 +1,31 @@
++# Stored course title and author editing
++
++Status: `[~]` isolated source; C# compilation and Windows/native checks queued. The exact checkpoint-264 archive was verified before this continuation; Windows build/test outputs and original courses were not accessed or modified.
++
++## Ownership and edit
++
++The blank-course factory already writes the mapped stored title and paired author fields. This action admits one exact root OPC core-properties relationship with a unique ID, no external mode or unknown relationship attributes/content, and one canonical case-unique existing `.psmdcp` part under `package/services/metadata/core-properties/`. It requires the effective exact standard core-properties content type, declared by one matching Override or one matching Default.
++
++The target must have the standard core-properties root and one direct attribute-free plain `dc:title` and `dc:creator`. CDATA, comments, rich content, same-local-name foreign fields and duplicate or missing fields reject. Story XML must have one direct `propLst` with one plain `prop id="18"` whose value equals the metadata creator. Another internal root relationship resolving to the same target rejects, including relative/encoded aliases; content-type aliases are resolved before requiring the exact canonical declaration. This is a closed editing contract, not a claim that other native forms are invalid.
++
++`GetProjectMetadata` returns detached values and the resolved part name. `CanEditProjectMetadata` fails closed. `UpdateProjectMetadata` uses the creation form's input rules: trimmed required title and optional author, up to 255 characters each with XML/control-character validation. It patches only title and creator text and, when needed, the paired author property. Self-closing fields expand through the existing lexical primitive. Both replacements commit in one package-history transaction; no-op input preserves Undo/Redo. Unknown parts, sibling elements, XML lexical forms, timestamps, identifier, revision, last-modifier and the original file retain their existing values/bytes. Clearing author clears both owned fields.
++
++Metadata editing additionally bounds raw input at 1,024 UTF-16 characters per field before trimming. The existing and resulting core-properties part must each be at most 256 KiB; a growing edit that would cross the bound rejects before either owned part changes. Root relationships are capped at 256 KiB and content-type control XML at 4 MiB before this capability loads them. Oversized parts remain preserved and usable by other supported workflows. Capability results reuse the existing model-version cache and invalidate with package edits/Undo/Redo; applying always resolves the current ownership contract again.
++
++Stored package title is distinct from the filename-derived `StoryProject.Title`, publishing title and player title. The editor explicitly labels that boundary. No publish, upload or original-file write is performed.
++
++## Editor
++
++**Course metadata…** is enabled only for the mapped contract and an idle editor. Title and author controls have accessible names/help, keyboard labels, an initial title focus, a default Apply command, Cancel/Escape and polite named validation. Cancelling does not resolve another pending editor draft. Applying validates values, resolves pending drafts, rejects a changed project or stale metadata, performs the transaction, refreshes selection and uses existing Save Copy/Undo routes.
++
++## Evidence and pending validation
++
++Twelve metadata Core cases are authored in `tests/project-creation/Program.cs`: paired edit/save/reopen/one-step exact Undo; title-only/no-op Redo; clearing and unknown-lexeme retention; self-closing Unicode fields/exact content-type Override; UTF-16 LE/BE and alternate namespace prefixes; invalid-input history retention; missing/duplicate/rich/foreign/mismatched fields; external/duplicate/noncanonical/shared relationship ownership; missing/duplicate/incorrect/aliased effective content types; oversized metadata/raw-input boundaries; oversized control parts; exact byte-bound growth rejection/shrinking/Undo. Six new routed/dialog cases are authored in `StoryCanvas.NewProjectChecks` for accessibility/validation, edit/Undo/no-op, cancellation with an unresolved draft, stale results, disabled ambiguous metadata/export fallback and detached export-title validation. A thirteenth Core case covers the export-title plan and the original two-argument method-group contract. The Core suite now has 24 authored cases and the WPF suite 47; these cases have not run here. Successful Core checks remove their disposable authored-course directory after releasing fixture handles.
++
++## Export-title continuation
++
++The accessible HTML export dialog now presents a separately editable, named course title. It starts with mapped nonblank stored metadata, or the filename when metadata is unavailable. Explicit input is validated before choosing a directory. The Core export-plan API adds a bounded/trimmed course-title overload (1,024 raw/255 trimmed characters), retaining the original two-argument signature, method-group compatibility and filename default. The title enters the attested plan and existing static/player/portable/resume-aware SCORM chain; it does not edit project metadata, filenames or native player settings. The existing full local-output WPF fixture now verifies the explicit title in independent static/player verifiers. All output remains a separate explicit local export action, with no launch, upload or publication.
++
++Run them on an isolated Windows copy, then the full 34-suite regression and actual editor inspection. Check keyboard/focus, 1080px wrapped command bar, high contrast and AT announcements, Save Copy and independently inventoried disposable native Storyline open/separate-save/reopen. Existing Windows reports remain unchanged and do not validate these additions.
++
++Book workflow reviewed: *E-Learning Uncovered: Articulate Storyline 360, 2025 Edition*, Chapter 16 Project Information (printed 339; PDF 357), alongside the existing Chapter 2 project/template roadmap. The book describes user workflows; existing factory/template source establishes this narrow stored-package mapping. Publish-title/description/author synchronization and other optional project-information fields require separate source mapping.
+--- a/docs/user-guide.md
++++ b/docs/user-guide.md
+@@ -22,6 +22,10 @@
+ **Diagnostics…** creates a read-only current-evidence report. **Copy diagnostics** copies its exact text; **Save report…** writes a new local `.txt` file. Diagnostics do not repair or change a project. These diagnostics routes are **source-only** in the continuation.
+ 
+ ## Course structure
++
++**Course metadata…** edits the stored course title and paired author as one Undo step when source ownership is mapped. Leave author blank to clear it. Cancel preserves any pending object draft. Use **Save copy…** to write the changes. Filename, publishing title and player title have separate settings. This workflow is **source-only** and awaits Windows/native validation.
++
++The **HTML export…** course-title field starts from mapped stored metadata and can be changed for that export. When metadata is unavailable, it starts from the filename. This field controls the local output title and leaves stored project metadata unchanged. This addition is **source-only**.
+ 
+ Use **New scene**, **New slide** and **Scenes / slides** for mapped regular scenes and blank slides. The Slide inspector can rename a slide. **Apply layout…** is intentionally limited to a structurally empty slide and another proven layout in the same master family.
+ 
+--- a/src/StoryCanvas.App/AccessibleHtmlExportDialog.cs
++++ b/src/StoryCanvas.App/AccessibleHtmlExportDialog.cs
+@@ -28,6 +28,7 @@
+ 
+     public ListBox SlideList { get; } = new() { SelectionMode = SelectionMode.Multiple, DisplayMemberPath = "Display", MinHeight = 150 };
+     public StackPanel DescriptionPanel { get; } = new();
++    public TextBox CourseTitleBox { get; } = new() { MaxLength = 255 };
+     public TextBox BaseNameBox { get; } = new() { MaxLength = 80 };
+     public CheckBox CreatePlayerCheck { get; } = new() { Content = "Also create progressive keyboard-navigation player", IsChecked = true };
+     public CheckBox CreatePlayerArchiveCheck { get; } = new() { Content = "Also create deterministic portable player ZIP", IsChecked = false };
+@@ -52,6 +53,10 @@
+             .Where(group => group.Count() == 1).Select(group => new SlideChoice(group.Single())).Take(256).ToArray();
+         SlideList.ItemsSource = choices;
+         BaseNameBox.Text = SafeBaseName(project.Title);
++        var storedTitle = project.CanEditProjectMetadata() ? project.GetProjectMetadata().Title : null;
++        CourseTitleBox.Text = string.IsNullOrWhiteSpace(storedTitle) ? project.Title : storedTitle;
++        AutomationProperties.SetName(CourseTitleBox, "Accessible HTML course title");
++        AutomationProperties.SetHelpText(CourseTitleBox, "Starts with the stored course title when available, otherwise the project filename. Editing this export title does not change the project title or filename.");
+         AutomationProperties.SetName(SlideList, "Regular slides to include in accessible HTML export");
+         AutomationProperties.SetHelpText(SlideList, "Choose one to 256 regular-scene slides. Question banks and ambiguous ownership are excluded.");
+         AutomationProperties.SetName(BaseNameBox, "New accessible HTML folder base name");
+@@ -79,6 +84,9 @@
+ 
+         var scroll = new ScrollViewer { VerticalScrollBarVisibility = ScrollBarVisibility.Auto, Margin = new Thickness(0, 12, 0, 0) };
+         var body = new StackPanel();
++        body.Children.Add(new Label { Content = "Export course _title", Target = CourseTitleBox, Padding = new Thickness(0, 0, 0, 4) });
++        body.Children.Add(CourseTitleBox);
++        CourseTitleBox.Margin = new Thickness(0, 0, 0, 12);
+         body.Children.Add(new TextBlock { Text = "REGULAR SLIDES", FontWeight = FontWeights.SemiBold, FontSize = 11 });
+         body.Children.Add(SlideList);
+         var scopeButtons = new StackPanel { Orientation = Orientation.Horizontal, Margin = new Thickness(0, 6, 0, 12) };
+@@ -107,6 +115,7 @@
+         CreatePlayerArchiveCheck.Unchecked += (_, _) => RefreshValidity();
+         CreateScormCheck.Checked += (_, _) => RefreshValidity(); CreateScormCheck.Unchecked += (_, _) => RefreshValidity();
+         ExportButton.Click += (_, _) => TryExport();
++        CourseTitleBox.TextChanged += (_, _) => RefreshValidity();
+         RefreshRequirements();
+     }
+ 
+@@ -145,13 +154,16 @@
+         var selected = SelectedParts();
+         var unresolved = _project.GetAccessibilityInventory().Any(item => selected.Contains(item.SlidePartName)
+             && item.LayerId.Length == 0 && item.Inclusion == StoryAccessibilityInclusion.Unspecified);
+-        ExportButton.IsEnabled = selected.Count is >= 1 and <= 256 && !unresolved && ValidBaseName(BaseNameBox.Text)
++        var validTitle = true;
++        try { new StoryNewProjectOptions { Title = CourseTitleBox.Text }.Validate(); }
++        catch (Exception error) when (error is ArgumentException or System.Xml.XmlException) { validTitle = false; }
++        ExportButton.IsEnabled = validTitle && selected.Count is >= 1 and <= 256 && !unresolved && ValidBaseName(BaseNameBox.Text)
+             && _descriptionEditors.All(editor => !string.IsNullOrWhiteSpace(editor.Text) && editor.Text.Length <= 500);
+     }
+ 
+     public bool TryExport()
+     {
+-        if (!ExportButton.IsEnabled) { ValidationText.Text = "Choose a valid slide scope, resolve unspecified inclusion, and complete every required description."; return false; }
++        if (!ExportButton.IsEnabled) { ValidationText.Text = "Enter a valid course title and folder name, choose slides, resolve unspecified inclusion, and complete every required description."; return false; }
+         string? parent;
+         try { parent = _pickParentDirectory(); }
+         catch (Exception error) { ValidationText.Text = "Could not choose the export parent: " + error.Message; return false; }
+@@ -174,7 +186,7 @@
+             var scope = SlideList.SelectedItems.Cast<SlideChoice>().Select(choice => choice.Slide).ToArray();
+             var required = _descriptionEditors.Select(editor => (Request: (DescriptionRequest)editor.Tag, Text: editor.Text.Trim()))
+                 .ToDictionary(item => item.Request.Key, item => item.Text);
+-            var plan = _project.CreateAccessibleHtmlExportPlan(scope, required);
++            var plan = _project.CreateAccessibleHtmlExportPlan(scope, required, CourseTitleBox.Text);
+             if (plan.HasUnresolvedInclusion) throw new InvalidOperationException("Resolve every object inclusion decision before export.");
+             var written = _project.WriteAccessibleHtmlExport(plan, staticDirectory);
+             writtenStaticDirectory = written.Destination;
+--- /dev/null
++++ b/src/StoryCanvas.App/MainWindow.ProjectMetadata.cs
+@@ -0,0 +1,54 @@
++using System.Windows;
++using System.Windows.Automation;
++using System.Windows.Controls;
++
++namespace StoryCanvas.App;
++
++public partial class MainWindow
++{
++    private Func<ProjectMetadataDialog, bool?> _showProjectMetadataDialog = dialog => dialog.ShowDialog();
++    private Button? _projectMetadataButton;
++    private Button ProjectMetadataButton
++    {
++        get
++        {
++            if (_projectMetadataButton != null) return _projectMetadataButton;
++            _projectMetadataButton = new Button { Name = "ProjectMetadataButton", Content = "Course metadata…", IsEnabled = false, Padding = new Thickness(10, 7, 10, 7) };
++            AutomationProperties.SetName(_projectMetadataButton, "Edit stored course title and author");
++            AutomationProperties.SetHelpText(_projectMetadataButton, "Available when this file's stored course title and author can be edited safely. Applies as one undoable edit; Save a copy writes a separate project.");
++            _projectMetadataButton.ToolTip = "Edit the stored course title and author when this file supports safe changes.";
++            _projectMetadataButton.Click += ProjectMetadata_Click;
++            if (ReportButton.Parent is Panel row)
++            {
++                var index = row.Children.IndexOf(ReportButton);
++                row.Children.Insert(index < 0 ? row.Children.Count : index, _projectMetadataButton);
++            }
++            RegisterName(_projectMetadataButton.Name, _projectMetadataButton);
++            return _projectMetadataButton;
++        }
++    }
++
++    private void ProjectMetadata_Click(object sender, RoutedEventArgs e)
++    {
++        if (_busy || _dragInProgress || _marqueeActive || _project == null) return;
++        var project = _project;
++        try
++        {
++            var before = project.GetProjectMetadata();
++            var dialog = new ProjectMetadataDialog(before); if (IsVisible) dialog.Owner = this;
++            if (_showProjectMetadataDialog(dialog) != true || dialog.Metadata == null) return;
++            if (!ReferenceEquals(project, _project) || !ResolveDrafts() || !ReferenceEquals(project, _project)) return;
++            if (project.GetProjectMetadata() != before)
++                throw new InvalidOperationException("Course metadata changed while the dialog was open. Reopen Course metadata to review the current values.");
++            var metadata = dialog.Metadata;
++            var part = _slide?.PartName; var objectId = _object?.Id; var layer = _layerId; var run = _runIndex;
++            project.UpdateProjectMetadata(metadata.Title, metadata.Author);
++            RefreshProject(part, objectId, layer, run);
++            ErrorBanner.Visibility = Visibility.Collapsed;
++            SetStatus(before.Title == metadata.Title && before.Author == metadata.Author
++                ? "Stored course metadata was unchanged. Undo and Redo history were preserved."
++                : "Updated stored course title and author as one edit. Undo restores both; Save a copy writes the project.");
++        }
++        catch (Exception error) { ShowError("Could not edit course metadata", error); }
++    }
++}
+--- a/src/StoryCanvas.App/MainWindow.xaml.cs
++++ b/src/StoryCanvas.App/MainWindow.xaml.cs
+@@ -625,6 +625,7 @@
+         DeleteNumberConditionButton.IsEnabled = NumberConditionCombo.IsEnabled && numberConditionChoice != null
+             && _project?.CanDeleteNumberEqualsCondition(_slide, numberConditionChoice.ConditionId) == true;
+         HtmlExportButton.IsEnabled = ReportButton.IsEnabled = !_busy && _project is not null; SearchBox.IsEnabled = !_busy && _project is not null;
++        ProjectMetadataButton.IsEnabled = !_busy && !_dragInProgress && !_marqueeActive && _project?.CanEditProjectMetadata() == true;
+         PreviewSessionButton.IsEnabled = !_busy && _project is not null && _slide is not null;
+         EditNotesButton.IsEnabled = !_busy && !_storyView && _project?.CanEditSlideNotes(_slide) == true;
+         RefreshApplyLayoutControl();
+--- /dev/null
++++ b/src/StoryCanvas.App/ProjectMetadataDialog.cs
+@@ -0,0 +1,74 @@
++using System.Windows;
++using System.Windows.Automation;
++using System.Windows.Controls;
++using System.Windows.Media;
++using StoryCanvas.Core;
++
++namespace StoryCanvas.App;
++
++public sealed class ProjectMetadataDialog : Window
++{
++    public TextBox TitleInput { get; } = new() { MaxLength = 255 };
++    public TextBox AuthorInput { get; } = new() { MaxLength = 255 };
++    public TextBlock ValidationText { get; } = new()
++    { Foreground = Brushes.Firebrick, TextWrapping = TextWrapping.Wrap, Margin = new Thickness(0, 10, 0, 4) };
++    public Button ApplyButton { get; } = new()
++    { Content = "Apply course metadata", IsDefault = true, Padding = new Thickness(14, 8, 14, 8) };
++    public StoryProjectMetadata? Metadata { get; private set; }
++    private readonly string _metadataPartName;
++
++    public ProjectMetadataDialog(StoryProjectMetadata metadata)
++    {
++        ArgumentNullException.ThrowIfNull(metadata);
++        _metadataPartName = metadata.MetadataPartName;
++        Title = "Course metadata"; Width = 540; Height = 430; MinWidth = 430; MinHeight = 370;
++        WindowStartupLocation = WindowStartupLocation.CenterOwner;
++        Background = new SolidColorBrush(Color.FromRgb(246, 248, 250));
++        TitleInput.Text = metadata.Title; AuthorInput.Text = metadata.Author;
++        AutomationProperties.SetName(TitleInput, "Stored course title");
++        AutomationProperties.SetHelpText(TitleInput, "Required course title, up to 255 characters without control characters.");
++        AutomationProperties.SetName(AuthorInput, "Stored course author (optional)");
++        AutomationProperties.SetHelpText(AuthorInput, "Updates the paired project author and core-properties creator together. Leave blank to clear both.");
++        AutomationProperties.SetName(ValidationText, "Course metadata validation");
++        AutomationProperties.SetLiveSetting(ValidationText, AutomationLiveSetting.Polite);
++        AutomationProperties.SetName(ApplyButton, "Apply stored course title and author");
++        var body = new StackPanel { Margin = new Thickness(24) };
++        body.Children.Add(new TextBlock { Text = "Course metadata", FontSize = 22, FontWeight = FontWeights.SemiBold });
++        body.Children.Add(new TextBlock
++        {
++            Text = "Edit the stored course title and author. Save a copy writes these changes to a separate project file.",
++            TextWrapping = TextWrapping.Wrap, Margin = new Thickness(0, 8, 0, 10)
++        });
++        void Field(string label, TextBox input)
++        {
++            body.Children.Add(new Label { Content = label, Target = input, Padding = new Thickness(0, 8, 0, 4) });
++            body.Children.Add(input);
++        }
++        Field("Course _title", TitleInput); Field("_Author (optional)", AuthorInput);
++        body.Children.Add(new TextBlock
++        {
++            Text = "The project filename and publishing/player titles have separate settings.",
++            TextWrapping = TextWrapping.Wrap, Foreground = Brushes.DimGray, Margin = new Thickness(0, 10, 0, 0)
++        });
++        body.Children.Add(ValidationText);
++        var buttons = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Right, Margin = new Thickness(0, 12, 0, 0) };
++        buttons.Children.Add(new Button { Content = "Cancel", IsCancel = true, Padding = new Thickness(14, 8, 14, 8), Margin = new Thickness(0, 0, 10, 0) });
++        ApplyButton.Click += (_, _) => { if (TryAccept() && IsVisible) DialogResult = true; };
++        buttons.Children.Add(ApplyButton); body.Children.Add(buttons);
++        Content = new ScrollViewer { Content = body, VerticalScrollBarVisibility = ScrollBarVisibility.Auto };
++        Loaded += (_, _) => { TitleInput.Focus(); TitleInput.SelectAll(); };
++    }
++
++    public bool TryAccept()
++    {
++        try
++        {
++            var options = new StoryNewProjectOptions { Title = TitleInput.Text, Author = AuthorInput.Text };
++            options.Validate();
++            Metadata = new(options.Title.Trim(), options.Author.Trim(), _metadataPartName);
++            ValidationText.Text = ""; return true;
++        }
++        catch (Exception error) when (error is ArgumentException or System.Xml.XmlException)
++        { Metadata = null; ValidationText.Text = error.Message; return false; }
++    }
++}
+--- a/src/StoryCanvas.Core/StoryHtmlExportPlan.cs
++++ b/src/StoryCanvas.Core/StoryHtmlExportPlan.cs
+@@ -54,9 +54,23 @@
+     public StoryHtmlExportPlan CreateAccessibleHtmlExportPlan(
+         IReadOnlyList<StorySlide> scope,
+         IReadOnlyDictionary<StoryHtmlDescriptionKey, string> descriptions)
++        => CreateAccessibleHtmlExportPlan(scope, descriptions, null);
++
++    /// <summary>Builds an attested detached export plan with a separate title; project metadata is unchanged.</summary>
++    public StoryHtmlExportPlan CreateAccessibleHtmlExportPlan(
++        IReadOnlyList<StorySlide> scope,
++        IReadOnlyDictionary<StoryHtmlDescriptionKey, string> descriptions,
++        string? courseTitle)
+     {
+         ArgumentNullException.ThrowIfNull(scope);
+         ArgumentNullException.ThrowIfNull(descriptions);
++        var exportTitle = Title;
++        if (courseTitle != null)
++        {
++            if (courseTitle.Length > 1024) throw new ArgumentException("Raw export title is limited to 1,024 characters before trimming.", nameof(courseTitle));
++            new StoryNewProjectOptions { Title = courseTitle }.Validate();
++            exportTitle = courseTitle.Trim();
++        }
+         if (scope.Count is < 1 or > 256) throw new ArgumentException("Choose from 1 to 256 regular-scene slides.", nameof(scope));
+         if (descriptions.Count > 4096) throw new ArgumentException("The description set exceeds the 4,096-object limit.", nameof(descriptions));
+         foreach (var description in descriptions)
+@@ -128,7 +142,7 @@
+         }
+         if (usedDescriptions.Count != descriptions.Count)
+             throw new ArgumentException("The description set contains an excluded, unknown, layer-owned or text-only object.", nameof(descriptions));
+-        var plan = new StoryHtmlExportPlan(Title, CanvasWidth, CanvasHeight, plannedSlides.AsReadOnly(), unresolved);
++        var plan = new StoryHtmlExportPlan(exportTitle, CanvasWidth, CanvasHeight, plannedSlides.AsReadOnly(), unresolved);
+         _htmlExportPlans.Add(plan, new HtmlExportAttestation(CaptureSnapshot()));
+         return plan;
+     }
+--- /dev/null
++++ b/src/StoryCanvas.Core/StoryProjectMetadata.cs
+@@ -0,0 +1,140 @@
++using System.Xml;
++using System.Xml.Linq;
++
++namespace StoryCanvas.Core;
++
++public sealed record StoryProjectMetadata(string Title, string Author, string MetadataPartName);
++
++public sealed partial class StoryProject
++{
++    private const int MaxProjectMetadataBytes = 256 * 1024;
++    private sealed record ProjectMetadataTarget(PartDocument StoryPart, LexicalXml StoryXml, XElement AuthorProperty,
++        PartDocument MetadataPart, LexicalXml MetadataXml, XElement Title, XElement Creator);
++
++    private ProjectMetadataTarget ResolveProjectMetadataTarget()
++    {
++        PartDocument BoundedControlPart(string partName, long maxBytes)
++        {
++            if (!_entrySizes.TryGetValue(partName, out var size)) throw new InvalidDataException("Missing metadata control part: " + partName);
++            if (size > maxBytes) throw new NotSupportedException("This package control part exceeds the supported metadata editing limit: " + partName);
++            return GetPart(partName);
++        }
++        const string relationshipType = "http://schemas.openxmlformats.org/package/2006/relationships/metadata/core-properties";
++        XNamespace relationships = "http://schemas.openxmlformats.org/package/2006/relationships";
++        var rels = StructuralXmlFor(BoundedControlPart("_rels/.rels", 256 * 1024)).Document.Root!;
++        if (rels.Name != relationships + "Relationships") throw new NotSupportedException("Package metadata relationships are not mapped.");
++        var links = rels.Elements().Where(element => (string?)element.Attribute("Type") == relationshipType).ToArray();
++        if (links.Length != 1 || links[0].Name != relationships + "Relationship"
++            || links[0].Attributes().Any(attribute => attribute.IsNamespaceDeclaration || attribute.Name.Namespace != XNamespace.None
++                || attribute.Name.LocalName is not ("Type" or "Target" or "Id"))
++            || string.IsNullOrWhiteSpace((string?)links[0].Attribute("Id")))
++            throw new NotSupportedException("Choose one exact internal core-properties relationship.");
++        var relationshipId = links[0].Attribute("Id")!.Value;
++        if (rels.Elements().Count(element => (string?)element.Attribute("Id") == relationshipId) != 1
++            || links[0].Nodes().Any(node => node is not XText text || !string.IsNullOrWhiteSpace(text.Value)))
++            throw new NotSupportedException("The metadata relationship identity or content is ambiguous.");
++        var rawTarget = (string?)links[0].Attribute("Target") ?? "";
++        var name = rawTarget.StartsWith('/') ? rawTarget[1..] : rawTarget;
++        if (!name.StartsWith("package/services/metadata/core-properties/", StringComparison.Ordinal)
++            || !name.EndsWith(".psmdcp", StringComparison.Ordinal) || name.Length > 240
++            || name.Contains('\\') || name.Contains(':') || name.Contains('%') || name.Contains('?') || name.Contains('#')
++            || name.Any(char.IsControl) || name.Split('/').Any(segment => segment is "" or "." or "..")
++            || !_entrySizes.ContainsKey(name) || _entrySizes.Keys.Count(key=>key.Equals(name,StringComparison.OrdinalIgnoreCase)) != 1)
++            throw new NotSupportedException("The metadata target is not one owned canonical package part.");
++        if (_entrySizes[name] > MaxProjectMetadataBytes)
++            throw new NotSupportedException("Metadata editing is limited to a 256 KiB existing core-properties part.");
++        bool RefersToMetadata(string? target)
++        {
++            if (target == null || !Uri.TryCreate(new Uri("https://storycanvas-package.invalid/"), target, out var resolved)
++                || resolved.Scheme != "https" || resolved.Host != "storycanvas-package.invalid") return false;
++            return Uri.UnescapeDataString(resolved.AbsolutePath).Equals("/" + name, StringComparison.OrdinalIgnoreCase);
++        }
++        if (rels.Elements().Count(element => (string?)element.Attribute("TargetMode") != "External"
++            && RefersToMetadata((string?)element.Attribute("Target"))) != 1)
++            throw new NotSupportedException("Another package relationship also owns the metadata target.");
++
++        XNamespace contentTypes = "http://schemas.openxmlformats.org/package/2006/content-types";
++        const string metadataType = "application/vnd.openxmlformats-package.core-properties+xml";
++        var types = StructuralXmlFor(BoundedControlPart("[Content_Types].xml", 4 * 1024 * 1024)).Document.Root!;
++        var overrides = types.Elements().Where(element => RefersToMetadata((string?)element.Attribute("PartName"))).ToArray();
++        var defaults = types.Elements().Where(element =>
++            string.Equals((string?)element.Attribute("Extension"), "psmdcp", StringComparison.OrdinalIgnoreCase)).ToArray();
++        var declaration = overrides.Length == 1 ? overrides[0] : defaults.Length == 1 && overrides.Length == 0 ? defaults[0] : null;
++        if (types.Name != contentTypes + "Types" || declaration == null
++            || declaration.Name != contentTypes + (overrides.Length == 1 ? "Override" : "Default")
++            || (string?)declaration.Attribute("ContentType") != metadataType
++            || (overrides.Length == 1 ? (string?)declaration.Attribute("PartName") != "/" + name
++                : (string?)declaration.Attribute("Extension") != "psmdcp")
++            || declaration.Attributes().Any(attribute => attribute.Name != XName.Get("ContentType")
++                && attribute.Name != XName.Get(overrides.Length == 1 ? "PartName" : "Extension"))
++            || declaration.Nodes().Any(node => node is not XText text || !string.IsNullOrWhiteSpace(text.Value)))
++            throw new NotSupportedException("The metadata content type is missing, ambiguous or unmapped.");
++
++        var metadataPart = GetPart(name); var metadata = StructuralXmlFor(metadataPart);
++        XNamespace core = "http://schemas.openxmlformats.org/package/2006/metadata/core-properties";
++        XNamespace dc = "http://purl.org/dc/elements/1.1/";
++        var metadataRoot = metadata.Document.Root ?? throw new NotSupportedException("The metadata root is missing.");
++        if (metadataRoot.Name != core + "coreProperties") throw new NotSupportedException("The metadata root is not mapped.");
++        XElement Field(string local)
++        {
++            var matches = metadataRoot.Elements().Where(element=>element.Name.LocalName == local).ToArray();
++            if (matches.Length != 1 || matches[0].Name != dc + local || matches[0].HasAttributes
++                || matches[0].Nodes().Any(node=>node.GetType()!=typeof(XText)))
++                throw new NotSupportedException("The metadata " + local + " field is missing, rich or ambiguous.");
++            return matches[0];
++        }
++        var title = Field("title"); var creator = Field("creator");
++        var storyPart = GetPart("story/story.xml"); var story = StructuralXmlFor(storyPart);
++        var root = story.Document.Root!;
++        var lists = root.Elements().Where(element=>element.Name.LocalName=="propLst").ToArray();
++        if (root.Name.LocalName!="story" || lists.Length!=1 || lists[0].Name.Namespace!=root.Name.Namespace)
++            throw new NotSupportedException("The direct project-property list is ambiguous.");
++        var authors = lists[0].Elements().Where(element=>(string?)element.Attribute("id")=="18").ToArray();
++        if (authors.Length!=1 || authors[0].Name!=root.Name.Namespace+"prop"
++            || authors[0].Attributes().Any(attribute=>attribute.Name!=XName.Get("id"))
++            || authors[0].Nodes().Any(node=>node.GetType()!=typeof(XText)) || authors[0].Value!=creator.Value)
++            throw new NotSupportedException("The project and metadata author values are missing, ambiguous or different.");
++        return new(storyPart,story,authors[0],metadataPart,metadata,title,creator);
++    }
++
++    public StoryProjectMetadata GetProjectMetadata()
++    {
++        var target=ResolveProjectMetadataTarget();
++        return new(target.Title.Value,target.Creator.Value,target.MetadataPart.Name);
++    }
++
++    public bool CanEditProjectMetadata()
++    {
++        RefreshStructuralCache();
++        const string capability = "project-metadata";
++        if (_structuralCapabilities.TryGetValue(capability, out var supported)) return supported;
++        try { _=ResolveProjectMetadataTarget(); return _structuralCapabilities[capability] = true; }
++        catch(Exception error) when(error is ArgumentException or InvalidOperationException or NotSupportedException
++            or InvalidDataException or IOException or XmlException) { return _structuralCapabilities[capability] = false; }
++    }
++
++    /// <summary>Edits only the owned stored title and paired author fields as one exact package-history action.</summary>
++    public void UpdateProjectMetadata(string title,string author)
++    {
++        ArgumentNullException.ThrowIfNull(title); ArgumentNullException.ThrowIfNull(author);
++        if (title.Length > 1024 || author.Length > 1024)
++            throw new ArgumentException("Raw metadata input is limited to 1,024 characters per field before trimming.");
++        new StoryNewProjectOptions { Title=title, Author=author }.Validate();
++        title=title.Trim(); author=author.Trim();
++        var target=ResolveProjectMetadataTarget();
++        TextPatch Content(LexicalXml xml,XElement element,string value) => element.IsEmpty
++            ? xml.AppendChild(element,LexicalXml.EscapeText(value)) : xml.Content(element,value);
++        var patches=new List<TextPatch>();
++        if(target.Title.Value!=title) patches.Add(Content(target.MetadataXml,target.Title,title));
++        if(target.Creator.Value!=author) patches.Add(Content(target.MetadataXml,target.Creator,author));
++        if(patches.Count==0) return;
++        var metadataBytes = target.MetadataPart.Encode(LexicalXml.Apply(target.MetadataXml.Text,patches));
++        if (metadataBytes.Length > MaxProjectMetadataBytes)
++            throw new NotSupportedException("The edited core-properties part would exceed the 256 KiB metadata editing limit.");
++        var replacements=new Dictionary<string,byte[]> { [target.MetadataPart.Name]=metadataBytes };
++        if(target.AuthorProperty.Value!=author)
++            replacements.Add(target.StoryPart.Name,target.StoryPart.Encode(LexicalXml.Apply(target.StoryXml.Text,
++                [Content(target.StoryXml,target.AuthorProperty,author)])));
++        ApplyPackageChanges(replacements,new Dictionary<string,byte[]>(),[]);
++    }
++}
+--- a/tests/StoryCanvas.NewProjectChecks/Program.cs
++++ b/tests/StoryCanvas.NewProjectChecks/Program.cs
+@@ -52,6 +52,96 @@
+             Require(StoryProject.Open(path).Scenes.Single(s => !s.IsQuestionBank).Name == "Introduction", "Options not written to independent file");
+             Capture(window, 1440, 900, Path.Combine(output, "new-course-editor.png"));
+         });
++        Check("Course metadata dialog validates and exposes named keyboard-accessible title and author controls", () =>
++        {
++            var p = Field<StoryProject>(window, "_project"); var dialog = new ProjectMetadataDialog(p.GetProjectMetadata());
++            Require(dialog.TitleInput.Text == "Independent course" && dialog.AuthorInput.Text == ""
++                && AutomationProperties.GetName(dialog.TitleInput) == "Stored course title"
++                && AutomationProperties.GetName(dialog.AuthorInput) == "Stored course author (optional)"
++                && AutomationProperties.GetName(dialog.ApplyButton) == "Apply stored course title and author"
++                && AutomationProperties.GetName(dialog.ValidationText) == "Course metadata validation"
++                && AutomationProperties.GetLiveSetting(dialog.ValidationText) == AutomationLiveSetting.Polite,
++                "Metadata values or accessible field/apply/validation names were lost");
++            dialog.TitleInput.Text = " "; Require(!dialog.TryAccept() && dialog.Metadata == null && dialog.ValidationText.Text.Length > 0, "Blank title accepted");
++            dialog.TitleInput.Text = "  Revised & <course>  "; dialog.AuthorInput.Text = " Renée ";
++            Require(dialog.TryAccept() && dialog.Metadata!.Title == "Revised & <course>" && dialog.Metadata.Author == "Renée", "Metadata validation failed to trim valid values");
++            dialog.AuthorInput.Text = "bad\u0001author"; Require(!dialog.TryAccept() && dialog.Metadata == null, "Invalid author retained a prior accepted result");
++            dialog.AuthorInput.Text = ""; Capture(dialog, 540, 430, Path.Combine(output, "course-metadata-dialog.png"));
++            Require(dialog.ApplyButton.ActualHeight > 20, "Apply metadata button was not arranged"); dialog.Close();
++        });
++        Check("Course metadata command updates both owned parts in one routed edit and restores exact bytes with Undo", () =>
++        {
++            var p = Field<StoryProject>(window, "_project"); var metadata = p.GetProjectMetadata(); var native = p.GetPackagePartBytes("story/story.xml");
++            var stored = p.GetPackagePartBytes(metadata.MetadataPartName); var sourceHash = Hash(p.FilePath); var part = p.Slides.Single().PartName;
++            var button = Control<Button>(window, "ProjectMetadataButton");
++            Require(button.IsEnabled && AutomationProperties.GetName(button) == "Edit stored course title and author", "Metadata command unavailable or unnamed");
++            Set(window, "_showProjectMetadataDialog", new Func<ProjectMetadataDialog, bool?>(dialog =>
++            { dialog.TitleInput.Text = "Routed title & details"; dialog.AuthorInput.Text = "Author"; return dialog.TryAccept(); }));
++            Click("ProjectMetadataButton"); Layout(window);
++            Require(p.GetProjectMetadata().Title == "Routed title & details" && p.GetProjectMetadata().Author == "Author"
++                && p.CanUndo && p.IsDirty && Field<StorySlide>(window, "_slide").PartName == part
++                && Control<Border>(window, "ErrorBanner").Visibility == Visibility.Collapsed && Hash(p.FilePath) == sourceHash,
++                "Routed metadata edit lost data, selection, history or source preservation");
++            Click("UndoButton"); Layout(window);
++            Require(p.GetProjectMetadata() == metadata && !p.CanUndo && p.CanRedo && native.SequenceEqual(p.GetPackagePartBytes("story/story.xml"))
++                && stored.SequenceEqual(p.GetPackagePartBytes(metadata.MetadataPartName)), "One routed Undo did not restore both exact original parts");
++            Set(window, "_showProjectMetadataDialog", new Func<ProjectMetadataDialog, bool?>(dialog => dialog.TryAccept()));
++            Click("ProjectMetadataButton"); Layout(window); Require(!p.CanUndo && p.CanRedo, "No-op metadata dialog consumed history");
++        });
++        Check("Cancelled course metadata dialog preserves a pending editor draft and Redo", () =>
++        {
++            var p = Field<StoryProject>(window, "_project"); var before = p.GetProjectMetadata(); var bytes = p.GetPackagePartBytes("story/story.xml");
++            var canRedo = p.CanRedo; Set(window, "_editorDirty", true);
++            Set(window, "_showProjectMetadataDialog", new Func<ProjectMetadataDialog, bool?>(dialog =>
++            { dialog.TitleInput.Text = "Cancelled title"; return false; }));
++            Click("ProjectMetadataButton"); Layout(window);
++            Require(Field<bool>(window, "_editorDirty") && p.GetProjectMetadata() == before && p.CanRedo == canRedo
++                && bytes.SequenceEqual(p.GetPackagePartBytes("story/story.xml")), "Cancel resolved an unrelated draft or changed metadata/history");
++            Set(window, "_editorDirty", false); Call(window, "UpdateChrome");
++        });
++        Check("Course metadata rejects stale dialog results without overwriting newer values", () =>
++        {
++            var p = Field<StoryProject>(window, "_project"); var before = p.GetProjectMetadata();
++            Set(window, "_showProjectMetadataDialog", new Func<ProjectMetadataDialog, bool?>(dialog =>
++            {
++                dialog.TitleInput.Text = "Stale title"; dialog.AuthorInput.Text = "Stale author";
++                p.UpdateProjectMetadata("Newer title", "Newer author"); return dialog.TryAccept();
++            }));
++            Click("ProjectMetadataButton"); Layout(window);
++            Require(p.GetProjectMetadata().Title == "Newer title" && p.GetProjectMetadata().Author == "Newer author"
++                && Control<Border>(window, "ErrorBanner").Visibility == Visibility.Visible,
++                "A stale accepted dialog overwrote newer metadata or silently succeeded");
++            p.Undo(); Call(window, "RefreshProject", p.Slides.Single().PartName, null, "", null);
++            Control<Border>(window, "ErrorBanner").Visibility = Visibility.Collapsed;
++            Require(p.GetProjectMetadata() == before && !p.CanUndo, "Stale-dialog fixture did not restore prior metadata/history");
++        });
++        Check("Unsupported metadata disables its edit command and export falls back without changing the package", () =>
++        {
++            var p = Field<StoryProject>(window, "_project"); var metadata = p.GetProjectMetadata(); var original = p.GetPackagePartBytes(metadata.MetadataPartName);
++            var document = XDocument.Parse(Encoding.UTF8.GetString(original).TrimStart('\uFEFF'), LoadOptions.PreserveWhitespace);
++            document.Root!.Add(new XElement(document.Root.Elements().Single(element => element.Name.LocalName == "creator")));
++            p.ApplyPackageChanges(new Dictionary<string, byte[]> { [metadata.MetadataPartName] = new UTF8Encoding(false, true).GetBytes(document.ToString(SaveOptions.DisableFormatting)) }, new Dictionary<string, byte[]>(), []);
++            Call(window, "UpdateChrome"); var pending = p.PendingChanges; var unsupported = p.GetPackagePartBytes(metadata.MetadataPartName);
++            Require(!Control<Button>(window, "ProjectMetadataButton").IsEnabled, "Ambiguous metadata still enabled its edit command");
++            var export = new AccessibleHtmlExportDialog(p, () => null);
++            Require(export.CourseTitleBox.Text == p.Title && p.PendingChanges == pending && unsupported.SequenceEqual(p.GetPackagePartBytes(metadata.MetadataPartName)),
++                "Export fallback invented metadata, changed source/history or lost filename default");
++            export.Close(); p.Undo(); Call(window, "UpdateChrome");
++            Require(Control<Button>(window, "ProjectMetadataButton").IsEnabled && original.SequenceEqual(p.GetPackagePartBytes(metadata.MetadataPartName)), "Undo did not restore exact metadata/capability");
++        });
++        Check("Accessible HTML title defaults to stored metadata and validates before asking for an output folder", () =>
++        {
++            var p = Field<StoryProject>(window, "_project"); var metadata = p.GetProjectMetadata(); var before = p.GetPackagePartBytes(metadata.MetadataPartName);
++            var pending = p.PendingChanges; var canUndo = p.CanUndo; var canRedo = p.CanRedo; var picks = 0;
++            var dialog = new AccessibleHtmlExportDialog(p, () => { picks++; return null; }); dialog.SlideList.SelectAll();
++            Require(dialog.CourseTitleBox.Text == metadata.Title && AutomationProperties.GetName(dialog.CourseTitleBox) == "Accessible HTML course title"
++                && AutomationProperties.GetHelpText(dialog.CourseTitleBox).Contains("does not change", StringComparison.Ordinal), "Export title did not use stored metadata or name its independent scope");
++            dialog.CourseTitleBox.Text = " "; Require(!dialog.ExportButton.IsEnabled && !dialog.TryExport() && picks == 0, "Invalid title prompted for a folder or exported");
++            dialog.CourseTitleBox.Text = "A separate export title";
++            Require(dialog.ExportButton.IsEnabled && !dialog.TryExport() && picks == 1 && dialog.ValidationText.Text.Contains("canceled", StringComparison.OrdinalIgnoreCase), "Valid title did not enable explicit export/cancellation");
++            Require(p.GetProjectMetadata() == metadata && p.PendingChanges == pending && p.CanUndo == canUndo && p.CanRedo == canRedo
++                && before.SequenceEqual(p.GetPackagePartBytes(metadata.MetadataPartName)), "Export title changed stored metadata or package history"); dialog.Close();
++        });
+         Check("New blank slide accepts its first plain notes through the accessible editor", () =>
+         {
+             var p=Field<StoryProject>(window,"_project");var slide=p.Slides.Single();var part=slide.PartName;var before=p.GetPackagePartBytes(part);
+@@ -251,10 +341,11 @@
+             var p=Field<StoryProject>(window,"_project");var slide=p.Slides.Single();var part=slide.PartName;var before=p.GetPackagePartBytes(part);
+             p.CreateObject(slide,new StoryObjectCreationOptions{Type=StoryNewObjectType.TextBox,Name="Export heading",Text="Accessible export heading",X=40,Y=40,Width=360,Height=70});Call(window,"RefreshProject",part,null,"",null);Layout(window);
+             var authored=p.GetPackagePartBytes(part);var pending=p.PendingChanges;var sourceHash=Hash(p.FilePath);var parent=Path.Combine(temporary,"html-export-parent");Directory.CreateDirectory(parent);
+-            var dialog=new AccessibleHtmlExportDialog(p,()=>parent){Owner=window};dialog.BaseNameBox.Text="explicit-accessible-course";dialog.CreatePlayerArchiveCheck.IsChecked=true;dialog.CreateScormCheck.IsChecked=true;dialog.SlideList.SelectAll();Layout(dialog);
++            var dialog=new AccessibleHtmlExportDialog(p,()=>parent){Owner=window};dialog.BaseNameBox.Text="explicit-accessible-course";dialog.CourseTitleBox.Text="Explicit export & course title";dialog.CreatePlayerArchiveCheck.IsChecked=true;dialog.CreateScormCheck.IsChecked=true;dialog.SlideList.SelectAll();Layout(dialog);
+             Require(dialog.ExportButton.IsEnabled&&AutomationProperties.GetName(dialog.SlideList)=="Regular slides to include in accessible HTML export"&&AutomationProperties.GetName(dialog.ExportButton).Contains("verified accessible HTML",StringComparison.OrdinalIgnoreCase)&&AutomationProperties.GetHelpText(dialog.ExportButton).Contains("no browser",StringComparison.OrdinalIgnoreCase)&&dialog.ScopeHelp.Text.Contains("1 slides selected",StringComparison.Ordinal),"Accessible HTML dialog lost explicit scope, fresh-output or no-publish accessibility boundary");
+             Require(dialog.TryExport()&&dialog.CompletedStaticDirectory!=null&&dialog.CompletedPlayerDirectory!=null&&dialog.CompletedPlayerArchive!=null&&dialog.CompletedScormRuntimeDirectory!=null&&dialog.CompletedScormArchive!=null&&Directory.Exists(dialog.CompletedStaticDirectory)&&Directory.Exists(dialog.CompletedPlayerDirectory)&&File.Exists(dialog.CompletedPlayerArchive)&&Directory.Exists(dialog.CompletedScormRuntimeDirectory)&&File.Exists(dialog.CompletedScormArchive),"Explicit HTML workflow did not create all requested fresh verified HTML/player-ZIP/SCORM outputs");
+             var staticVerification=StoryHtmlExportVerifier.Verify(dialog.CompletedStaticDirectory);var playerVerification=StoryHtmlPlayerVerifier.Verify(dialog.CompletedPlayerDirectory);
++            Require(staticVerification.Title=="Explicit export & course title"&&playerVerification.Title==staticVerification.Title,"Explicit export title did not survive static/player generation and independent verification");
+             var portableVerification=StoryHtmlPlayerArchive.Verify(dialog.CompletedPlayerArchive);var scormVerification=StoryScorm12Packaging.VerifyResumeArchive(dialog.CompletedScormArchive);Require(staticVerification.SlideCount==1&&playerVerification.SlideCount==1&&portableVerification.Player.SlideCount==1&&scormVerification.Runtime.ResumePolicy=="static-slide-location-v1"&&scormVerification.Runtime.Runtime.PersistsResumeState&&dialog.ValidationText.Text.Contains("Nothing was launched, uploaded or published",StringComparison.Ordinal)&&authored.SequenceEqual(p.GetPackagePartBytes(part))&&p.PendingChanges==pending&&Hash(p.FilePath)==sourceHash,"Routed HTML/player-ZIP/SCORM export lost scope/resume policy, changed project/source/history or overstated publication");
+             File.Delete(dialog.CompletedScormArchive);Directory.Delete(dialog.CompletedScormRuntimeDirectory,true);File.Delete(dialog.CompletedPlayerArchive);Directory.Delete(dialog.CompletedPlayerDirectory,true);Directory.Delete(dialog.CompletedStaticDirectory,true);dialog.Close();p.Undo();Call(window,"RefreshProject",part,null,"",null);Layout(window);
+             Require(before.SequenceEqual(p.GetPackagePartBytes(part))&&AutomationProperties.GetName(Control<Button>(window,"HtmlExportButton"))=="Export accessible HTML to new local folders","HTML export fixture cleanup failed or toolbar command lacks its accessible identity");
+--- a/tests/project-creation/Program.cs
++++ b/tests/project-creation/Program.cs
+@@ -1,5 +1,6 @@
+ using System.IO.Compression;
+ using System.Security.Cryptography;
++using System.Text;
+ using System.Text.Json;
+ using System.Xml.Linq;
+ using StoryCanvas.Core;
+@@ -14,6 +15,32 @@
+ void Check(string name, Action action) { try { action(); cases.Add(new { name, passed = true }); } catch (Exception e) { failed++; cases.Add(new { name, passed = false, detail = e.ToString() }); } }
+ XDocument Part(StoryProject p, string name) { using var stream = new MemoryStream(p.GetPackagePartBytes(name)); return XDocument.Load(stream); }
+ StoryProject New(StoryNewProjectOptions? options = null) => StoryProject.CreateNew(PathFor(), options ?? new());
++StoryProject MetadataFixture(Action<Dictionary<string, byte[]>, string> mutate)
++{
++    var source = New(); var metadataName = source.GetProjectMetadata().MetadataPartName;
++    using var original = ZipFile.OpenRead(source.FilePath);
++    var parts = original.Entries.ToDictionary(entry => entry.FullName, entry =>
++    { using var stream = entry.Open(); using var copy = new MemoryStream(); stream.CopyTo(copy); return copy.ToArray(); }, StringComparer.Ordinal);
++    mutate(parts, metadataName); var path = PathFor();
++    using (var output = ZipFile.Open(path, ZipArchiveMode.Create))
++        foreach (var pair in parts) { using var stream = output.CreateEntry(pair.Key).Open(); stream.Write(pair.Value); }
++    return StoryProject.Open(path);
++}
++void MutateXml(Dictionary<string, byte[]> parts, string name, Action<XElement> change)
++{
++    using var input = new MemoryStream(parts[name]); var document = XDocument.Load(input, LoadOptions.PreserveWhitespace);
++    change(document.Root!); parts[name] = new UTF8Encoding(false, true).GetBytes(document.ToString(SaveOptions.DisableFormatting));
++}
++void RejectMetadata(Action<Dictionary<string, byte[]>, string> mutate)
++{
++    var project = MetadataFixture(mutate); var original = Hash(project.FilePath);
++    Require(!project.CanEditProjectMetadata(), "Unsupported metadata advertised as editable");
++    var rejected = false;
++    try { project.UpdateProjectMetadata("Changed title", "Changed author"); }
++    catch (Exception error) when (error is NotSupportedException or InvalidDataException or System.Xml.XmlException) { rejected = true; }
++    Require(rejected && !project.IsDirty && !project.CanUndo && !project.CanRedo && Hash(project.FilePath) == original,
++        "Unsupported metadata changed package/history/source or was accepted");
++}
+ 
+ Check("New course is an empty editable widescreen scene with one owned slide", () =>
+ {
+@@ -29,6 +56,173 @@
+     Require(reopened.CanvasWidth == 800 && reopened.CanvasHeight == 1200 && reopened.Slides.Single().Name == "Try <this>" && reopened.Scenes.Single(s => !s.IsQuestionBank).Name == "Start & learn", "Options lost on disk");
+     using var zip = ZipFile.OpenRead(p.FilePath); using var stream = zip.Entries.Single(e => e.FullName.EndsWith(".psmdcp")).Open(); var metadata = XDocument.Load(stream);
+     Require(metadata.Root!.Elements().Single(e => e.Name.LocalName == "creator").Value == "A. García & Co." && metadata.Root.Elements().Single(e => e.Name.LocalName == "title").Value == "Learning & <practice>", "Metadata not encoded/trimmed correctly");
++});
++Check("Stored course metadata edits paired author fields in one exact Undo step and preserves source and other parts", () =>
++{
++    var p = New(); var stored = p.GetProjectMetadata(); var originalHash = Hash(p.FilePath); var fileTitle = p.Title;
++    using var zip = ZipFile.OpenRead(p.FilePath);
++    var before = zip.Entries.ToDictionary(entry => entry.FullName, entry => p.GetPackagePartBytes(entry.FullName), StringComparer.Ordinal);
++    Require(p.CanEditProjectMetadata() && stored.Title == "Untitled course" && stored.Author == "", "New metadata not mapped");
++    p.UpdateProjectMetadata("  Learning & <practice>  ", " A. García & Co. ");
++    Require(p.GetProjectMetadata() == (stored with { Title = "Learning & <practice>", Author = "A. García & Co." })
++        && p.Title == fileTitle && p.CanUndo && p.IsDirty, "Stored metadata, filename-derived title or history wrong");
++    foreach (var pair in before.Where(pair => pair.Key != stored.MetadataPartName && pair.Key != "story/story.xml"))
++        Require(pair.Value.SequenceEqual(p.GetPackagePartBytes(pair.Key)), "Unowned part changed: " + pair.Key);
++    var author = Part(p, "story/story.xml").Root!.Elements().Single(e => e.Name.LocalName == "propLst")
++        .Elements().Single(e => (string?)e.Attribute("id") == "18");
++    Require(author.Value == "A. García & Co.", "Native author did not change with core-properties creator");
++    var output = PathFor(); p.SaveCopy(output); var reopened = StoryProject.Open(output);
++    Require(reopened.GetProjectMetadata() == p.GetProjectMetadata() && Hash(p.FilePath) == originalHash, "Save Copy lost stored metadata or changed source");
++    p.Undo(); Require(!p.CanUndo && p.CanRedo && p.GetProjectMetadata() == stored, "Metadata required more than one Undo");
++    foreach (var pair in before) Require(pair.Value.SequenceEqual(p.GetPackagePartBytes(pair.Key)), "Undo lost exact part bytes: " + pair.Key);
++    p.Redo(); Require(p.GetProjectMetadata().Author == "A. García & Co." && !p.CanRedo, "Redo did not restore paired metadata");
++});
++Check("Title-only metadata preserves story bytes and unchanged input preserves Redo", () =>
++{
++    var p = New(); var story = p.GetPackagePartBytes("story/story.xml"); var metadata = p.GetProjectMetadata();
++    p.UpdateProjectMetadata("Changed title", "");
++    Require(story.SequenceEqual(p.GetPackagePartBytes("story/story.xml")), "Title-only edit changed native author/project XML");
++    p.Undo(); p.UpdateProjectMetadata("  " + metadata.Title + "  ", metadata.Author);
++    Require(!p.CanUndo && p.CanRedo && !p.IsDirty, "Trimmed no-op consumed or added history");
++    p.Redo(); Require(p.GetProjectMetadata().Title == "Changed title", "No-op lost prior Redo target");
++});
++Check("Author can be cleared with exact history and unrelated metadata lexemes retained", () =>
++{
++    var p = MetadataFixture((parts, name) =>
++    {
++        var text = new UTF8Encoding(false, true).GetString(parts[name]);
++        text = text.Replace("<dc:creator />", "<dc:creator></dc:creator>", StringComparison.Ordinal)
++            .Replace("<dc:creator/>", "<dc:creator></dc:creator>", StringComparison.Ordinal);
++        text = text.Replace("</coreProperties>", "<!--kept comment--><?kept data?><future:opaque xmlns:future='urn:future' a='&amp;'>Keep &#x41;</future:opaque></coreProperties>", StringComparison.Ordinal);
++        parts[name] = new UTF8Encoding(false, true).GetBytes(text);
++    });
++    var name = p.GetProjectMetadata().MetadataPartName; var before = p.GetPackagePartBytes(name);
++    p.UpdateProjectMetadata("Untitled course", "Author"); var changed = Encoding.UTF8.GetString(p.GetPackagePartBytes(name));
++    var source = Encoding.UTF8.GetString(before);
++    Require(changed == source.Replace("<dc:creator></dc:creator>", "<dc:creator>Author</dc:creator>", StringComparison.Ordinal), "Unknown fields, timestamps, comments or XML lexemes changed");
++    p.UpdateProjectMetadata("Untitled course", "");
++    Require(p.GetProjectMetadata().Author == "" && Part(p, "story/story.xml").Descendants().Single(e => e.Name.LocalName == "prop" && (string?)e.Attribute("id") == "18").Value == "", "Clearing author did not clear both owned values");
++    p.Undo(); Require(p.GetProjectMetadata().Author == "Author", "Undo did not restore cleared author");
++    p.Undo(); Require(before.SequenceEqual(p.GetPackagePartBytes(name)) && !p.CanUndo, "Undo lost original metadata bytes");
++});
++Check("Metadata accepts self-closing qualified fields and exact content-type override", () =>
++{
++    var p = MetadataFixture((parts, name) =>
++    {
++        MutateXml(parts, name, root => { root.Elements().Single(e => e.Name.LocalName == "creator").RemoveNodes(); });
++        MutateXml(parts, "[Content_Types].xml", root =>
++        { root.Elements().Where(e => (string?)e.Attribute("Extension") == "psmdcp").Remove(); root.Add(new XElement(root.Name.Namespace + "Override", new XAttribute("PartName", "/" + name), new XAttribute("ContentType", "application/vnd.openxmlformats-package.core-properties+xml"))); });
++    });
++    Require(p.CanEditProjectMetadata(), "Exact metadata override or empty creator not mapped");
++    var before = p.GetPackagePartBytes(p.GetProjectMetadata().MetadataPartName);
++    p.UpdateProjectMetadata("日本語 & <title>", "Renée");
++    Require(p.GetProjectMetadata().Title == "日本語 & <title>" && p.GetProjectMetadata().Author == "Renée", "Unicode/escaping or self-closing field expansion failed");
++    p.Undo(); Require(before.SequenceEqual(p.GetPackagePartBytes(p.GetProjectMetadata().MetadataPartName)), "Empty field Undo changed source spelling");
++});
++Check("Metadata retains UTF-16 byte order and alternate namespace prefixes through save and Undo", () =>
++{
++    foreach (var bigEndian in new[] { false, true })
++    {
++        var encoding = new UnicodeEncoding(bigEndian, true, true);
++        var p = MetadataFixture((parts, name) =>
++        {
++            var text = Encoding.UTF8.GetString(parts[name]).TrimStart('\uFEFF')
++                .Replace("encoding=\"utf-8\"", "encoding=\"utf-16\"", StringComparison.Ordinal)
++                .Replace("xmlns:dc=", "xmlns:metadata=", StringComparison.Ordinal)
++                .Replace("<dc:", "<metadata:", StringComparison.Ordinal).Replace("</dc:", "</metadata:", StringComparison.Ordinal);
++            parts[name] = [.. encoding.GetPreamble(), .. encoding.GetBytes(text)];
++        });
++        var name = p.GetProjectMetadata().MetadataPartName; var before = p.GetPackagePartBytes(name);
++        p.UpdateProjectMetadata("Unicode 日本語", "Renée"); var bytes = p.GetPackagePartBytes(name);
++        Require(bytes.AsSpan().StartsWith(encoding.GetPreamble()) && encoding.GetString(bytes, 2, bytes.Length - 2).Contains("<metadata:title>Unicode 日本語</metadata:title>", StringComparison.Ordinal), "UTF-16 byte order or qualified lexical spelling changed");
++        var output = PathFor(); p.SaveCopy(output); Require(StoryProject.Open(output).GetProjectMetadata().Author == "Renée", "UTF-16 metadata failed save/reopen");
++        p.Undo(); Require(before.SequenceEqual(p.GetPackagePartBytes(name)), "UTF-16 Undo did not restore exact source bytes");
++    }
++});
++Check("Metadata rejects invalid input without consuming existing history", () =>
++{
++    var p = New(); p.UpdateProjectMetadata("One valid edit", "Author"); p.Undo();
++    foreach (var (title, author) in new[] { (" ", ""), (new string('x', 256), ""), ("Title", new string('x', 256)), (new string(' ', 1024) + "Title", ""), ("Title", new string(' ', 1025)), ("bad\nname", ""), ("Title", "bad\u0001name"), (null!, "Author"), ("Title", null!) })
++    {
++        Reject(() => p.UpdateProjectMetadata(title, author));
++        Require(!p.IsDirty && !p.CanUndo && p.CanRedo && p.GetProjectMetadata().Title == "Untitled course", "Invalid metadata mutated package/history");
++    }
++});
++Check("Metadata rejects duplicate, rich, foreign and missing owned fields before any mutation", () =>
++{
++    foreach (var field in new[] { "title", "creator" })
++    {
++        RejectMetadata((parts, name) => MutateXml(parts, name, root => root.Add(new XElement(root.Elements().Single(e => e.Name.LocalName == field)))));
++        RejectMetadata((parts, name) => MutateXml(parts, name, root => root.Elements().Single(e => e.Name.LocalName == field).Add(new XElement("rich", "content"))));
++        RejectMetadata((parts, name) => MutateXml(parts, name, root => root.Elements().Single(e => e.Name.LocalName == field).Name = XName.Get(field, "urn:foreign")));
++        RejectMetadata((parts, name) => MutateXml(parts, name, root => root.Elements().Single(e => e.Name.LocalName == field).Remove()));
++        RejectMetadata((parts, name) => MutateXml(parts, name, root => root.Elements().Single(e => e.Name.LocalName == field).ReplaceNodes(new XCData("Opaque field"))));
++    }
++    RejectMetadata((parts, name) => MutateXml(parts, "story/story.xml", root => root.Elements().Single(e => e.Name.LocalName == "propLst").Elements().Single(e => (string?)e.Attribute("id") == "18").Value = "Different author"));
++    RejectMetadata((parts, name) => MutateXml(parts, "story/story.xml", root => root.Elements().Single(e => e.Name.LocalName == "propLst").Add(new XElement("prop", new XAttribute("id", "18")))));
++});
++Check("Metadata rejects external, duplicate and noncanonical relationship ownership", () =>
++{
++    const string type = "http://schemas.openxmlformats.org/package/2006/relationships/metadata/core-properties";
++    foreach (var target in new[] { "../package/services/metadata/core-properties/missing.psmdcp", "/package/services/metadata/core-properties/%61.psmdcp", "https://example.invalid/a.psmdcp", "/package/services/metadata/core-properties/missing.psmdcp" })
++        RejectMetadata((parts, _) => MutateXml(parts, "_rels/.rels", root => root.Elements().Single(e => (string?)e.Attribute("Type") == type).SetAttributeValue("Target", target)));
++    RejectMetadata((parts, _) => MutateXml(parts, "_rels/.rels", root => root.Elements().Single(e => (string?)e.Attribute("Type") == type).SetAttributeValue("TargetMode", "External")));
++    RejectMetadata((parts, _) => MutateXml(parts, "_rels/.rels", root => root.Add(new XElement(root.Elements().Single(e => (string?)e.Attribute("Type") == type)))));
++    RejectMetadata((parts, _) => MutateXml(parts, "_rels/.rels", root => root.Elements().First(e => (string?)e.Attribute("Type") != type).SetAttributeValue("Id", (string?)root.Elements().Single(e => (string?)e.Attribute("Type") == type).Attribute("Id"))));
++    RejectMetadata((parts, name) => MutateXml(parts, "_rels/.rels", root => root.Add(new XElement(root.Name.Namespace + "Relationship", new XAttribute("Id", "OtherOwner"), new XAttribute("Type", "unmapped-owner"), new XAttribute("Target", "./" + name)))));
++});
++Check("Metadata rejects missing, duplicate and incorrect effective content-type declarations", () =>
++{
++    RejectMetadata((parts, _) => MutateXml(parts, "[Content_Types].xml", root => root.Elements().Where(e => (string?)e.Attribute("Extension") == "psmdcp").Remove()));
++    RejectMetadata((parts, _) => MutateXml(parts, "[Content_Types].xml", root => root.Add(new XElement(root.Elements().Single(e => (string?)e.Attribute("Extension") == "psmdcp")))));
++    RejectMetadata((parts, _) => MutateXml(parts, "[Content_Types].xml", root => root.Elements().Single(e => (string?)e.Attribute("Extension") == "psmdcp").SetAttributeValue("ContentType", "application/octet-stream")));
++    RejectMetadata((parts, name) => MutateXml(parts, "[Content_Types].xml", root => root.Add(new XElement(root.Name.Namespace + "Override", new XAttribute("PartName", "/" + name), new XAttribute("ContentType", "application/octet-stream")))));
++    RejectMetadata((parts, name) => MutateXml(parts, "[Content_Types].xml", root => root.Add(new XElement(root.Name.Namespace + "Override", new XAttribute("PartName", "/%70" + name[1..]), new XAttribute("ContentType", "application/vnd.openxmlformats-package.core-properties+xml")))));
++});
++Check("Oversized metadata stays preserved and noneditable while raw field limits remain exact", () =>
++{
++    RejectMetadata((parts, name) => MutateXml(parts, name, root => root.Add(new XElement("opaque", new string('x', 256 * 1024)))));
++    var p = New(); var before = p.GetProjectMetadata();
++    p.UpdateProjectMetadata(new string(' ', 1023) + "T", new string(' ', 1024));
++    Require(p.GetProjectMetadata().Title == "T" && p.GetProjectMetadata().Author == "", "Exact raw input boundary was rejected or not trimmed");
++    p.Undo(); Require(p.GetProjectMetadata() == before && !p.CanUndo && p.CanRedo, "Raw boundary edit lost atomic history");
++});
++Check("Oversized metadata control parts refuse editing before loading their XML", () =>
++{
++    foreach (var (name, bound) in new[] { ("_rels/.rels", 256 * 1024), ("[Content_Types].xml", 4 * 1024 * 1024) })
++        RejectMetadata((parts, _) => MutateXml(parts, name, root => root.Add(new XComment(new string('x', bound)))));
++});
++Check("Metadata at the exact byte bound rejects growth atomically and permits a smaller edit", () =>
++{
++    var p = MetadataFixture((parts, name) =>
++    {
++        var text = Encoding.UTF8.GetString(parts[name]); var padding = 256 * 1024 - parts[name].Length - 7;
++        Require(padding > 0, "Fixture unexpectedly exceeds metadata bound");
++        text = text.Replace("</coreProperties>", "<!--" + new string('x', padding) + "--></coreProperties>", StringComparison.Ordinal);
++        parts[name] = new UTF8Encoding(false, true).GetBytes(text);
++    });
++    var stored = p.GetProjectMetadata(); var before = p.GetPackagePartBytes(stored.MetadataPartName); var hash = Hash(p.FilePath);
++    Require(before.Length == 256 * 1024 && p.CanEditProjectMetadata(), "Exact metadata bound was not admitted");
++    var rejected = false; try { p.UpdateProjectMetadata(new string('T', 255), "Author"); } catch (NotSupportedException) { rejected = true; }
++    Require(rejected && !p.IsDirty && !p.CanUndo && !p.CanRedo && before.SequenceEqual(p.GetPackagePartBytes(stored.MetadataPartName))
++        && Hash(p.FilePath) == hash, "Over-bound output changed one owned part/history/source before rejection");
++    p.UpdateProjectMetadata("T", ""); Require(p.CanEditProjectMetadata() && p.GetProjectMetadata().Title == "T", "Smaller metadata edit at bound failed");
++    p.Undo(); Require(before.SequenceEqual(p.GetPackagePartBytes(stored.MetadataPartName)) && !p.CanUndo, "Byte-bound Undo lost original metadata");
++});
++Check("Explicit accessible export title is detached, bounded and keeps the legacy filename default", () =>
++{
++    var p = New(new() { Title = "Stored course title", Author = "Author" }); var stored = p.GetProjectMetadata();
++    var sourceHash = Hash(p.FilePath); var before = p.GetPackagePartBytes(stored.MetadataPartName);
++    var descriptions = new Dictionary<StoryHtmlDescriptionKey, string>(); var scope = p.Slides.ToArray();
++    Func<IReadOnlyList<StorySlide>, IReadOnlyDictionary<StoryHtmlDescriptionKey, string>, StoryHtmlExportPlan> legacyPlanner = p.CreateAccessibleHtmlExportPlan;
++    Require(legacyPlanner(scope, descriptions).Title == p.Title, "Original two-argument method-group contract changed");
++    Require(p.CreateAccessibleHtmlExportPlan(scope, descriptions).Title == p.Title, "Existing Core caller filename default changed");
++    Require(p.CreateAccessibleHtmlExportPlan(scope, descriptions, "  Export & <title>  ").Title == "Export & <title>", "Explicit title not trimmed/preserved in detached plan");
++    Require(p.CreateAccessibleHtmlExportPlan(scope, descriptions, new string(' ', 1023) + "T").Title == "T", "Exact raw export-title boundary was rejected");
++    foreach (var invalid in new[] { " ", new string('x', 256), new string(' ', 1024) + "Title", "bad\nname", "bad\u0001name" })
++        Reject(() => p.CreateAccessibleHtmlExportPlan(scope, descriptions, invalid));
++    Require(p.GetProjectMetadata() == stored && before.SequenceEqual(p.GetPackagePartBytes(stored.MetadataPartName))
++        && !p.IsDirty && !p.CanUndo && !p.CanRedo && Hash(p.FilePath) == sourceHash, "Export title planning changed metadata, history or source");
+ });
+ Check("Separate courses receive disjoint project, scene, slide and timeline identities", () =>
+ {
+@@ -96,6 +290,7 @@
+     { using var reader = new StreamReader(entry.Open()); var text = reader.ReadToEnd(); Require(!text.Contains("Jason") && !text.Contains("native-blank-reference") && !text.Contains(Path.GetDirectoryName(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile))!), "Captured development metadata leaked: " + entry.FullName); }
+ });
+ 
++if (failed == 0) Directory.Delete(temporary, true);
+ var report = new { timestamp_utc = DateTimeOffset.UtcNow, core_sha256 = Hash(typeof(StoryProject).Assembly.Location), passed = cases.Count - failed, failed, cases,
+     scope = "Independent Core/package and real filesystem checks. Native acceptance is a separate UI gate." };
+ Directory.CreateDirectory(Path.Combine(root, "docs")); File.WriteAllText(Path.Combine(root, "docs/project-creation-v016-check-results.json"), JsonSerializer.Serialize(report, new JsonSerializerOptions { WriteIndented = true }));

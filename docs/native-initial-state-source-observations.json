@@ -1,0 +1,56 @@
+{
+  "native_version": "Storyline360 x64 3.130.39111.0",
+  "object_id": "a80a598c-447e-4564-98be-572bd5e2ebda",
+  "observations": [
+    {
+      "file": "native-layer-duplicate-roundtrip.story",
+      "sha256": "5E53B6BEA57E3F6E006594859FEDCA999E9E340DC7F7731E9CC83381ABB3D599",
+      "initial_state": "",
+      "edit_context": "Normal",
+      "timeline": {
+        "g": "bea0e44b-bf6e-4cf5-bf71-fe6d2a21c2d1",
+        "verG": "15a68d6d-3eef-4cd0-98cc-9e323c924438",
+        "cur": "0",
+        "min": "5000",
+        "visible": "true",
+        "hideAll": "false"
+      },
+      "states": "<stateLst />"
+    },
+    {
+      "file": "native-initial-hidden-reference.story",
+      "sha256": "071F22B94E4EF2A176DF4DF439A5D7C387CD693C1CB6CCA777E36BDC9EBFBC77",
+      "initial_state": "Hidden",
+      "edit_context": "Normal",
+      "timeline": {
+        "g": "bea0e44b-bf6e-4cf5-bf71-fe6d2a21c2d1",
+        "verG": "15a68d6d-3eef-4cd0-98cc-9e323c924438",
+        "cur": "0",
+        "min": "5000",
+        "visible": "true",
+        "hideAll": "false"
+      },
+      "states": "<stateLst />"
+    },
+    {
+      "file": "native-initial-normal-reference.story",
+      "sha256": "EE4DA0B52E0A421865B2BFAC5EF3B61CCEFCB02A72BE0DDCCCB28F811FA08B96",
+      "initial_state": "Normal",
+      "edit_context": "Normal",
+      "timeline": {
+        "g": "bea0e44b-bf6e-4cf5-bf71-fe6d2a21c2d1",
+        "verG": "15a68d6d-3eef-4cd0-98cc-9e323c924438",
+        "cur": "0",
+        "min": "5000",
+        "visible": "true",
+        "hideAll": "false"
+      },
+      "states": "<stateLst />"
+    }
+  ],
+  "hidden_reference_reopened_and_initial_state_UI_confirmed": true,
+  "normal_reference_saved_and_closed": true,
+  "normal_reference_reopened": false,
+  "source_acceptance_only": true,
+  "notes": "Default Normal uses empty initState; explicitly selected Normal writes Normal; Hidden uses Hidden. All retain editCtx Normal, empty stateLst and unchanged tmProps.visible=true. Editor displays editable Normal appearance. Saving also regenerates verG/default background caches; no whole-package equivalence claim."
+}

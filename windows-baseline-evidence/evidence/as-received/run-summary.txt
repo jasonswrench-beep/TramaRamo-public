@@ -1,0 +1,45 @@
+﻿
+PackageHistoryChecks                       exit=0 passed=122 failed=0 seconds=93
+InitialStateChecks                         exit=1 passed=52 failed=2 seconds=45
+    FAIL: One complete mapped state duplicates with fresh local identities and shared resources
+    FAIL: One closed custom state renames without rewriting artwork, identities or sibling states
+StoryCanvas.InitialStateChecks             exit=1 passed=8 failed=2 seconds=7
+    FAIL: Stored-state Delete control removes one exact unreferenced block and clears its preview
+    FAIL: Custom-state Rename control updates the exact name and retains its authoring preview
+GroupChecks                                exit=0 passed=45 failed=0 seconds=24
+StoryCanvas.LayerCreationChecks            exit=0 passed=26 failed=0 seconds=6
+StoryCanvas.NewProjectChecks               exit=1 passed=36 failed=5 seconds=35
+    FAIL: Independent preview runs stored Number equality navigation only after explicit opt-in
+    FAIL: Independent preview runs stored automatic advance only after explicit opt-in
+    FAIL: Independent preview routes only explicit accessible mapped object Number actions
+    FAIL: Accessible HTML export route writes and independently verifies only fresh explicit local folders
+    FAIL: Independent preview opt-in dispatches only the closed relative subset and surfaces rejection
+LegacyOleChecks                            exit=0 passed=8 failed=0 seconds=1
+LayerCreationChecks                        exit=0 passed=60 failed=0 seconds=117
+ProjectCreationChecks                      exit=0 passed=11 failed=0 seconds=3
+PortableImageResourceChecks                exit=0 passed=58 failed=0 seconds=1
+PortableClipboardChecks                    exit=0 passed=18 failed=0 seconds=1
+StoryCanvas.ImageResourceChecks            exit=0 passed=15 failed=0 seconds=3
+StoryCanvas.SlideTabChecks                 exit=0 passed=11 failed=0 seconds=4
+CourseStructureChecks                      exit=0 passed=48 failed=0 seconds=27
+StoryCanvas.CourseStructureChecks          exit=0 passed=6 failed=0 seconds=3
+SlideCreationChecks                        exit=0 passed=48 failed=0 seconds=90
+StoryCanvas.SlideCreationChecks            exit=0 passed=9 failed=0 seconds=5
+CourseOrganizationChecks                   exit=0 passed=53 failed=0 seconds=44
+StoryCanvas.CourseOrganizationChecks       exit=0 passed=8 failed=0 seconds=3
+ClipboardImageChecks                       exit=0 passed=45 failed=0 seconds=23
+ObjectCreationChecks                       exit=0 passed=41 failed=0 seconds=27
+TextAuthoringChecks                        exit=0 passed=44 failed=0 seconds=26
+ObjectArrangementChecks                    exit=0 passed=41 failed=0 seconds=26
+ObjectStructureChecks                      exit=0 passed=45 failed=0 seconds=45
+ObjectClipboardChecks                      exit=0 passed=45 failed=0 seconds=28
+PackagePartChecks                          exit=0 passed=10 failed=0 seconds=1
+PackageWriterChecks                        exit=0 passed=800 failed=0 seconds=1
+SaveReliabilityChecks                      exit=0 passed=9 failed=0 seconds=1
+StoryCanvas.ArrangementChecks              exit=0 passed=29 failed=0 seconds=21
+StoryCanvas.AuthoringChecks                exit=0 passed=8 failed=0 seconds=5
+StoryCanvas.DesktopChecks                  exit=0 passed=24 failed=0 seconds=8
+StoryCanvas.FlowChecks                     exit=0 passed=18 failed=0 seconds=6
+StoryCanvas.CreationChecks                 exit=0 passed=7 failed=0 seconds=5
+ReleaseInventoryChecks                     exit=0 passed=29 failed=0 seconds=3
+TOTAL passed=1837 failed=9

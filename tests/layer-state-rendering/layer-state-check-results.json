@@ -1,0 +1,30 @@
+[
+  {
+    "check": "Synthetic initial-state and read-only contracts",
+    "passed": true,
+    "cases": [
+      "default Normal",
+      "explicit Normal",
+      "explicit Hidden",
+      "explicit Hover",
+      "missing defG",
+      "unknown state",
+      "direct authored text",
+      "local coordinates",
+      "byte-identical no-op save"
+    ]
+  },
+  {
+    "check": "Call Center Scenario 2 source",
+    "passed": true,
+    "HideBaseObjects": true,
+    "Id": "cb42af6a-9ffd-422d-8700-073f57c6a68e",
+    "child": "b5654d8c-b9a2-4f91-80c6-2c6aa4a29de0",
+    "Text": "PLAY",
+    "FillColor": "#FF1888E7",
+    "Geometry": "pill",
+    "font": "Open Sans",
+    "size": 20,
+    "sourceSha256": "A6E32AA862A3DA1522C8963BE2C8AD408623BE62B63B677BFE746264BD908909"
+  }
+]
