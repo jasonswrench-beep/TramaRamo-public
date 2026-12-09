@@ -1,5 +1,43 @@
 # StoryCanvas build run log
 
+## Cross-platform interface, step 2: the read-only slide stage (Claude Code, Windows)
+
+- **What:** choosing a slide now draws it. `SlideStage` (`src/TramaRamo.Desktop/SlideStage.cs`) ports the display half of the WPF stage (`MainWindow.Rendering.cs`): background colour and picture, inherited and own objects, a chosen layer (with Hide base objects and layer backgrounds), state artwork, rectangles, rounded rectangles, pills, ellipses, lines, gradients, rotation, flips, opacity, choice glyphs, and text with the same paragraph, run, wrap, anchoring and opt-in shrink rules. Each object is named for screen readers ("slide object", as in WPF round 73). Layer chooser, Fit, 100%, zoom in and out above the stage. Read-only: selection, dragging and resizing come with the editing step.
+- **Pictures:** `PreviewImages` keeps the WPF rules (security review T-M2 and N1): a signature and a matching picture extension, at most 16 megapixels by the header (PNG, JPEG, GIF and BMP headers are read before any decode), at most 4096 pixels on a side, one decode at a time off the interface thread, and a 512 MiB session budget with a placeholder beyond it. EMF/WMF metafiles have no cross-platform decoder and show a "Vector picture … not shown" placeholder; the WPF stage still draws them through GDI+. These helpers are copies of the WPF ones, not shared: moving them to Core would change the WPF app.
+- **Checks (Windows):** `TramaRamo.DesktopShellChecks` 42 of 42 (39 old plus 3): the picture rules on bytes made in the check; a new course's slide at the course size, zoom, fit, the stage's screen-reader name, and hiding on a scene; and in every corpus course every slide on its base layer and on each of its layers. That is 644 slides and 625 layers: 18,715 objects drawn in Core's order at their stored bounds, 6,775 with their text, 5,016 pictures, and 94 placeholders, all vector. A planted defect (no text drawn) failed 28 checks. Build 0 warnings; corpus 30/30; tl4 0.
+- **Compared with WPF:** a scratch WPF tool measured the WPF stage's text for three corpus slides; font sizes and line breaks match. Skia renders of four slides (in the validation folder) match Storyline's stored thumbnails in layout. The imported "Content Placeholder" boxes in two corpus courses draw larger than Storyline shows them. Core reads them as no-autofit at 16 and 19 pt, and the WPF stage draws them the same size, so this is a shared Core limitation, not one the port added.
+- **Evidence:** `round12-stage-20261208-171830` (builds, check logs, the planted-defect run, renders, and both scratch tools).
+
+## Cross-platform interface, step 1b: the async dialog pattern, and the Caption tracks viewer (Claude Code, Windows)
+
+- **Why:** every later dialog port depends on how Avalonia's async `ShowDialog` is shown and tested, so the handoff put this first.
+- **Pattern:** `TramaDialog<TResult>` reports its answer through `Completion` (Accept, Cancel, Escape or closing the window); one `internal Func<TDialog, Task<TResult>>` seam per dialog, default `ShowModalAsync(this)`; `MainWindow.RunDialogAsync` shows one dialog at a time and returns focus to the opener; dialogs open focused on `InitialFocus` or the first control. Written up in `docs/avalonia-dialog-pattern.md`.
+- **First dialog:** `CaptionTracksDialog`, ported from WPF, behind a new Caption tracks… button that is enabled once a course is open. It is read-only and never changes the course.
+- **Test harness fix:** `HeadlessUnitTestSession.Dispatch(async () => ...)` binds to `Dispatch<Task>` and completes at the first `await`, so the step 1 checks never waited for their later assertions. Every check now runs through `OnUi`, which waits for the whole body. A planted failure after an `await` passed with the old form and fails with the new one.
+- **Checks (Windows):** `TramaRamo.DesktopShellChecks` 39 of 39 (33 old, now fully awaited, plus 4 pattern checks and 2 caption checks). None of the 27 corpus courses Core opens has caption tracks, so the non-empty viewer runs on a fixture course with one WebVTT and one SRT track. Corpus 30/30; tl4 0. WPF app and Core unchanged, so no full run.
+
+## macOS: Core's upward link checks trust only Apple's /var, /tmp and /etc links (Claude Code, Windows)
+
+- **Why:** Jason's first Mac run (2026-12-08, Apple silicon, .NET 10.0.404, kit `ae95255`) built every suite. Two suites differed from Windows: LegacyOleChecks (6 cases) and ReleaseInventoryChecks (25 cases) refused "a symbolic link or reparse point". Core walks up each path and refuses any link. On macOS every user's temp folder sits under /var, which Apple ships as a link to /private/var, so all temp work failed. The new interface's non-corpus checks passed on the Mac.
+- **Fix:** new `StoryPathLinks.IsUntrustedLink`, used by all 18 upward walks in Core (17 loops plus `EnsureRealPath`). On macOS it trusts exactly /var, /tmp and /etc, and only while they point to /private/<same>. Every other link still stops the walk, on every platform. Checks on a file or a folder's own contents are unchanged and strict.
+- **Test:** ReleaseInventoryChecks gains "A linked folder above the release still rejects; only the macOS system links are trusted". A folder reached through a link someone created is refused. On macOS, a release folder below /tmp is inventoried.
+- **Checks (Windows):** full run, 34 of 34 suites; corpus 30/30; tl4 0. The Mac rerun is with Jason.
+
+## Cross-platform interface, step 1: Avalonia shell that opens a course read-only (Claude Code, Windows)
+
+- **Why:** Jason wants a Mac version. The WPF interface is Windows-only; Core targets plain `net10.0` and has no Windows ties. Decision (2026-12-08): one Avalonia interface, built beside WPF, which it replaces on both platforms once it matches. Assessment: `mac-portMAC-INTERFACE-ASSESSMENT.md` in the validation folder.
+- **Added:** `src/TramaRamo.Desktop` (Avalonia 12.2.1, Fluent theme, code-built like the WPF app, brand palette). It opens a `.story` through `StoryProject.Open` on a worker thread and shows scenes and slides with each slide's counts and notes. Polite live status line, Ctrl+O / Cmd+O, a `_pickStoryFile` test seam. It never saves. `tests/TramaRamo.DesktopShellChecks` (Avalonia.Headless) opens copies of all 30 corpus courses and compares the tree with Core.
+- **Packages:** MIT licensed, from nuget.org into the checkout's `.nuget-packages`, pinned by `packages.lock.json`. `Avalonia.BuildServices` (Avalonia's build-time usage data) is referenced with `ExcludeAssets="all"`, so no build sends anything. Builds also set `AVALONIA_TELEMETRY_OPTOUT=1`.
+- **Checks:** 0 warnings. DesktopShellChecks 33 of 33: 27 courses match Core exactly, and the 3 legacy binary courses show Core's refusal and open nothing. Every copy is byte-identical afterwards. A live launch on Windows shows the window and its UI Automation tree and closes with exit 0. Corpus 30/30.
+- **Not in Build.ps1 or Validate-0.24.ps1 yet:** the Windows release is still the WPF app, so the release gate is unchanged.
+
+## Release 1.0.0 signed on Windows: TramaRamo-1.0.0-x64.msi built and verified (Claude Code, Windows)
+
+- **Run:** Jason's second run of the signed-release file (2026-12-08 07:47 local) built v1.0.0 (`66d9de8`) and signed TramaRamo.exe, TramaRamo.dll, TramaRamo.Core.dll and the MSI with Azure Artifact Signing. Verify-SignedRelease.ps1 passed and the release gate passed before and after.
+- **Result:** `TramaRamo-1.0.0-x64.msi`, 970,752 bytes, SHA-256 `be9417aa956298c0f25f966f5954bb00bfc768845cb73b1889b4a1a5760a538d`; ProductCode `8d48aa98-83c3-40bd-837f-2af35600f7c0`, PackageCode `57fd49d2-eb26-4b8b-88f7-7bf463f9b5ab`. Signer `CN=Jason Wrench`, timestamped by the Microsoft Public RSA Time Stamping Authority.
+- **Checked afterwards:** all four signatures Valid with the expected signer and a timestamp; the MSI hash matches its `.sha256.txt`; the release worktree is clean at tag v1.0.0. The identity ledger gains the 1.0.0 entry (the five fields the ledger allows, from the build's `ledger-entry.json`) in this commit, after the tag; the tag stays on `66d9de8`. ReleaseInventoryChecks now plans its WiX-source check at 255.255.65535, the highest MSI version, so it stays newer than every recorded release.
+- **Not done:** nothing installed, published or pushed.
+
 ## MSI lock fix on Windows: the read-back no longer holds the MSI open (Claude Code, Windows)
 
 - **Why:** Jason's first signed run (2026-12-08) signed TramaRamo.exe, TramaRamo.dll and TramaRamo.Core.dll with Azure Artifact Signing, then signtool failed three times on the MSI: "The file is being used by another process". The read-back released the database but not its views and records, which kept the MSI open.

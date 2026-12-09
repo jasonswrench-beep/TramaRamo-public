@@ -3,5 +3,13 @@
   "status": "planning-history-not-installer",
   "product_name": "TramaRamo",
   "upgrade_code": "e6d17f93-2b57-4426-943d-3bb7775fdf60",
-  "releases": []
+  "releases": [
+    {
+      "version": "1.0.0",
+      "product_code": "8d48aa98-83c3-40bd-837f-2af35600f7c0",
+      "package_code": "57fd49d2-eb26-4b8b-88f7-7bf463f9b5ab",
+      "payload_inventory_sha256": "3BE5A5DA328637FD0B3847E8A57100AA7055C62CC2175BD71AE3B662315AB438",
+      "component_manifest_sha256": "BB19E859332B200878B1D3D2B24ABFAE56623A41E477B81A7725104C0A382C65"
+    }
+  ]
 }

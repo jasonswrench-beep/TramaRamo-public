@@ -141,7 +141,7 @@ public static partial class StoryRecoveryCatalog
             || File.Exists(trash))
             throw new IOException("Recovery quarantine must use the app-owned StoryCanvas/RecoveryTrash sibling.");
         for (DirectoryInfo? parent = new(storyCanvas); parent != null; parent = parent.Parent)
-            if ((parent.Attributes & FileAttributes.ReparsePoint) != 0)
+            if (StoryPathLinks.IsUntrustedLink(parent))
                 throw new IOException("Recovery quarantine cannot traverse a symbolic link or reparse point.");
         if (Directory.Exists(trash) && (new DirectoryInfo(trash).Attributes & FileAttributes.ReparsePoint) != 0)
             throw new IOException("The recovery quarantine root is a symbolic link or reparse point.");

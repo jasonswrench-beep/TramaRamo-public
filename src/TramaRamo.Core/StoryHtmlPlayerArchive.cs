@@ -173,7 +173,7 @@ public static class StoryHtmlPlayerArchive
     private static void RejectReparseAncestors(string path)
     {
         for (DirectoryInfo? current = new(Path.GetFullPath(path)); current != null; current = current.Parent)
-            if ((current.Attributes & FileAttributes.ReparsePoint) != 0)
+            if (StoryPathLinks.IsUntrustedLink(current))
                 throw new IOException("Player archive work cannot traverse a symbolic link or reparse point.");
     }
 

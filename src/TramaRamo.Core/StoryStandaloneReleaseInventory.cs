@@ -165,7 +165,7 @@ public static partial class StoryStandaloneRelease
         for (DirectoryInfo? item = new(path); item != null; item = item.Parent)
         {
             item.Refresh();
-            if (!item.Exists || (item.Attributes & FileAttributes.ReparsePoint) != 0)
+            if (!item.Exists || StoryPathLinks.IsUntrustedLink(item))
                 throw new IOException("Release inventory cannot traverse a symbolic link or reparse point.");
         }
     }

@@ -88,7 +88,7 @@ public static partial class StoryStandaloneRelease
         if (string.IsNullOrWhiteSpace(parent) || !Directory.Exists(parent))
             throw new DirectoryNotFoundException("The pre-acceptance destination directory does not exist.");
         for (DirectoryInfo? item = new(parent); item != null; item = item.Parent)
-            if ((item.Attributes & FileAttributes.ReparsePoint) != 0)
+            if (StoryPathLinks.IsUntrustedLink(item))
                 throw new IOException("Pre-acceptance export cannot traverse a symbolic link or reparse point.");
         return destination;
     }

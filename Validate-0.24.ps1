@@ -5,6 +5,7 @@ $env:DOTNET_CLI_HOME = Join-Path $root '.dotnet-cli'
 $env:NUGET_PACKAGES = Join-Path $root '.nuget-packages'
 $env:DOTNET_CLI_TELEMETRY_OPTOUT = '1'
 $env:DOTNET_SKIP_FIRST_TIME_EXPERIENCE = '1'
+$env:DOTNET_ADD_GLOBAL_TOOLS_TO_PATH = 'false'
 $env:DOTNET_NOLOGO = '1'
 $out = if ([string]::IsNullOrWhiteSpace($ResultsDirectory)) { Join-Path $root 'check-results\release-v024' } else { [System.IO.Path]::GetFullPath($ResultsDirectory) }
 if (-not [string]::IsNullOrWhiteSpace($ResultsDirectory) -and (Test-Path -LiteralPath $out)) { throw 'Choose a fresh external results directory to preserve previous logs.' }

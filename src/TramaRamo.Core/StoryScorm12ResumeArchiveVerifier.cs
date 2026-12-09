@@ -35,7 +35,7 @@ public static partial class StoryScorm12Packaging
         var temporary = Path.Combine(Path.GetTempPath(),
             "StoryCanvas-ScormValidation-" + Guid.NewGuid().ToString("N"));
         for (DirectoryInfo? item = new(Path.GetDirectoryName(temporary)!); item != null; item = item.Parent)
-            if ((item.Attributes & FileAttributes.ReparsePoint) != 0)
+            if (StoryPathLinks.IsUntrustedLink(item))
                 throw new IOException("Resume archive preflight cannot traverse a symbolic link or reparse point.");
         byte[] manifestBytes;
         IReadOnlyList<StoryScorm12PackageEntry> entries;

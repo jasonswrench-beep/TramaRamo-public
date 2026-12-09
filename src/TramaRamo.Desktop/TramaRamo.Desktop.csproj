@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Cross-platform TramaRamo interface (Avalonia) for macOS and Windows. Built beside the WPF app
+       (src/TramaRamo.App), which stays the signed Windows release until this one matches it.
+       See StoryCanvas-validation\...\mac-port\MAC-INTERFACE-ASSESSMENT.md. -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>TramaRamo.Desktop</AssemblyName>
+    <RootNamespace>TramaRamo.Desktop</RootNamespace>
+    <Product>TramaRamo</Product>
+    <AssemblyTitle>TramaRamo</AssemblyTitle>
+    <Version>1.0.0</Version>
+    <Description>Independent desktop editor for Storyline project files (cross-platform interface)</Description>
+    <!-- Pin every package by content hash; restore fails if a downloaded package differs. -->
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+    <AvaloniaUseCompiledBindingsByDefault>true</AvaloniaUseCompiledBindingsByDefault>
+  </PropertyGroup>
+  <!-- Mac installer builds only (packaging/macos/build-app.sh, .github/workflows/mac-dmg.yml): an Apple silicon
+       restore, pinned by its own lock file, so the Windows build's packages.lock.json is unchanged. -->
+  <PropertyGroup Condition="'$(TramaMacPublish)' == 'true'">
+    <RuntimeIdentifiers>osx-arm64</RuntimeIdentifiers>
+    <NuGetLockFilePath>packages.mac.lock.json</NuGetLockFilePath>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Avalonia" Version="12.2.1" />
+    <PackageReference Include="Avalonia.Desktop" Version="12.2.1" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="12.2.1" />
+    <!-- Avalonia's build-time usage data: excluded so no build of TramaRamo sends anything. Projects without an
+         Avalonia licence may opt out (package README). AVALONIA_TELEMETRY_OPTOUT=1 is also set by the build scripts. -->
+    <PackageReference Include="Avalonia.BuildServices" Version="12.0.0" ExcludeAssets="all" PrivateAssets="all" />
+  </ItemGroup>
+  <ItemGroup><ProjectReference Include="..\TramaRamo.Core\TramaRamo.Core.csproj" /></ItemGroup>
+</Project>

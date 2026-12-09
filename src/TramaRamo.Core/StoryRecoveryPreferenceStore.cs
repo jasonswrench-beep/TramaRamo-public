@@ -140,7 +140,7 @@ public static class StoryRecoveryPreferenceStore
             || File.Exists(directory) || !allowMissing && !Directory.Exists(directory))
             throw new IOException("Recovery preferences require the app-owned StoryCanvas application-data directory.");
         for (DirectoryInfo? item = new(parent); item != null; item = item.Parent)
-            if ((item.Attributes & FileAttributes.ReparsePoint) != 0)
+            if (StoryPathLinks.IsUntrustedLink(item))
                 throw new IOException("Recovery preferences cannot traverse a symbolic link or reparse point.");
         if (Directory.Exists(directory)
             && (new DirectoryInfo(directory).Attributes & FileAttributes.ReparsePoint) != 0)

@@ -582,7 +582,7 @@ public static partial class StoryLegacyOleReader
         if (!file.Exists || (file.Attributes & (FileAttributes.Directory | FileAttributes.ReparsePoint)) != 0)
             throw new IOException("Choose an existing regular non-reparse legacy .story file.");
         for (DirectoryInfo? directory = file.Directory; directory != null; directory = directory.Parent)
-            if ((directory.Attributes & FileAttributes.ReparsePoint) != 0)
+            if (StoryPathLinks.IsUntrustedLink(directory))
                 throw new IOException("Legacy inspection does not traverse symbolic links or reparse points.");
         if (file.Length is < 512 or > MaximumSourceBytes)
             throw new InvalidDataException("The legacy container is outside the 512-byte to 512-MiB inspection bound.");

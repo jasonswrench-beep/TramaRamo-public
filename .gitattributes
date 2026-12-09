@@ -1,0 +1,2 @@
+# Mac shell scripts run under bash on macOS: always LF.
+*.sh text eol=lf

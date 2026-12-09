@@ -50,7 +50,7 @@ public static partial class StoryRecoveryCatalog
             || rootInfo.Parent == null || !rootInfo.Parent.Name.Equals("StoryCanvas", StringComparison.OrdinalIgnoreCase))
             throw new DirectoryNotFoundException("Choose the existing app-owned StoryCanvas/Recovery directory.");
         for (DirectoryInfo? item = rootInfo; item != null; item = item.Parent)
-            if ((item.Attributes & FileAttributes.ReparsePoint) != 0)
+            if (StoryPathLinks.IsUntrustedLink(item))
                 throw new IOException("Recovery discovery cannot traverse a symbolic link or reparse point.");
 
         var entries = rootInfo.EnumerateFileSystemInfos().OrderBy(item => item.Name, StringComparer.Ordinal).Take(1025).ToArray();

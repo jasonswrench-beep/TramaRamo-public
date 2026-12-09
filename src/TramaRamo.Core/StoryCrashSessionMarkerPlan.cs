@@ -37,7 +37,7 @@ public sealed partial class StoryProject
                 || rootInfo.Parent == null || !rootInfo.Parent.Name.Equals("StoryCanvas", StringComparison.OrdinalIgnoreCase))
                 throw new InvalidOperationException("Crash markers must stay below an app-owned StoryCanvas/Session directory.");
             for (DirectoryInfo? item = rootInfo; item != null; item = item.Parent)
-                if ((item.Attributes & FileAttributes.ReparsePoint) != 0)
+                if (StoryPathLinks.IsUntrustedLink(item))
                     throw new IOException("Crash-marker planning cannot traverse a symbolic link or reparse point.");
             var markerPath = Path.Combine(root, "active-session.json");
             if (File.Exists(markerPath) || Directory.Exists(markerPath))

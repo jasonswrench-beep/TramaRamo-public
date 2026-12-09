@@ -157,6 +157,29 @@ Check("Symbolic links reject when the platform supports them", () =>
     Reject(() => StoryStandaloneRelease.CaptureInventory(folder, "0.24.0"));
 });
 
+Check("A linked folder above the release still rejects; only the macOS system links are trusted", () =>
+{
+    var real = Folder("linked-ancestor-real"); var payload = Path.Combine(real, "app"); Directory.CreateDirectory(payload);
+    Write(payload, "TramaRamo.exe", 1);
+    var linkedParent = Path.Combine(root, "linked-ancestor");
+    var made = true;
+    try { Directory.CreateSymbolicLink(linkedParent, real); }
+    catch (Exception error) when (error is PlatformNotSupportedException or UnauthorizedAccessException or IOException) { made = false; }
+    if (made) Reject(() => StoryStandaloneRelease.CaptureInventory(Path.Combine(linkedParent, "app"), "0.24.0"));
+    if (OperatingSystem.IsMacOS())
+    {
+        // /tmp is Apple's link to /private/tmp: a release folder below it is accepted.
+        var underTmp = Path.Combine("/tmp", "StoryCanvas-ReleaseInventory-" + Guid.NewGuid().ToString("N"));
+        Directory.CreateDirectory(underTmp);
+        try
+        {
+            Write(underTmp, "TramaRamo.exe", 1);
+            Require(StoryStandaloneRelease.CaptureInventory(underTmp, "0.24.0").Files.Count == 1, "A release folder below /tmp was not inventoried.");
+        }
+        finally { Directory.Delete(underTmp, true); }
+    }
+});
+
 Check("Framework-dependent Windows Desktop runtime evidence is exact", () =>
 {
     var folder = Folder("framework-dependent"); Write(folder, "TramaRamo.exe", 1);
@@ -440,7 +463,8 @@ Check("The WiX installer source matches the installer policy and component plan"
     var folder = Folder("installer-wix-source"); Write(folder, "TramaRamo.exe", 1); Write(folder, "TramaRamo.dll", 2); Write(folder, "TramaRamo.Core.dll", 3);
     DependencyConfig(folder, ClosedDependencies);
     RuntimeConfig(folder, """{"runtimeOptions":{"tfm":"net10.0","frameworks":[{"name":"Microsoft.NETCore.App","version":"10.0.0"},{"name":"Microsoft.WindowsDesktop.App","version":"10.0.0"}]}}""");
-    var inventory = StoryStandaloneRelease.CaptureInventory(folder, "0.24.0");
+    // The highest version an MSI allows, so the plan stays newer than every release recorded in the tracked ledger.
+    var inventory = StoryStandaloneRelease.CaptureInventory(folder, "255.255.65535");
     var plan = StoryStandaloneRelease.CreateInstallerComponentPlan(inventory,
         Guid.Parse("11111111-2222-4333-8444-555555555555"), Guid.Parse("66666666-7777-4888-8999-AAAAAAAAAAAA"));
     var installerDir = AppContext.BaseDirectory;

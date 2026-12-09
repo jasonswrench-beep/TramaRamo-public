@@ -162,7 +162,7 @@ public static partial class StoryScorm12Packaging
         if (string.IsNullOrWhiteSpace(parent) || !Directory.Exists(parent))
             throw new DirectoryNotFoundException("The SCORM archive destination directory does not exist.");
         for (DirectoryInfo? item = new(parent); item != null; item = item.Parent)
-            if ((item.Attributes & FileAttributes.ReparsePoint) != 0)
+            if (StoryPathLinks.IsUntrustedLink(item))
                 throw new IOException("SCORM archive writing cannot traverse a symbolic link or reparse point.");
         var source = Path.GetFullPath(sourceDirectory)
             .TrimEnd(Path.DirectorySeparatorChar, Path.AltDirectorySeparatorChar);

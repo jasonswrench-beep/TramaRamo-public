@@ -60,7 +60,7 @@ public sealed partial class StoryProject
                 || recoveryDirectory.Parent == null || !recoveryDirectory.Parent.Name.Equals("StoryCanvas", StringComparison.OrdinalIgnoreCase))
                 throw new InvalidOperationException("Recovery output must stay below an app-owned StoryCanvas/Recovery directory.");
             for (DirectoryInfo? item = recoveryDirectory; item != null; item = item.Parent)
-                if ((item.Attributes & FileAttributes.ReparsePoint) != 0)
+                if (StoryPathLinks.IsUntrustedLink(item))
                     throw new IOException("Recovery output cannot traverse a symbolic link or reparse point.");
 
             byte[] sourceHash;

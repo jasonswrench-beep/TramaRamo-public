@@ -102,7 +102,7 @@ public sealed partial class StoryProject
             || root.Parent == null || !root.Parent.Name.Equals("StoryCanvas", StringComparison.OrdinalIgnoreCase))
             throw new DirectoryNotFoundException("The app-owned StoryCanvas session directory changed.");
         for (DirectoryInfo? item = root; item != null; item = item.Parent)
-            if ((item.Attributes & FileAttributes.ReparsePoint) != 0)
+            if (StoryPathLinks.IsUntrustedLink(item))
                 throw new IOException("Crash-marker writing cannot traverse a symbolic link or reparse point.");
         var source = new FileInfo(FilePath);
         if (!source.Exists || source.Length != plan.SourceSize || HashCrashFile(FilePath) != plan.SourceSha256)
