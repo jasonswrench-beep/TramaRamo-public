@@ -23,6 +23,13 @@ on:
       tag:
         description: "Release tag to build, for example mac-v0.1.0 (must already be pushed)"
         required: true
+      runner:
+        description: "GitHub Mac to build on. Either one makes the same Apple silicon .dmg; pick Intel when Apple silicon Macs are busy."
+        type: choice
+        options:
+          - macos-latest
+          - macos-15-intel
+        default: macos-latest
 
 permissions:
   contents: read
@@ -40,7 +47,7 @@ env:
 
 jobs:
   build:
-    runs-on: macos-latest # an Apple silicon runner
+    runs-on: ${{ inputs.runner }} # the app is always built for Apple silicon (osx-arm64)
     timeout-minutes: 60
     steps:
       - name: Check the tag
